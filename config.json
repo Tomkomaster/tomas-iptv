@@ -125,7 +125,8 @@
       "HU": {
         "sites": [
           "mediaklikk.hu",
-          "horizon.tv"
+          "horizon.tv",
+          "reviewed:port.hu"
         ],
         "external": {
           "provider": "epgshare01.online",
