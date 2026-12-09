@@ -102,6 +102,9 @@ jobs:
               for x in backup["candidate_tests"]], ensure_ascii=False))
           PY
 
+      - name: Inventory stable channel metadata
+        run: python3 -m tools.metadata_readiness
+
       - name: Validate research exports
         run: >-
           python3 -m tools.research_exports

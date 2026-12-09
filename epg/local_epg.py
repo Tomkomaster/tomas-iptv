@@ -389,10 +389,38 @@ def parse_mako(lines: list[str], reference_date: date) -> list[Programme]:
             f"{WEEKDAYS[value.weekday()]} {value.strftime('%m.%d')}"
         ).rstrip(".")
 
+    # A weekly page sometimes remains online long after its scheduled week.
+    # An explicit year in the schedule heading must agree with the requested
+    # date; do not mistake an old page for a current one.
+    range_pattern = re.compile(
+        r"^(\d{4})\.\s*(\d{1,2})\.\s*(\d{1,2})\.?\s*[-–—]\s*"
+        r"(?:(\d{4})\.\s*)?(\d{1,2})\.\s*(\d{1,2})\.?$"
+    )
+    ranges = []
+    for line in lines:
+        match = range_pattern.fullmatch(clean_title(line))
+        if match:
+            y, m, d, end_y, end_m, end_d = match.groups()
+            try:
+                first = date(int(y), int(m), int(d))
+                last = date(int(end_y or y) + (1 if not end_y and int(end_m) < int(m) else 0),
+                            int(end_m), int(end_d))
+            except ValueError:
+                return []
+            ranges.append((first, last))
+    if ranges and not any(first <= reference_date <= last for first, last in ranges):
+        return []
+
+    def any_day_marker(value: str) -> bool:
+        return bool(re.fullmatch(
+            r"(?:" + "|".join(folded(day) for day in WEEKDAYS) + r")\s+\d{1,2}\.\s*\d{1,2}\.?",
+            folded(value),
+        ))
+
     section = slice_section(
         lines,
         lambda value: folded(value).rstrip(".") == marker(reference_date),
-        lambda value: folded(value).rstrip(".") == marker(reference_date + timedelta(days=1)),
+        any_day_marker,
     )
 
     normalized: list[str] = []
