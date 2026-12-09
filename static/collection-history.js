@@ -67,7 +67,7 @@
   async function init(){
     if(history||loading)return;loading=true;
     try{
-      const response=await fetch('collection-history.json',{cache:'no-store'});
+      const response=await window.IPTVReports.fetch('collection-history.json',{cache:'no-store'});
       if(!response.ok)throw Error('HTTP '+response.status);
       const data=await response.json();
       if(data?.schema_version!==1||!Array.isArray(data.days))throw Error('Unsupported history format');

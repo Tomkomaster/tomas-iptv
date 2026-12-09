@@ -83,7 +83,7 @@ class DashboardPresentationTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             public = Path(tmp)
             copy_dashboard_assets(public)
-            for name in ("dashboard.css", "dashboard.js", "dashboard-overview.js", "personal-collections.js", "channel-browser.js", "collection-history.js", "collection-activity.js", "provider-health.js"):
+            for name in ("dashboard.css", "dashboard-data.js", "dashboard.js", "dashboard-overview.js", "personal-collections.js", "channel-browser.js", "collection-history.js", "collection-activity.js", "provider-health.js"):
                 generated = public / "static" / name
                 source = Path("static") / name
                 self.assertTrue(generated.is_file())

@@ -111,6 +111,7 @@
     const hash=location.hash || '#overview';
     const target=document.getElementById(hash.slice(1));
     document.body.classList.toggle('detail-view',!!target?.classList.contains('dashboard-section'));
+    document.body.classList.toggle('independent-view',['#browser','#history','#activity','#providers'].includes(hash));
     for (const link of document.querySelectorAll('.dashboard-view-tabs a')) {
       if(link.getAttribute('href')===hash) link.setAttribute('aria-current','page');
       else link.removeAttribute('aria-current');
@@ -119,7 +120,7 @@
   window.addEventListener('hashchange',nav); nav();
   Promise.all(Object.entries(reports).map(async ([key,file]) => {
     try {
-      const response=await fetch(file,{cache:'no-store'});
+      const response=await window.IPTVReports.fetch(file,{cache:'no-store'});
       if(!response.ok) throw new Error('HTTP '+response.status);
       const value=await response.json();
       if(!value || typeof value!=='object' || Array.isArray(value)) throw new Error('Invalid report');
