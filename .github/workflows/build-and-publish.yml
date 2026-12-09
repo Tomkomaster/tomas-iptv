@@ -371,6 +371,9 @@ jobs:
             --grab-log .epg-grab.log \
             --output public/epg-health.json
 
+      - name: Track EPG provider health and recovery history
+        run: python3 -m epg.epg_provider_monitor
+
       - name: Inventory channel identity and metadata coverage
         run: python3 -m tools.metadata_readiness
 
