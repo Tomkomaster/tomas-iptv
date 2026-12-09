@@ -119,6 +119,26 @@ jobs:
           print("Published EPG provider health: " + json.dumps(previous.get("providers", {}), sort_keys=True))
           PY
 
+      - name: Validate reviewed Port.hu mappings against pinned catalog
+        run: |
+          set -euo pipefail
+          mkdir -p .epg-review/sites/port.hu
+          curl --fail --silent --show-error --location --retry 2 --max-time 30 \
+            https://raw.githubusercontent.com/iptv-org/epg/15965406e3d950433788a085a15ab256a8e0035d/sites/port.hu/port.hu.channels.xml \
+            -o .epg-review/sites/port.hu/port.hu.channels.xml
+          python3 -m epg.epg_prepare --playlist public/hu.m3u --epg-root .epg-review \
+            --sites reviewed:port.hu --output .epg-review/channels.xml --report .epg-review/coverage.json
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          report = json.loads(Path(".epg-review/coverage.json").read_text(encoding="utf-8"))
+          expected = {"KecskemetiTV.hu@SD", "GyongyosiTV.hu@SD", "BalatonTV.hu@SD"}
+          actual = {row["tvg_id"] for row in report["matched"]}
+          if actual != expected:
+              raise SystemExit(f"Reviewed Port.hu mapping mismatch: expected {expected}, got {actual}")
+          print("Pinned Port.hu mappings verified: " + ", ".join(sorted(actual)))
+          PY
+
       - name: Inventory stable channel metadata
         run: python3 -m tools.metadata_readiness
 
