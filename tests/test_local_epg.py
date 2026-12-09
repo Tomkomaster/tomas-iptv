@@ -12,12 +12,42 @@ from local_epg import (
     parse_eger,
     parse_entries,
     parse_mako,
+    parse_kapos,
+    parse_jaszsag,
     parse_ozd,
     parse_tvmustra,
 )
 
 
 class LocalEpgTests(unittest.TestCase):
+    def test_kapos_exact_date_and_split_table_cells(self):
+        lines = [
+            "2026. December 08. - Kedd", "08.00", "Previous day",
+            "2026. December 09. - Szerda", "08.00", "Morning",
+            "17.00 | Magazine", "19.00 News",
+            "2026. December 10. - Csütörtök", "08.00 Next day",
+        ]
+        result = parse_kapos(lines, date(2026, 12, 9))
+        self.assertEqual([x.title for x in result], ["Morning", "Magazine", "News"])
+        self.assertTrue(all(x.start.date() == date(2026, 12, 9) for x in result))
+        self.assertEqual(parse_kapos(lines, date(2027, 12, 9)), [])
+
+    def test_jaszsag_exact_year_and_weekday_required(self):
+        lines = ["2026.12.09. Szerda", "06:00 Morning", "18:00 News",
+                 "2026.12.10. Csütörtök", "06:00 Other day"]
+        self.assertEqual([x.title for x in parse_jaszsag(lines, date(2026, 12, 9))],
+                         ["Morning", "News"])
+        self.assertEqual(parse_jaszsag(lines, date(2026, 12, 8)), [])
+        self.assertEqual(parse_jaszsag(["2026.12.09. Kedd", "06:00 News"],
+                                       date(2026, 12, 9)), [])
+
+    def test_dated_regional_duplicate_sections_or_times_are_rejected(self):
+        heading = "2026.12.09. Szerda"
+        self.assertEqual(parse_jaszsag([heading, "06:00 First", heading, "07:00 Second"],
+                                       date(2026, 12, 9)), [])
+        self.assertEqual(parse_jaszsag([heading, "06:00 First", "06:00 Second"],
+                                       date(2026, 12, 9)), [])
+
     def test_parse_entries_handles_alternating_titles_and_midnight_rollover(self):
         programmes = parse_entries(
             [
