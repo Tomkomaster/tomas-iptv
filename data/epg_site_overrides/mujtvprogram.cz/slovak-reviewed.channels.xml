@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<channels>
+  <!-- Verified against pinned IPTV-org EPG revision 15965406e3d950433788a085a15ab256a8e0035d. Existing site IDs and Slovak language retained; only empty XMLTV IDs filled. -->
+  <channel site="mujtvprogram.cz" site_id="1017" lang="sk" xmltv_id="MarkizaKrimi.sk">Markíza Krimi</channel>
+  <channel site="mujtvprogram.cz" site_id="1060" lang="sk" xmltv_id="JOJSvet.sk">JOJ Svet</channel>
+  <channel site="mujtvprogram.cz" site_id="1114" lang="sk" xmltv_id="MarkizaKlasik.sk">Markíza KLASIK</channel>
+  <channel site="mujtvprogram.cz" site_id="1145" lang="sk" xmltv_id="JOJSport2.sk">JOJ Šport 2</channel>
+</channels>
