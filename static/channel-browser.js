@@ -125,6 +125,30 @@
     if(chosen&&window.confirm('Delete collection "'+chosen.name+'"? Favourites and other collections are unchanged.')
       &&change({type:'delete',id:chosen.id})){get('personalName').value='';syncPersonal();say('Collection deleted.');render();}
   });
+  get('personalBackup').addEventListener('click',()=>{
+    try {
+      const current=personal.load(window.localStorage);
+      const blob=new Blob([personal.backup(current)],{type:'application/json'});
+      const url=URL.createObjectURL(blob);
+      const link=make('a');link.href=url;link.download='tomas-iptv-collections.json';
+      document.body.append(link);link.click();link.remove();
+      setTimeout(()=>URL.revokeObjectURL(url),1000);
+      say('Collection backup prepared.');
+    }catch(error){say('Backup unavailable: '+error.message);}
+  });
+  get('personalImport').addEventListener('click',()=>get('personalImportFile').click());
+  get('personalImportFile').addEventListener('change',async()=>{
+    const input=get('personalImportFile'),file=input.files?.[0];
+    input.value='';
+    if(!file)return;
+    try {
+      if(file.size>personal.MAX_BACKUP_BYTES)throw Error('Backup exceeds the size limit.');
+      const next=personal.importBackup(await file.text());
+      if(!window.confirm('Replace all personal favourites and collections with this validated backup? Shared playlists remain unchanged.'))return;
+      personal.save(window.localStorage,next);
+      preferences=next;writable=true;syncPersonal();say('Collection backup imported.');render();
+    }catch(error){say('Import not saved: '+error.message);}
+  });
   window.addEventListener('storage',event=>{
     if(event.key!==personal.STORAGE_KEY&&event.key!==null)return;
     try {preferences=personal.load(window.localStorage);writable=true;say('Personal data updated from another tab.');}
