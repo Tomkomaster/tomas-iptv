@@ -598,6 +598,12 @@
         <button id="personalRename" type="button">Rename selected</button>
         <button id="personalDelete" type="button">Delete selected</button>
       </div>
+      <div class="personal-actions">
+        <button id="personalBackup" type="button">Download collection backup</button>
+        <button id="personalImport" type="button">Import collection backup</button>
+        <input id="personalImportFile" type="file" accept=".json,application/json" hidden aria-label="Collection backup file">
+      </div>
+      <p class="muted">Import replaces personal preferences only, after confirmation. Download a backup first if you want to keep the current collections.</p>
       <p id="personalCounts" class="muted"></p>
       <p id="personalStatus" role="status" aria-live="polite"></p>
     </section>
