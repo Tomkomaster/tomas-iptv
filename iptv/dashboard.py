@@ -9,7 +9,7 @@ from pathlib import Path
 MODULE_ROOT = Path(__file__).resolve().parent
 DASHBOARD_TEMPLATE = MODULE_ROOT / "templates" / "dashboard.html"
 DASHBOARD_STATIC = MODULE_ROOT / "static"
-DASHBOARD_ASSETS = ("dashboard.css", "dashboard.js", "dashboard-overview.js", "personal-collections.js", "channel-browser.js", "collection-history.js", "collection-activity.js")
+DASHBOARD_ASSETS = ("dashboard.css", "dashboard.js", "dashboard-overview.js", "personal-collections.js", "channel-browser.js", "collection-history.js", "collection-activity.js", "provider-health.js")
 
 
 def _render_dashboard_template(context: dict[str, str]) -> str:
