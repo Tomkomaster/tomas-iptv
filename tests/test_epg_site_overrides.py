@@ -90,6 +90,39 @@ class EpgSiteOverrideTests(unittest.TestCase):
             self.assertEqual({row.get("xmltv_id"): row.get("site_id")
                               for row in ET.parse(root / "channels.xml").getroot()}, expected)
 
+    def test_reviewed_slovak_alternatives_take_priority_over_webtv(self):
+        expected = {
+            "MarkizaKrimi.sk": ("mujtvprogram.cz", "1017"),
+            "JOJSvet.sk": ("mujtvprogram.cz", "1060"),
+            "MarkizaKlasik.sk": ("mujtvprogram.cz", "1114"),
+            "JOJSport2.sk": ("mujtvprogram.cz", "1145"),
+            "FolklorikaTV.sk": ("horizon.tv", "10014"),
+        }
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            playlist = root / "sk.m3u"
+            playlist.write_text("#EXTM3U\n" + "".join(
+                f'#EXTINF:-1 tvg-id="{tvg_id}",{tvg_id}\nhttps://example.test/{index}\n'
+                for index, tvg_id in enumerate(expected)
+            ), encoding="utf-8")
+            for site, upstream in {
+                "horizon.tv": '<channel site="horizon.tv" site_id="10014" lang="sk" xmltv_id="Folklorika.sk@SD">Folklorika HD</channel>',
+                "mujtvprogram.cz": '<channel site="mujtvprogram.cz" site_id="1145" lang="sk" xmltv_id="">JOJ Šport 2</channel>',
+                "webtv.sk": '<channel site="webtv.sk" site_id="joj_sport_2" lang="sk" xmltv_id="JOJSport2.sk">JOJ Šport 2</channel>',
+            }.items():
+                directory = root / "epg" / "sites" / site
+                directory.mkdir(parents=True)
+                (directory / f"{site}.channels.xml").write_text(
+                    f"<channels>{upstream}</channels>", encoding="utf-8")
+            result = prepare_epg_channels(
+                playlist_path=playlist, epg_root=root / "epg",
+                sites=["horizon.tv", "mujtvprogram.cz", "webtv.sk"],
+                output_path=root / "channels.xml", report_path=root / "coverage.json",
+                site_override_root=Path(__file__).resolve().parents[1] / "data" / "epg_site_overrides")
+            self.assertEqual(result["match_types"], {"exact": 5})
+            self.assertEqual({row.get("xmltv_id"): (row.get("site"), row.get("site_id"))
+                              for row in ET.parse(root / "channels.xml").getroot()}, expected)
+
     def test_pinned_upstream_exact_mapping_keeps_priority(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)

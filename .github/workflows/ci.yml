@@ -102,6 +102,23 @@ jobs:
               for x in backup["candidate_tests"]], ensure_ascii=False))
           PY
 
+      - name: Review previous published EPG gaps
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          from urllib.parse import urljoin
+          from tools.healthcheck import load_json_url
+          cfg = json.loads(Path("config.json").read_text(encoding="utf-8"))
+          epg_url = (cfg.get("epg") or {}).get("public_url", "")
+          previous = load_json_url(urljoin(epg_url, "epg-health.json")) if epg_url else {}
+          if not previous or not isinstance(previous.get("mapped_without_programmes"), list):
+              print("Published EPG health snapshot unavailable; no historical coverage claims.")
+              raise SystemExit(0)
+          print("Published EPG gaps: " + json.dumps(previous["mapped_without_programmes"], ensure_ascii=False))
+          print("Published EPG provider health: " + json.dumps(previous.get("providers", {}), sort_keys=True))
+          PY
+
       - name: Inventory stable channel metadata
         run: python3 -m tools.metadata_readiness
 
