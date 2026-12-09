@@ -48,7 +48,9 @@
       const tr=make('tr'),status=make('td'),name=make('td'),button=make('button',p.name,'provider-select');
       button.type='button';button.addEventListener('click',()=>{get('providerHistorySelect').value=p.name;detail();get('providerHistorySelect').focus();});
       name.append(button);status.append(badge(p.current.status));
-      const note=advice[p.recommendation]||'Review provider';
+      const note=(advice[p.recommendation]||'Review provider')+
+        (valid(p.consecutive_observed_days_without_live)&&p.consecutive_observed_days_without_live>0?' · '+p.consecutive_observed_days_without_live+' observed days without live data':'')+
+        (p.recovered_since_previous_observation===true?' · Recovered since previous observation':'');
       tr.append(name,status,cell(fraction(p.current)),cell(display(p.current.retained)),cell(errorText(p.current)),cell(note));return tr;
     }));
     get('providerHealthNote').textContent=filtered.length+' of '+rows(data).length+' providers · observed '+String(data.checked_at||'unknown')+'.';
