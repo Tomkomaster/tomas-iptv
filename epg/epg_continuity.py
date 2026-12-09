@@ -116,7 +116,9 @@ def continuity(root, coverage, playlist_ids, previous_root, previous_coverage, *
                         "retained_programmes": len(retained),
                         "expired_or_invalid_current": len(existing) - len(live)})
     recalculate_coverage(coverage, playlist_ids)
-    summary = Counter(row["status"] for row in results)
+    summary = Counter({"live": 0, "retained": 0, "no_unexpired_programmes": 0,
+                       "mapping_changed_or_untrusted": 0})
+    summary.update(row["status"] for row in results)
     summary["unmapped_ids"] = len(ids) - len(results)
     summary["retained_programmes"] = sum(row["retained_programmes"] for row in results)
     coverage["continuity"] = {"checked_at": now.isoformat(), "retained_channels": summary["retained"]}
