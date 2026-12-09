@@ -59,6 +59,29 @@ class LogoQualityTests(unittest.TestCase):
         self.assertEqual(resolved["match_type"], "canonical_id")
         self.assertEqual(resolved["source"], "official broadcaster")
 
+    def test_reviewed_logo_quality_variant_does_not_cross_market_or_country(self):
+        registry = LogoRegistry({"entries": [
+            {"match": {"country_code": "HU", "tvg_id": "One.hu@SD"},
+             "logo": "https://logos.test/one.png", "source": "official"},
+        ]})
+        for tvg_id in ("One.hu", "One.hu@HD", "One.hu@720p"):
+            result = registry.resolve(entry("One", tvg_id=tvg_id))
+            self.assertEqual(result["match_type"], "country_quality_variant")
+            self.assertEqual(result["logo"], "https://logos.test/one.png")
+        self.assertIsNone(registry.resolve(entry("One", tvg_id="One.hu@Slovakia")))
+        self.assertIsNone(registry.resolve(entry("One", tvg_id="One.hu@HD", country="SK")))
+
+    def test_conflicting_quality_variants_require_exact_match(self):
+        registry = LogoRegistry({"entries": [
+            {"match": {"country_code": "HU", "tvg_id": "One.hu@SD"},
+             "logo": "https://logos.test/sd.png", "source": "official"},
+            {"match": {"country_code": "HU", "tvg_id": "One.hu@HD"},
+             "logo": "https://logos.test/hd.png", "source": "official"},
+        ]})
+        self.assertIsNone(registry.resolve(entry("One", tvg_id="One.hu")))
+        self.assertEqual(registry.resolve(entry("One", tvg_id="One.hu@HD"))["logo"],
+                         "https://logos.test/hd.png")
+
     def test_registry_rejects_unreviewed_or_insecure_logo(self):
         with self.assertRaisesRegex(RuntimeError, "source provenance"):
             LogoRegistry({"entries": [{"match": {"canonical_id": "one"}, "logo": "https://logos.test/one.png"}]})
