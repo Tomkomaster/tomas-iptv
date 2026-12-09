@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<channels>
+  <!-- Exact site rows from pinned IPTV-org EPG revision 15965406e3d950433788a085a15ab256a8e0035d. Only reviewed identities are enabled. -->
+  <channel site="port.hu" site_id="196" lang="hu" xmltv_id="KecskemetiTV.hu@SD">Kecskeméti Televízió</channel>
+  <channel site="port.hu" site_id="278" lang="hu" xmltv_id="GyongyosiTV.hu@SD">Gyöngyösi TV</channel>
+  <channel site="port.hu" site_id="297" lang="hu" xmltv_id="BalatonTV.hu@SD">Balaton Televízió</channel>
+</channels>
