@@ -36,6 +36,7 @@
       <a href="#sources">Sources</a>
       <a href="#changes">Changes</a>
       <a href="#history">History</a>
+      <a href="#activity">Activity</a>
       <a href="#inventory">Inventory</a>
     </nav>
   </div>
@@ -584,6 +585,20 @@
     <p><a href="collection-history.json">Download historical statistics (JSON)</a></p>
   </section>
 
+  <section id="activity" class="dashboard-section" aria-labelledby="activityHeading">
+    <h2 id="activityHeading">Collection activity</h2>
+    <p class="muted">Changes observed between published builds. Playback checks are advisory; logo changes refer to URL presence.</p>
+    <div class="controls">
+      <label>Country<select id="activityCountry"><option value="">All markets</option></select></label>
+      <label>Event<select id="activityKind"><option value="">All events</option></select></label>
+      <label>Search<input id="activitySearch" type="search" placeholder="Channel name"></label>
+    </div>
+    <p id="activityStatus" role="status" class="muted">Open activity to load observations.</p>
+    <div id="activityList" class="activity-list"></div>
+    <button id="activityMore" type="button" hidden>Show more events</button>
+    <p><a href="collection-activity.json">Download activity report (JSON)</a></p>
+  </section>
+
   <section id="changes" class="dashboard-section">
   <h2>Changes since previous build</h2>
   @@CHANGE_HTML@@
@@ -680,5 +695,6 @@
 <script src="static/personal-collections.js" defer></script>
 <script src="static/channel-browser.js" defer></script>
 <script src="static/collection-history.js" defer></script>
+<script src="static/collection-activity.js" defer></script>
 </body>
 </html>
