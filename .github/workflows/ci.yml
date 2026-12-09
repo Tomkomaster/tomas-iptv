@@ -37,6 +37,9 @@ jobs:
       - name: Run reliable strict playlist build
         run: python3 -m tools.reliable_build --strict
 
+      - name: Validate publication safeguard against current live playlists
+        run: python3 -m tools.publish_guard
+
       - name: Validate same-build failover report
         run: |
           python3 - <<'PY'

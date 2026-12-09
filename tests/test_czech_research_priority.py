@@ -16,17 +16,38 @@ class CzechResearchPriorityTests(unittest.TestCase):
         )
         cls.policy = compile_research_priority_policy(payload)
 
+    EXACT_IDS = {
+        "CNN Prima News": "CNNPrimaNews.cz",
+        "Prima Cool": "PrimaCool.cz",
+        "Prima Love": "PrimaLove.cz",
+        "Prima Show": "PrimaShow.cz",
+        "Prima Star": "PrimaStar.cz",
+        "Prima Zoom": "PrimaZoom.cz",
+        "Televize Seznam": "TelevizeSeznam.cz",
+        "TV Barrandov": "TVBarrandov.cz",
+        "BBC Earth Czechia": "BBCEarth.uk@Czechia",
+        "History2": "History2.cz",
+        "AXN CEE Czech Republic": "AXNCEE.es@CzechRepublic",
+    }
+
     def assert_priority(self, channel, expected):
+        tvg_id = self.EXACT_IDS.get(channel, "")
         result = resolve_research_priority(
-            {
-                "country": "CZ",
-                "channel": channel,
-                "tvg_id": "",
-            },
+            {"country": "CZ", "channel": channel, "tvg_id": tvg_id},
             self.policy,
         )
         self.assertEqual(result["priority"], expected, channel)
-        self.assertEqual(result["matched_by"], "channel", channel)
+        self.assertEqual(result["matched_by"], "tvg_id" if tvg_id else "channel", channel)
+
+    def test_exact_selectors_do_not_promote_same_name_unknown_ids(self):
+        for channel in self.EXACT_IDS:
+            for tvg_id in ("", "Unrelated.cz"):
+                with self.subTest(channel=channel, tvg_id=tvg_id):
+                    result = resolve_research_priority(
+                        {"country": "CZ", "channel": channel, "tvg_id": tvg_id},
+                        self.policy,
+                    )
+                    self.assertNotIn(result["priority"], ("P1", "P2"))
 
     def test_core_czech_family_channels_are_p1(self):
         for channel in [

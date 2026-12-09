@@ -38,6 +38,9 @@ jobs:
       - name: Build IPTV playlist with verified-feed failover
         run: python3 -m tools.reliable_build --strict
 
+      - name: Guard stable playlists against publication regression
+        run: python3 -m tools.publish_guard
+
       - name: Generate research exports
         run: >-
           python3 -m tools.research_exports
@@ -383,6 +386,15 @@ jobs:
           )
           PY
 
+      - name: Retain validated release snapshot
+        uses: actions/upload-artifact@v4
+        with:
+          name: validated-release-${{ github.run_id }}-${{ github.run_attempt }}
+          path: public/
+          include-hidden-files: true
+          if-no-files-found: error
+          retention-days: 90
+
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v6
 
@@ -390,6 +402,12 @@ jobs:
         uses: actions/upload-pages-artifact@v5
         with:
           path: "./public"
+
+      - name: Summarize failed build
+        if: failure()
+        run: |
+          echo "## Publication blocked" >> "$GITHUB_STEP_SUMMARY"
+          echo "The existing GitHub Pages deployment has not been replaced by this failed build. Inspect the first failed step above; do not promote unverified feeds to bypass safeguards." >> "$GITHUB_STEP_SUMMARY"
 
   deploy:
     environment:
@@ -403,3 +421,8 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
+
+      - name: Record published snapshot
+        run: |
+          echo '## Published release' >> "$GITHUB_STEP_SUMMARY"
+          echo 'Validated snapshot: validated-release-${{ github.run_id }}-${{ github.run_attempt }} (90-day retention subject to repository policy).' >> "$GITHUB_STEP_SUMMARY"

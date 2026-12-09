@@ -165,11 +165,13 @@
     {
       "country_code": "RS",
       "channel": "RTS 1",
+      "tvg_id": "RTS1.rs",
       "reason": "No Samsung-safe working feed is currently available from the tested Serbian candidates; find a compatible replacement feed."
     },
     {
       "country_code": "RS",
       "channel": "RTS 2",
+      "tvg_id": "RTS2.rs",
       "reason": "No Samsung-safe working feed is currently available from the tested Serbian candidates; find a compatible replacement feed."
     },
     {
@@ -200,6 +202,7 @@
     {
       "country_code": "RS",
       "channel": "RTS Svet",
+      "tvg_id": "RTSSvet.rs",
       "reason": "No Samsung-safe working feed is currently available from the tested Serbian candidates; find a compatible replacement feed."
     },
     {
