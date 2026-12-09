@@ -65,6 +65,96 @@
   const make=(tag,value,cls)=>{const el=document.createElement(tag);if(value!==undefined)el.textContent=value;if(cls)el.className=cls;return el;};
   let rows=[],limit=48,loaded=false;
   const count=get('browserCount'),grid=get('browserGrid'),more=get('browserMore');
+  const personal=window.IPTVCollections;
+  let preferences=personal.blank(), writable=true;
+  const personalStatus=get('personalStatus');
+  try { preferences=personal.load(window.localStorage); }
+  catch { writable=false; personalStatus.textContent='Saved preferences could not be read. Changes disabled to protect existing data.'; }
+  function say(message){personalStatus.textContent=message;}
+  function change(action){
+    if(!writable)return false;
+    try {
+      // Read the latest state before applying an edit, so other tabs' completed edits are preserved.
+      const current=personal.load(window.localStorage);
+      const next=personal.update(current,action);
+      personal.save(window.localStorage,next);
+      preferences=next;
+      return true;
+    } catch(error){say('Not saved: '+error.message);return false;}
+  }
+  function syncPersonal(){
+    const view=get('personalView'),target=get('personalTarget');
+    const oldView=view.value,oldTarget=target.value;
+    const available=new Set(rows.map(r=>r.key));
+    const option=(value,label)=>{const el=make('option',label);el.value=value;return el;};
+    const fav=personal.counts(preferences.favourites,available);
+    view.replaceChildren(option('','All channels'),option('favourites','Favourites ('+fav.present+'/'+fav.total+')'));
+    target.replaceChildren(option('','Choose collection'));
+    for(const collection of preferences.collections){
+      const n=personal.counts(collection.keys,available);
+      view.append(option('collection:'+collection.id,collection.name+' ('+n.present+'/'+n.total+')'));
+      target.append(option(String(collection.id),collection.name));
+    }
+    view.value=[...view.options].some(o=>o.value===oldView)?oldView:'';
+    target.value=[...target.options].some(o=>o.value===oldTarget)?oldTarget:'';
+    get('personalCreate').disabled=!writable;
+    get('personalRename').disabled=!writable||!target.value;
+    get('personalDelete').disabled=!writable||!target.value;
+    const saved=personal.membership(preferences,view.value);
+    const n=saved?personal.counts([...saved],available):null;
+    get('personalCounts').textContent=preferences.collections.length+' collections · '+fav.total+' favourites'+(n&&n.missing?' · '+n.missing+' saved channels absent from current inventory (kept for later)':'');
+  }
+  get('personalView').addEventListener('change',()=>{limit=48;syncPersonal();render();});
+  get('personalTarget').addEventListener('change',()=>{
+    const chosen=preferences.collections.find(c=>String(c.id)===get('personalTarget').value);
+    get('personalName').value=chosen?.name||'';
+    syncPersonal();render();
+  });
+  get('personalCreate').addEventListener('click',()=>{
+    if(change({type:'create',name:get('personalName').value})){
+      const created=preferences.collections[preferences.collections.length-1];
+      syncPersonal();get('personalTarget').value=String(created.id);syncPersonal();
+      get('personalName').value=created.name;say('Collection created. Choose channels using the card buttons.');render();
+    }
+  });
+  get('personalRename').addEventListener('click',()=>{
+    if(change({type:'rename',id:Number(get('personalTarget').value),name:get('personalName').value})){syncPersonal();say('Collection renamed.');render();}
+  });
+  get('personalDelete').addEventListener('click',()=>{
+    const chosen=preferences.collections.find(c=>String(c.id)===get('personalTarget').value);
+    if(chosen&&window.confirm('Delete collection "'+chosen.name+'"? Favourites and other collections are unchanged.')
+      &&change({type:'delete',id:chosen.id})){get('personalName').value='';syncPersonal();say('Collection deleted.');render();}
+  });
+  get('personalBackup').addEventListener('click',()=>{
+    try {
+      const current=personal.load(window.localStorage);
+      const blob=new Blob([personal.backup(current)],{type:'application/json'});
+      const url=URL.createObjectURL(blob);
+      const link=make('a');link.href=url;link.download='tomas-iptv-collections.json';
+      document.body.append(link);link.click();link.remove();
+      setTimeout(()=>URL.revokeObjectURL(url),1000);
+      say('Collection backup prepared.');
+    }catch(error){say('Backup unavailable: '+error.message);}
+  });
+  get('personalImport').addEventListener('click',()=>get('personalImportFile').click());
+  get('personalImportFile').addEventListener('change',async()=>{
+    const input=get('personalImportFile'),file=input.files?.[0];
+    input.value='';
+    if(!file)return;
+    try {
+      if(file.size>personal.MAX_BACKUP_BYTES)throw Error('Backup exceeds the size limit.');
+      const next=personal.importBackup(await file.text());
+      if(!window.confirm('Replace all personal favourites and collections with this validated backup? Shared playlists remain unchanged.'))return;
+      personal.save(window.localStorage,next);
+      preferences=next;writable=true;syncPersonal();say('Collection backup imported.');render();
+    }catch(error){say('Import not saved: '+error.message);}
+  });
+  window.addEventListener('storage',event=>{
+    if(event.key!==personal.STORAGE_KEY&&event.key!==null)return;
+    try {preferences=personal.load(window.localStorage);writable=true;say('Personal data updated from another tab.');}
+    catch {writable=false;say('Saved preferences could not be read. Changes disabled.');}
+    syncPersonal();render();
+  });
   const epgLabels={live:'EPG available',retained:'Retained EPG',unavailable:'No usable EPG',unknown:'EPG not assessed'};
   function card(row){
     const el=make('article',undefined,'browser-card');
@@ -93,12 +183,31 @@
       ['Sources',row.sources.join(', ')||'Not recorded']]){
       dl.append(make('dt',key),make('dd',value));
     }
-    details.append(dl);el.append(visual,label,facts,details);return el;
+    details.append(dl);
+    const actions=make('div',undefined,'browser-personal-actions');
+    const starred=preferences.favourites.includes(row.key);
+    const star=make('button',starred?'★ Favourite':'☆ Favourite','personal-star');
+    star.type='button';star.disabled=!writable;star.setAttribute('aria-pressed',String(starred));
+    star.setAttribute('aria-label',(starred?'Remove favourite: ':'Add favourite: ')+row.name);
+    star.addEventListener('click',()=>{if(change({type:'favourite',key:row.key})){syncPersonal();say(starred?'Favourite removed.':'Favourite saved.');render();}});
+    actions.append(star);
+    const chosen=preferences.collections.find(c=>String(c.id)===get('personalTarget').value);
+    if(chosen){
+      const included=chosen.keys.includes(row.key);
+      const member=make('button',included?'Remove from collection':'Add to collection');
+      member.type='button';member.disabled=!writable;
+      member.setAttribute('aria-pressed',String(included));
+      member.setAttribute('aria-label',(included?'Remove ':'Add ')+row.name+(included?' from ':' to ')+chosen.name);
+      member.addEventListener('click',()=>{if(change({type:'member',id:chosen.id,key:row.key})){syncPersonal();say(included?'Removed from '+chosen.name: 'Added to '+chosen.name);render();}});
+      actions.append(member);
+    }
+    el.append(visual,label,facts,actions,details);return el;
   }
   function render(){
     if(!loaded)return;
     const options=Object.fromEntries(Object.entries(fields).map(([k,id])=>[k,get(id).value]));
-    const filtered=filterRows(rows,options);
+    const saved=personal.membership(preferences,get('personalView').value);
+    const filtered=filterRows(saved?rows.filter(row=>saved.has(row.key)):rows,options);
     grid.replaceChildren(...filtered.slice(0,limit).map(card));
     count.textContent='Showing '+Math.min(filtered.length,limit)+' of '+filtered.length+' matching stable channels ('+rows.length+' total).';
     if(!filtered.length)grid.append(make('p','No channels match these filters.','muted'));
@@ -120,7 +229,7 @@
     if(!Array.isArray(report?.channels)){count.textContent='Stable inventory unavailable. Use the existing inventory section.';root.dataset.loading='no';return;}
     rows=buildRows(report,health,continuity);
     fill('browserCountry',rows.map(r=>r.country));fill('browserCategory',rows.map(r=>r.category));
-    loaded=true;render();
+    loaded=true;syncPersonal();render();
   }
   function onHash(){if(location.hash==='#browser')init();}
   window.addEventListener('hashchange',onHash);onHash();
