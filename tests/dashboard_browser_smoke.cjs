@@ -77,6 +77,11 @@ async function run(){
    assert.equal(await page.locator('#providerHealthRows tr').count(),1);
    await overflow();
    await page.locator('.dashboard-view-tabs a[href="#overview"]').click();
+   // Hash navigation and its event handler may finish after click() returns.
+   // Wait for the actual view and active navigation state, not an arbitrary sleep.
+   await page.locator('#overviewPanel').waitFor({state:'visible',timeout:5000});
+   await page.locator('.dashboard-view-tabs a[href="#overview"][aria-current="page"]').waitFor({state:'visible',timeout:5000});
+   assert.equal(await page.locator('#providers').isVisible(),false);
    assert.equal(await page.locator('#overviewPanel').isVisible(),true);
    assert.deepEqual(errors,[],'Uncaught browser errors');
    // Per-document reuse: initial and reload each need at most one read of shared data.
