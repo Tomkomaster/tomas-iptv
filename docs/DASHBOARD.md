@@ -1,0 +1,5 @@
+# Dashboard
+
+## Phase 4B — Stable channel browser
+
+The browser reads stable logical channels from `report.json`, never candidate or rejected audit rows. Category is the published group title. Health and continuity reports join only on exact country + TVG ID with a unique logical channel identity; missing or ambiguous identities remain unassessed. HLS heights are manifest-declared for successful network probes, not decoded video quality or physical TV compatibility. Artwork loads only HTTPS URLs without embedded credentials, with lazy loading and a placeholder on failure. A logo URL can be present without an image successfully loading. Search is accent-insensitive; country, category, EPG and logo filters combine. Results render in batches of 48. The browser does not autoplay or probe streams, and does not change playlist membership. Browser country filtering is independent of the legacy country tabs. Favourites and personalized export are future work. Browser visual testing remains necessary.
