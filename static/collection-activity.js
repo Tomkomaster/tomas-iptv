@@ -32,7 +32,7 @@
   async function init(){
     if(data||loading)return;loading=true;
     try{
-      const response=await fetch('collection-activity.json',{cache:'no-store'});
+      const response=await window.IPTVReports.fetch('collection-activity.json',{cache:'no-store'});
       if(!response.ok)throw Error('HTTP '+response.status);
       const value=await response.json();
       if(value?.schema_version!==1||!Array.isArray(value.events))throw Error('Unsupported activity report');
