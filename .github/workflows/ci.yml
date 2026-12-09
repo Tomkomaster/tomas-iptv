@@ -27,7 +27,8 @@ jobs:
           node --check static/personal-collections.js
           node --check static/collection-history.js
           node --check static/collection-activity.js
-          node --test tests/test_dashboard_overview.cjs tests/test_channel_browser.cjs tests/test_personal_collections.cjs tests/test_collection_history.cjs tests/test_collection_activity.cjs
+          node --check static/provider-health.js
+          node --test tests/test_dashboard_overview.cjs tests/test_channel_browser.cjs tests/test_personal_collections.cjs tests/test_collection_history.cjs tests/test_collection_activity.cjs tests/test_provider_health.cjs
 
       - name: Validate repository health policy
         shell: bash
