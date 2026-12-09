@@ -221,7 +221,7 @@
   }
   for(const [k,id] of Object.entries(fields))get(id).addEventListener(k==='search'?'input':'change',()=>{limit=48;render();});
   more.addEventListener('click',()=>{limit+=48;render();});
-  async function load(file){try{const response=await fetch(file,{cache:'no-store'});if(!response.ok)throw Error('HTTP '+response.status);return await response.json();}catch{return null;}}
+  async function load(file){try{const response=await window.IPTVReports.fetch(file,{cache:'no-store'});if(!response.ok)throw Error('HTTP '+response.status);return await response.json();}catch{return null;}}
   async function init(){
     if(loaded||root.dataset.loading==='yes')return;
     root.dataset.loading='yes';
