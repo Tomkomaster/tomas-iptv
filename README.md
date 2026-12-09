@@ -56,6 +56,8 @@ https://tomkomaster.github.io/tomas-iptv/
 
 The public URLs are intended to stay stable even as sources, channels and feeds change behind them.
 
+See [Publishing recovery and safety](docs/PUBLISHING_RECOVERY.md) for publication safeguards, retained release snapshots, and recovery procedures.
+
 The playlists can be used in IPTV applications, VLC, televisions, phones, tablets and other players that support M3U playlists.
 
 ---
