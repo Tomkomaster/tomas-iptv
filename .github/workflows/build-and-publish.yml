@@ -222,6 +222,9 @@ jobs:
             --report public/local-epg.json \
             --future-days "$EPG_FUTURE_DAYS"
 
+      - name: Preserve still-valid EPG during provider outages
+        run: python3 -m epg.epg_continuity
+
       - name: Validate XMLTV EPG
         run: |
           python3 - <<'PY'
