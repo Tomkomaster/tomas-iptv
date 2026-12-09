@@ -1,0 +1,13 @@
+# Stream recovery and quality
+
+After the stable health check, `tools.stream_recovery` writes two advisory files:
+- `stream-recovery.json`: actionable failures, failure streaks, last successful check, exact-identity current alternatives, and separate Czech Prima Cool identity diagnostics.
+- `stream-retests.csv`: exact stable URLs requiring manual retest, ordered by failure streak.
+
+Only current, non-excluded audit candidates with the same normalized TVG ID and research country are considered. No-ID identities are not guessed from names. Verified and TV verified alternatives are distinguished from PC-only/Needs review candidates. The latter are never promoted to stable automatically. Different hostname is only a diversity hint, not proof of independent infrastructure. Existing same-build evidence applies only to previously verified candidates.
+
+HTTP 401/403/429 are reported as possible access/rate restrictions, not a declaration of permanent outage. Do not circumvent access controls. Repeated failures warrant VLC and Samsung testing; event-based and policy-exempt failures are excluded. A new success after a prior actionable failure is marked recovered. No report changes audit.json or the stable selection rules.
+
+Health probes now record selected HLS master variant's declared resolution, frame rate, bandwidth and codecs when present. These attributes are not decoded/verified media measurements and may be absent. Audio language is not inferred. A direct HTML page is no longer treated as playable simply because it returned bytes. Other byte-based checks remain advisory.
+
+Prima Cool's exact-ID and historical name-only audit rows are shown separately; no new stream or manual verification is assumed. The CSV is a retest aid, not a new verification database.
