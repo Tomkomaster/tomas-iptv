@@ -96,7 +96,7 @@
       const tr=make('tr');tr.append(cell(row.country||'—'),cell(row.tvg_id||'—'),cell(row.status==='mapping_changed_or_untrusted'?'Mapping changed or untrusted':'No unexpired programmes'));return tr;
     }));
   }
-  async function load(file){const r=await fetch(file,{cache:'no-store'});if(!r.ok)throw Error('HTTP '+r.status);return r.json();}
+  async function load(file){const r=await window.IPTVReports.fetch(file,{cache:'no-store'});if(!r.ok)throw Error('HTTP '+r.status);return r.json();}
   async function init(){
     if(data||loading)return;loading=true;
     try{
