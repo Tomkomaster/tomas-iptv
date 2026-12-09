@@ -158,6 +158,7 @@
   const epgLabels={live:'EPG available',retained:'Retained EPG',unavailable:'No usable EPG',unknown:'EPG not assessed'};
   function card(row){
     const el=make('article',undefined,'browser-card');
+    el.dataset.channelKey=row.key;
     const visual=make('div',undefined,'browser-art');
     const fallback=make('span',row.name.slice(0,2).toUpperCase(),'browser-placeholder');
     visual.append(fallback);
@@ -187,6 +188,7 @@
     const actions=make('div',undefined,'browser-personal-actions');
     const starred=preferences.favourites.includes(row.key);
     const star=make('button',starred?'★ Favourite':'☆ Favourite','personal-star');
+    star.dataset.personalAction='favourite';
     star.type='button';star.disabled=!writable;star.setAttribute('aria-pressed',String(starred));
     star.setAttribute('aria-label',(starred?'Remove favourite: ':'Add favourite: ')+row.name);
     star.addEventListener('click',()=>{if(change({type:'favourite',key:row.key})){syncPersonal();say(starred?'Favourite removed.':'Favourite saved.');render();}});
@@ -195,6 +197,7 @@
     if(chosen){
       const included=chosen.keys.includes(row.key);
       const member=make('button',included?'Remove from collection':'Add to collection');
+      member.dataset.personalAction='member';
       member.type='button';member.disabled=!writable;
       member.setAttribute('aria-pressed',String(included));
       member.setAttribute('aria-label',(included?'Remove ':'Add ')+row.name+(included?' from ':' to ')+chosen.name);
@@ -208,7 +211,16 @@
     const options=Object.fromEntries(Object.entries(fields).map(([k,id])=>[k,get(id).value]));
     const saved=personal.membership(preferences,get('personalView').value);
     const filtered=filterRows(saved?rows.filter(row=>saved.has(row.key)):rows,options);
+    const focus=document.activeElement;
+    const focusedCard=focus?.closest?.('.browser-card');
+    const key=focusedCard?.dataset.channelKey,action=focus?.dataset.personalAction;
     grid.replaceChildren(...filtered.slice(0,limit).map(card));
+    if(key&&action){
+      const replacement=[...grid.querySelectorAll('.browser-card')].find(el=>el.dataset.channelKey===key);
+      const button=replacement&&[...replacement.querySelectorAll('button[data-personal-action]')].find(el=>el.dataset.personalAction===action);
+      if(button)button.focus({preventScroll:true});
+      else get('personalView').focus({preventScroll:true});
+    }
     count.textContent='Showing '+Math.min(filtered.length,limit)+' of '+filtered.length+' matching stable channels ('+rows.length+' total).';
     if(!filtered.length)grid.append(make('p','No channels match these filters.','muted'));
     more.hidden=filtered.length<=limit;
