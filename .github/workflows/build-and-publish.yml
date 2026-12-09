@@ -367,6 +367,9 @@ jobs:
             --grab-log .epg-grab.log \
             --output public/epg-health.json
 
+      - name: Inventory channel identity and metadata coverage
+        run: python3 -m tools.metadata_readiness
+
       - name: Build needs attention queue
         shell: bash
         run: |
