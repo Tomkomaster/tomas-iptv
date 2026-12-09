@@ -331,6 +331,35 @@ def manifest_uris(text: str) -> tuple[list[str], list[str]]:
     return variants, segments
 
 
+def variant_quality(text: str, uri: str) -> dict:
+    """Declared metadata for the selected HLS variant, not decoded video."""
+    attrs = None
+    for raw in text.splitlines():
+        line = raw.strip()
+        if line.upper().startswith("#EXT-X-STREAM-INF:"):
+            attrs = dict(re.findall(r'([A-Z0-9-]+)=("[^"]*"|[^,]+)', line.split(":", 1)[1]))
+        elif line and not line.startswith("#"):
+            if line == uri and attrs is not None:
+                result = {}
+                for source, target in (("BANDWIDTH", "bandwidth_bps"), ("AVERAGE-BANDWIDTH", "average_bandwidth_bps")):
+                    value = attrs.get(source, "").strip()
+                    if value.isdigit() and int(value) > 0:
+                        result[target] = int(value)
+                resolution = re.fullmatch(r"(\d+)[xX](\d+)", attrs.get("RESOLUTION", "").strip())
+                if resolution:
+                    result["width"], result["height"] = map(int, resolution.groups())
+                fps = attrs.get("FRAME-RATE", "").strip()
+                if re.fullmatch(r"\d+(?:\.\d+)?", fps) and 0 < float(fps) <= 240:
+                    result["frame_rate"] = float(fps)
+                if attrs.get("CODECS"):
+                    result["codecs"] = attrs["CODECS"].strip('"')
+                if result:
+                    result["evidence"] = "hls_manifest_declared"
+                return result
+            attrs = None
+    return {}
+
+
 def is_html_payload(data: bytes) -> bool:
     prefix = data[:256].lstrip().lower()
     return prefix.startswith(b"<!doctype html") or prefix.startswith(b"<html")
@@ -349,6 +378,7 @@ def probe_hls(
     tls_certificate_detail = str(first_response.get("tls_certificate_detail") or "")
     manifest_url = first_response["final_url"]
     manifest_text = decode_manifest(first_response["data"])
+    quality = {}
 
     if not manifest_text.lstrip().startswith("#EXTM3U"):
         raise ProbeFailure(
@@ -387,6 +417,7 @@ def probe_hls(
                 candidate = decode_manifest(response["data"])
                 if candidate.lstrip().startswith("#EXTM3U"):
                     redirected = redirected or response["final_url"] != variant_url
+                    quality = variant_quality(manifest_text, variant) or quality
                     next_manifest = (response["final_url"], candidate)
                     break
                 variant_errors.append(f"{variant_url}: not an HLS manifest")
@@ -443,6 +474,7 @@ def probe_hls(
                     "redirected": redirected,
                     "request_count": request_count,
                     "probe_type": "HLS",
+                    "quality": quality,
                     "detail": "HLS manifest and media segment loaded successfully.",
                     "final_url": first_response["final_url"],
                     "http_status": first_response["status"],
@@ -491,6 +523,8 @@ def probe_stream(
                 max_segment_tries=max_segment_tries,
             )
         else:
+            if is_html_payload(first["data"]) or "text/html" in str(first.get("content_type") or "").casefold():
+                raise ProbeFailure("HTTP error", "Direct URL returned an HTML page, not media.", http_status=first["status"])
             result = {
                 "playable": True,
                 "redirected": first["final_url"] != url,
@@ -683,6 +717,8 @@ def apply_history(
         "manual_retest_recommended": manual_retest_recommended,
         "startup_seconds": probe.get("startup_seconds"),
         "probe_type": probe.get("probe_type", "Unknown"),
+        "quality": probe.get("quality") or {},
+        "recovered_since_previous_check": success and (previous or {}).get("actionable_failure") is True,
         "redirected": bool(probe.get("redirected")),
         "final_url": probe.get("final_url", entry.get("stream_url", "")),
         "http_status": probe.get("http_status"),

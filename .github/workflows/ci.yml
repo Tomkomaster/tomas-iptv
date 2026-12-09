@@ -64,6 +64,44 @@ jobs:
           )
           PY
 
+      - name: Smoke-test recovery reports with a bounded live health sample
+        run: |
+          python3 -m tools.healthcheck --health-policy data/health_policy.json --limit 8 --no-previous
+          python3 -m tools.stream_recovery
+          python3 -m tools.backup_readiness
+
+      - name: Review previous published health against current audit
+        run: |
+          python3 - <<'PY'
+          import csv
+          import json
+          from pathlib import Path
+          from tools.healthcheck import load_json_url, canonical_stream_url
+          from tools.stream_recovery import recovery_report
+          from tools.backup_readiness import backup_inventory
+          cfg = json.loads(Path("config.json").read_text(encoding="utf-8"))
+          previous = load_json_url((cfg.get("health") or {}).get("previous_url", ""))
+          if not previous or not isinstance(previous.get("streams"), list):
+              print("Published health snapshot unavailable; no historical retest claims.")
+              raise SystemExit(0)
+          with Path("public/audit.csv").open(encoding="utf-8-sig", newline="") as handle:
+              rows = list(csv.DictReader(handle))
+          stable = {canonical_stream_url(row.get("stream_url", "")) for row in rows
+                    if str(row.get("in_stable_playlist", "")).casefold() == "true"}
+          previous = dict(previous, streams=[row for row in previous["streams"]
+                          if canonical_stream_url(row.get("stream_url", "")) in stable])
+          recovery = recovery_report(rows, previous, {})
+          backup = backup_inventory(rows, previous, {})
+          print("Published health snapshot: " + json.dumps(previous.get("generated_at")))
+          print("Historical actionable recovery: " + json.dumps(recovery["summary"], sort_keys=True))
+          print("Historical manual retest channels: " + json.dumps([
+              [x["country"], x["channel"], x["status"], x["consecutive_failures"]]
+              for x in recovery["queue"] if x["manual_retest"]], ensure_ascii=False))
+          print("Existing backup candidate channels: " + json.dumps([
+              [x["country"], x["channel"], x["decision"], x["manual_retest"]]
+              for x in backup["candidate_tests"]], ensure_ascii=False))
+          PY
+
       - name: Validate research exports
         run: >-
           python3 -m tools.research_exports

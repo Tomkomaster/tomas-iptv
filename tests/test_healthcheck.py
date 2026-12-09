@@ -10,6 +10,7 @@ from healthcheck import (
     build_report,
     probe_stream,
     read_playlist,
+    variant_quality,
 )
 
 
@@ -32,7 +33,7 @@ class HealthHandler(BaseHTTPRequestHandler):
             self.send_header("Content-Type", "application/vnd.apple.mpegurl")
             self.end_headers()
             self.wfile.write(
-                b"#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1000000\nvariant.m3u8\n"
+                b'#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1000000,RESOLUTION=1280x720,FRAME-RATE=50,CODECS="avc1.64001f,mp4a.40.2"\nvariant.m3u8\n'
             )
             return
 
@@ -66,6 +67,13 @@ class HealthHandler(BaseHTTPRequestHandler):
             self.wfile.write(
                 b"#EXTM3U\n#EXT-X-TARGETDURATION:6\n#EXTINF:6,\nseg.ts\n"
             )
+            return
+
+        if self.path == "/html":
+            self.send_response(200)
+            self.send_header("Content-Type", "text/html")
+            self.end_headers()
+            self.wfile.write(b"<html>not a stream</html>")
             return
 
         if self.path == "/direct.bin":
@@ -110,6 +118,30 @@ class HealthcheckTests(unittest.TestCase):
             "group_title": "Hungary | General",
             "stream_url": self.base + path,
         }
+
+    def test_hls_declared_quality_is_selected_variant_only(self):
+        result = probe_stream({"stream_url": self.base + "/master.m3u8"})
+        self.assertTrue(result["success"])
+        self.assertEqual(result["quality"]["height"], 720)
+        self.assertEqual(result["quality"]["frame_rate"], 50)
+        self.assertEqual(result["quality"]["codecs"], "avc1.64001f,mp4a.40.2")
+        self.assertEqual(result["quality"]["evidence"], "hls_manifest_declared")
+
+    def test_variant_quality_does_not_invent_missing_attributes(self):
+        self.assertEqual(variant_quality("#EXTM3U", "x"), {})
+        self.assertEqual(variant_quality("#EXT-X-STREAM-INF:BANDWIDTH=1\na\n", "b"), {})
+
+    def test_direct_html_is_not_playable(self):
+        result = probe_stream({"stream_url": self.base + "/html"})
+        self.assertFalse(result["success"])
+        self.assertIn("HTML", result["detail"])
+
+    def test_recovery_requires_prior_actionable_failure(self):
+        result = apply_history({}, {"success": True, "status": "Online"},
+                               {"actionable_failure": True}, "2026-12-09")
+        self.assertTrue(result["recovered_since_previous_check"])
+        self.assertFalse(apply_history({}, {"success": True}, None, "2026-12-09")
+                         ["recovered_since_previous_check"])
 
     def test_media_playlist_fetches_real_segment(self):
         result = probe_stream(self.entry("/media.m3u8"), timeout=1, slow_start_seconds=1)
