@@ -73,6 +73,7 @@ jobs:
         run: |
           if python3 -c 'import json; from pathlib import Path; raise SystemExit(0 if (json.loads(Path("config.json").read_text()).get("health") or {}).get("enabled", True) else 1)'; then
             python3 -m tools.stream_recovery
+            python3 -m tools.backup_readiness
           else
             echo "Stream recovery skipped: health checking disabled."
           fi
