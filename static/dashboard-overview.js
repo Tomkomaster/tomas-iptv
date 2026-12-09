@@ -119,7 +119,7 @@
   window.addEventListener('hashchange',nav); nav();
   Promise.all(Object.entries(reports).map(async ([key,file]) => {
     try {
-      const response=await fetch(file,{cache:'no-store'});
+      const response=await window.IPTVReports.fetch(file,{cache:'no-store'});
       if(!response.ok) throw new Error('HTTP '+response.status);
       const value=await response.json();
       if(!value || typeof value!=='object' || Array.isArray(value)) throw new Error('Invalid report');
