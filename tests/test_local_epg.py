@@ -230,6 +230,26 @@ class LocalEpgTests(unittest.TestCase):
         )
         self.assertEqual(len(ozd), 3)
 
+    def test_mako_rejects_explicitly_stale_week(self):
+        lines = [
+            "2020.08.10. – 08.16.",
+            "Kedd 08.11.",
+            "18.00 News",
+            "19.00 Film",
+        ]
+        self.assertEqual(parse_mako(lines, date(2026, 8, 11)), [])
+
+    def test_mako_stops_at_later_day_even_if_tomorrow_missing(self):
+        lines = [
+            "2026.08.10. – 08.16.",
+            "Kedd 08.11.",
+            "18.00 News",
+            "Csütörtök 08.13.",
+            "19.00 Other day",
+        ]
+        programmes = parse_mako(lines, date(2026, 8, 11))
+        self.assertEqual([p.title for p in programmes], ["News"])
+
     def test_mako_selects_exact_day_and_accepts_dot_times(self):
         programmes = parse_mako(
             [
