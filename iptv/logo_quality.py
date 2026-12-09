@@ -149,6 +149,20 @@ class LogoRegistry:
             item for item in self.entries
             if all(evidence.get(key, "") == value for key, value in item["match"].items())
         ]
+        # A reviewed SD/HD logo belongs to the same channel identity, not
+        # exclusively to that encoding. Never strip geographic/feed variants.
+        # Exact and canonical selectors still take precedence.
+        if not any(item["priority"] >= 200 for item in matches) and evidence["tvg_id"]:
+            base = re.sub(r"@(?:sd|hd|fhd|uhd|4k|\d{3,4}p)$", "", evidence["tvg_id"])
+            variants = [
+                item for item in self.entries
+                if item["match_type"] == "country_tvg_id"
+                and item["match"]["country_code"] == evidence["country_code"]
+                and re.sub(r"@(?:sd|hd|fhd|uhd|4k|\d{3,4}p)$", "", item["match"]["tvg_id"]) == base
+            ]
+            if variants and len({item["logo"] for item in variants}) == 1:
+                matches.append({**variants[0], "priority": 150,
+                                "match_type": "country_quality_variant"})
         if not matches:
             return None
         highest = max(item["priority"] for item in matches)
