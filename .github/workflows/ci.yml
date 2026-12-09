@@ -64,6 +64,11 @@ jobs:
           )
           PY
 
+      - name: Smoke-test recovery reports with a bounded live health sample
+        run: |
+          python3 -m tools.healthcheck --health-policy data/health_policy.json --limit 8 --no-previous
+          python3 -m tools.stream_recovery
+
       - name: Validate research exports
         run: >-
           python3 -m tools.research_exports
