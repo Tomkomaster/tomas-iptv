@@ -24,6 +24,47 @@ def audit_row(channel, tvg_id, country, *, stable=False, decision="Needs review"
 
 
 class PriorityCoverageTests(unittest.TestCase):
+    def test_ambiguous_wanted_target_does_not_inherit_stable_feed(self):
+        rows = [
+            audit_row("DM Sat", "DMSat.rs", "RS", stable=True),
+            audit_row("DM Sat", "OtherSat.rs", "RS"),
+        ]
+        config = {"country_outputs": {"RS": "public/rs.m3u"}}
+        policy = {"schema_version": 1, "default_priority": "P3"}
+        wanted = [{"country_code": "RS", "channel": "DM Sat", "priority": "P1"}]
+        coverage = build_priority_coverage(
+            rows, config=config, priority_policy=policy, wanted_channels=wanted
+        )
+        tier = coverage["countries"]["RS"]["priorities"]["P1"]
+        self.assertEqual((tier["found"], tier["total"]), (0, 1))
+        self.assertEqual(tier["missing"][0]["status"], "IDENTITY REVIEW")
+        self.assertEqual(len(coverage["identity_review"]), 1)
+
+        wanted[0]["tvg_id"] = "DMSat.rs"
+        coverage = build_priority_coverage(
+            rows, config=config, priority_policy=policy, wanted_channels=wanted
+        )
+        tier = coverage["countries"]["RS"]["priorities"]["P1"]
+        self.assertEqual((tier["found"], tier["total"]), (1, 1))
+        self.assertEqual(coverage["identity_review"], [])
+
+    def test_ambiguous_policy_target_is_reported_without_aborting(self):
+        rows = [
+            audit_row("Twin", "TwinA.hu", "HU", stable=True),
+            audit_row("Twin", "TwinB.hu", "HU"),
+        ]
+        coverage = build_priority_coverage(
+            rows,
+            config={"country_outputs": {"HU": "public/hu.m3u"}},
+            priority_policy={"schema_version": 1, "default_priority": "P3",
+                             "entries": [{"country": "HU", "channel": "Twin", "priority": "P1"}]},
+            wanted_channels=[],
+        )
+        self.assertEqual(len(coverage["identity_review"]), 1)
+        self.assertIn("IDENTITY REVIEW", [
+            item["status"] for item in coverage["countries"]["HU"]["priorities"]["P1"]["missing"]
+        ])
+
     def test_counts_stable_targets_and_lists_missing_targets(self):
         rows = [
             audit_row("Alpha", "Alpha.hu", "HU", stable=True),

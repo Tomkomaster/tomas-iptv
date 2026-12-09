@@ -94,6 +94,7 @@
     {
       "country_code": "RS",
       "channel": "DM Sat",
+      "tvg_id": "DMSat.rs",
       "reason": "No Samsung-safe working feed is currently available from the tested Serbian candidates; find a compatible replacement feed."
     },
     {

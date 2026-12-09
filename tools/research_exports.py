@@ -41,6 +41,7 @@ STATUS_ORDER = {
     "CANDIDATES TO TEST": 2,
     "NO WORKING FEED": 3,
     "NOT RESEARCHED": 4,
+    "IDENTITY REVIEW": 5,
 }
 STATUS_ICON = {
     "WORKING": "✅",
@@ -48,6 +49,7 @@ STATUS_ICON = {
     "CANDIDATES TO TEST": "🟡",
     "NO WORKING FEED": "❌",
     "NOT RESEARCHED": "⚪",
+    "IDENTITY REVIEW": "⚠️",
 }
 STATUS_GUIDANCE = {
     "WORKING": (
@@ -196,6 +198,7 @@ def work_type_for_status(status: str) -> str:
         "PARTIAL": "Finish compatibility",
         "CANDIDATES TO TEST": "Test candidates",
         "NOT RESEARCHED": "Find first candidate",
+        "IDENTITY REVIEW": "Review channel identity",
         "NO WORKING FEED": "Hunt new source",
     }.get(status, "Review")
 
@@ -267,6 +270,8 @@ def group_channels(rows: list[dict[str, str]]) -> dict[str, list[dict[str, str]]
 def match_wanted_channels(
     grouped: dict[str, list[dict[str, str]]],
     wanted_channels: list[dict[str, str]] | None,
+    *,
+    strict: bool = True,
 ) -> tuple[dict[str, dict[str, str]], list[dict[str, str]]]:
     """Match wanted targets to audit groups without fuzzy or ambiguous guessing."""
     by_id: dict[tuple[str, str], list[str]] = {}
@@ -285,6 +290,13 @@ def match_wanted_channels(
 
     matched: dict[str, dict[str, str]] = {}
     unmatched: list[dict[str, str]] = []
+    conflicted_keys: set[str] = set()
+
+    def flag(wanted: dict[str, str], reason: str) -> None:
+        if strict:
+            raise ValueError(reason)
+        print(f"WARNING: {reason}")
+        unmatched.append({**wanted, "identity_review": reason})
 
     for wanted in wanted_channels or []:
         country = str(wanted.get("country_code") or "").strip().upper()
@@ -295,28 +307,35 @@ def match_wanted_channels(
         if wanted_id:
             candidates = by_id.get((country, wanted_id), [])
             if len(candidates) > 1:
-                raise ValueError(
-                    f"Wanted channel {country} {wanted.get('channel')!r} matches multiple "
-                    f"audit groups by tvg_id {wanted.get('tvg_id')!r}."
-                )
+                flag(wanted, f"Wanted channel {country} {wanted.get('channel')!r} matches multiple "
+                     f"audit groups by tvg_id {wanted.get('tvg_id')!r}: {', '.join(candidates)}.")
+                continue
 
-        if not candidates and wanted_name:
+        if not candidates and wanted_name and not wanted_id:
             candidates = by_name.get((country, wanted_name), [])
             if len(candidates) > 1:
-                raise ValueError(
-                    f"Wanted channel {country} {wanted.get('channel')!r} matches multiple "
-                    "audit groups by name; add an exact tvg_id to wanted_channels.json."
-                )
+                flag(wanted, f"Wanted channel {country} {wanted.get('channel')!r} matches multiple "
+                     f"audit groups by name: {', '.join(candidates)}; review exact tvg_id.")
+                continue
+
+        if wanted_id and not candidates and by_name.get((country, wanted_name)):
+            flag(wanted, f"Wanted channel {country} {wanted.get('channel')!r} has no exact "
+                 f"match for tvg_id {wanted.get('tvg_id')!r}; review named candidates "
+                 f"{', '.join(by_name[(country, wanted_name)])}.")
+            continue
 
         if not candidates:
             unmatched.append(wanted)
             continue
 
         key = candidates[0]
-        if key in matched:
-            raise ValueError(
-                f"Multiple wanted channel entries resolve to the same audit group {key}."
-            )
+        if key in matched or key in conflicted_keys:
+            reason = f"Multiple wanted channel entries resolve to the same audit group {key}."
+            if key in matched:
+                flag(matched.pop(key), reason)
+            flag(wanted, reason)
+            conflicted_keys.add(key)
+            continue
         matched[key] = wanted
 
     return matched, unmatched
@@ -400,7 +419,7 @@ def make_missing_rows(
 ) -> list[dict[str, object]]:
     output: list[dict[str, object]] = []
     compiled_priority = compile_research_priority_policy(priority_policy)
-    matched_wanted, unmatched_wanted = match_wanted_channels(grouped, wanted_channels)
+    matched_wanted, unmatched_wanted = match_wanted_channels(grouped, wanted_channels, strict=False)
 
     for group_key, rows in grouped.items():
         status = derive_channel_status(rows)
@@ -481,11 +500,13 @@ def make_missing_rows(
         output.append(missing_row)
 
     for wanted in unmatched_wanted:
+        identity_review = wanted.get("identity_review")
+        status = "IDENTITY REVIEW" if identity_review else "NOT RESEARCHED"
         missing_row = {
             "country": wanted["country_code"],
             "channel": wanted["channel"],
             "wanted": True,
-            "status": "NOT RESEARCHED",
+            "status": status,
             "tvg_id": wanted.get("tvg_id", ""),
             "known_feeds": 0,
             "current_candidates": 0,
@@ -496,8 +517,8 @@ def make_missing_rows(
             "unique_sources": 0,
             "sources": "",
             "last_tested": "",
-            "next_action": "Find the first candidate source/feed.",
-            "work_type": work_type_for_status("NOT RESEARCHED"),
+            "next_action": identity_review or "Find the first candidate source/feed.",
+            "work_type": work_type_for_status(status),
         }
         priority = target_priority(missing_row, compiled_priority, wanted)
         missing_row.update(
