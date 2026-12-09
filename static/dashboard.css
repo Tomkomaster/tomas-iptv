@@ -292,3 +292,9 @@ body.detail-view #overviewPanel,body.detail-view .legacy-metrics,body.detail-vie
 .history-chart h3 { font-size: 2rem; margin: 0; font-variant-numeric: tabular-nums; }
 .history-chart p { color: var(--muted); margin: 4px 0 12px; }
 #history .controls label { display: grid; gap: 5px; }
+
+.activity-list { display:grid; gap:8px; margin:12px 0; }
+.activity-event { display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; border:1px solid var(--border); border-radius:10px; padding:12px; background:var(--card); overflow-wrap:anywhere; }
+.activity-event p { margin:4px 0 0; font-size:.8rem; }
+#activityMore { cursor:pointer; }
+#activity .controls label { display:grid; gap:5px; }
