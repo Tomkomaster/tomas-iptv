@@ -83,11 +83,22 @@ class DashboardPresentationTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             public = Path(tmp)
             copy_dashboard_assets(public)
-            for name in ("dashboard.css", "dashboard.js"):
+            for name in ("dashboard.css", "dashboard.js", "dashboard-overview.js"):
                 generated = public / "static" / name
                 source = Path("static") / name
                 self.assertTrue(generated.is_file())
                 self.assertEqual(generated.read_bytes(), source.read_bytes())
+
+    def test_overview_preserves_navigation_downloads_and_accessibility(self):
+        template = Path("templates/dashboard.html").read_text(encoding="utf-8")
+        self.assertIn('src="static/dashboard-overview.js"', template)
+        self.assertIn('href="tv.m3u">Download stable playlist</a>', template)
+        self.assertIn('href="test.m3u">Testing playlist</a>', template)
+        self.assertIn('id="overviewMetrics" aria-live="polite"', template)
+        self.assertIn('id="overviewMarkets"', template)
+        self.assertIn('id="overviewProviders"', template)
+        self.assertIn('class="download-library panel"', template)
+        self.assertIn('id="nextWorkPanel"', template)
 
     def test_existing_build_api_still_exposes_make_dashboard(self):
         self.assertTrue(callable(build.make_dashboard))
