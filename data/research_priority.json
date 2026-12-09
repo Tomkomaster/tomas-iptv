@@ -71,7 +71,7 @@
     },
     {
       "country": "CZ",
-      "channel": "CNN Prima News",
+      "tvg_id": "CNNPrimaNews.cz",
       "priority": "P1",
       "reason": "Major Czech national news channel."
     },
@@ -125,7 +125,7 @@
     },
     {
       "country": "CZ",
-      "channel": "Prima Cool",
+      "tvg_id": "PrimaCool.cz",
       "priority": "P2",
       "reason": "Major Prima entertainment channel."
     },
@@ -137,7 +137,7 @@
     },
     {
       "country": "CZ",
-      "channel": "Prima Love",
+      "tvg_id": "PrimaLove.cz",
       "priority": "P2",
       "reason": "Major Prima entertainment channel."
     },
@@ -149,31 +149,31 @@
     },
     {
       "country": "CZ",
-      "channel": "Prima Show",
+      "tvg_id": "PrimaShow.cz",
       "priority": "P2",
       "reason": "Prima thematic entertainment channel worth testing before generic P3 channels."
     },
     {
       "country": "CZ",
-      "channel": "Prima Star",
+      "tvg_id": "PrimaStar.cz",
       "priority": "P2",
       "reason": "Prima thematic entertainment channel worth testing before generic P3 channels."
     },
     {
       "country": "CZ",
-      "channel": "Prima Zoom",
+      "tvg_id": "PrimaZoom.cz",
       "priority": "P2",
       "reason": "Major Czech documentary channel from the Prima family."
     },
     {
       "country": "CZ",
-      "channel": "Televize Seznam",
+      "tvg_id": "TelevizeSeznam.cz",
       "priority": "P2",
       "reason": "Established Czech national general, news and entertainment channel."
     },
     {
       "country": "CZ",
-      "channel": "TV Barrandov",
+      "tvg_id": "TVBarrandov.cz",
       "priority": "P2",
       "reason": "Established Czech national general-entertainment channel."
     },
@@ -191,7 +191,7 @@
     },
     {
       "country": "CZ",
-      "channel": "BBC Earth Czechia",
+      "tvg_id": "BBCEarth.uk@Czechia",
       "priority": "P2",
       "reason": "Major documentary channel with Czech-market relevance."
     },
@@ -203,7 +203,7 @@
     },
     {
       "country": "CZ",
-      "channel": "History2",
+      "tvg_id": "History2.cz",
       "priority": "P2",
       "reason": "Major documentary/history channel."
     },
@@ -227,7 +227,7 @@
     },
     {
       "country": "CZ",
-      "channel": "AXN CEE Czech Republic",
+      "tvg_id": "AXNCEE.es@CzechRepublic",
       "priority": "P2",
       "reason": "Major entertainment channel with a Czech-market feed."
     },
