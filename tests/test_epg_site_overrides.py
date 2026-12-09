@@ -66,6 +66,30 @@ class EpgSiteOverrideTests(unittest.TestCase):
             self.assertEqual(channel.get("xmltv_id"), "Antena3CNN.ro")
             self.assertEqual(channel.get("site_id"), "antena-3-cnn")
 
+    def test_reviewed_slovak_rows_map_exact_ids(self):
+        expected = {"JOJSport2.sk": "joj_sport_2", "LifeTv.sk@SD": "life_tv",
+                    "TV9.sk@SD": "tv9"}
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            playlist = root / "sk.m3u"
+            playlist.write_text("#EXTM3U\n" + "".join(
+                f'#EXTINF:-1 tvg-id="{tvg_id}",{tvg_id}\nhttps://example.test/{index}\n'
+                for index, tvg_id in enumerate(expected)
+            ), encoding="utf-8")
+            site = root / "epg" / "sites" / "webtv.sk"
+            site.mkdir(parents=True)
+            (site / "webtv.sk.channels.xml").write_text(
+                '<channels><channel site="webtv.sk" site_id="joj_sport_2" lang="sk" xmltv_id="">JOJ Šport 2</channel></channels>',
+                encoding="utf-8")
+            result = prepare_epg_channels(
+                playlist_path=playlist, epg_root=root / "epg",
+                sites=["webtv.sk"], output_path=root / "channels.xml",
+                report_path=root / "coverage.json",
+                site_override_root=Path(__file__).resolve().parents[1] / "data" / "epg_site_overrides")
+            self.assertEqual(result["match_types"], {"exact": 3})
+            self.assertEqual({row.get("xmltv_id"): row.get("site_id")
+                              for row in ET.parse(root / "channels.xml").getroot()}, expected)
+
     def test_pinned_upstream_exact_mapping_keeps_priority(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
