@@ -8,6 +8,33 @@ from wanted_channels import compile_wanted_channels
 
 
 class WantedChannelTests(unittest.TestCase):
+    def test_duplicate_names_are_quarantined_in_missing_export(self):
+        rows = [
+            {"channel": "DM Sat", "tvg_id": "DMSat.rs", "playlist_country_code": "RS"},
+            {"channel": "DM Sat", "tvg_id": "OtherSat.rs", "playlist_country_code": "RS"},
+        ]
+        grouped = research_exports.group_channels(rows)
+        wanted = [{"country_code": "RS", "channel": "DM Sat", "priority": "P1"}]
+        with self.assertRaises(ValueError):
+            research_exports.match_wanted_channels(grouped, wanted)
+        matched, unmatched = research_exports.match_wanted_channels(grouped, wanted, strict=False)
+        self.assertEqual(matched, {})
+        self.assertIn("multiple audit groups", unmatched[0]["identity_review"])
+        missing = research_exports.make_missing_rows(grouped, wanted_channels=wanted)
+        target = next(item for item in missing if item["wanted"])
+        self.assertEqual(target["status"], "IDENTITY REVIEW")
+        self.assertEqual(target["work_type"], "Review channel identity")
+        self.assertIn("exact tvg_id", target["next_action"])
+
+    def test_exact_id_does_not_fall_back_to_different_id(self):
+        grouped = research_exports.group_channels([
+            {"channel": "DM Sat", "tvg_id": "OtherSat.rs", "playlist_country_code": "RS"}
+        ])
+        wanted = [{"country_code": "RS", "channel": "DM Sat", "tvg_id": "DMSat.rs"}]
+        matched, unmatched = research_exports.match_wanted_channels(grouped, wanted, strict=False)
+        self.assertEqual(matched, {})
+        self.assertIn("no exact match", unmatched[0]["identity_review"])
+
     def test_catalog_validation_and_normalization(self):
         compiled = compile_wanted_channels(
             {
