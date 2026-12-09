@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<channels>
+  <!-- Exact site rows from IPTV-org EPG revision 15965406e3d950433788a085a15ab256a8e0035d, sites/webtv.sk/webtv.sk.channels.xml. Only blank xmltv_id values are filled; site_id and language are unchanged. -->
+  <channel site="webtv.sk" site_id="joj_sport_2" lang="sk" xmltv_id="JOJSport2.sk">JOJ Šport 2</channel>
+  <channel site="webtv.sk" site_id="life_tv" lang="sk" xmltv_id="LifeTv.sk@SD">Life TV</channel>
+  <channel site="webtv.sk" site_id="tv9" lang="sk" xmltv_id="TV9.sk@SD">TV 9</channel>
+</channels>
