@@ -35,6 +35,7 @@
       <a href="#languages">Languages</a>
       <a href="#sources">Sources</a>
       <a href="#changes">Changes</a>
+      <a href="#history">History</a>
       <a href="#inventory">Inventory</a>
     </nav>
   </div>
@@ -569,6 +570,20 @@
   <p><a href="#source-reliability">Open source concentration reliability →</a></p>
   </section>
 
+  <section id="history" class="dashboard-section" aria-labelledby="historyHeading">
+    <h2 id="historyHeading">Collection history</h2>
+    <p class="muted">Latest successful published snapshot per UTC day. Missing days are not interpolated.</p>
+    <div class="controls">
+      <label>Period<select id="historyPeriod"><option value="7">7 days</option><option value="30" selected>30 days</option><option value="90">90 days</option><option value="365">365 days</option></select></label>
+      <label>Country<select id="historyCountry"><option value="">All markets</option></select></label>
+      <label>Metric<select id="historyMetric"><option value="stable_channels">Stable channels</option><option value="streams">Playable stream checks (%)</option><option value="epg">Programme presence (%)</option><option value="fresh_epg">Unexpired programme coverage (%)</option><option value="logos">Logo URL coverage (%)</option></select></label>
+    </div>
+    <p id="historyStatus" role="status" class="muted">Open history to load daily snapshots.</p>
+    <div id="historyChart" class="panel history-chart"></div>
+    <details class="panel"><summary>Daily data table</summary><div class="table-wrap"><table><thead><tr><th>Date (UTC)</th><th>Value</th><th>Count / denominator</th></tr></thead><tbody id="historyRows"></tbody></table></div></details>
+    <p><a href="collection-history.json">Download historical statistics (JSON)</a></p>
+  </section>
+
   <section id="changes" class="dashboard-section">
   <h2>Changes since previous build</h2>
   @@CHANGE_HTML@@
@@ -664,5 +679,6 @@
 <script src="static/dashboard-overview.js" defer></script>
 <script src="static/personal-collections.js" defer></script>
 <script src="static/channel-browser.js" defer></script>
+<script src="static/collection-history.js" defer></script>
 </body>
 </html>
