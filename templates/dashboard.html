@@ -28,6 +28,7 @@
       <a href="#candidates">Candidates</a>
       <a href="#health">Stream health</a>
       <a href="#epg">EPG</a>
+      <a href="#providers">Providers</a>
       <a href="#logos">Logos</a>
       <a href="#manual">Manual verification</a>
       <a href="#identities">Identities</a>
@@ -36,6 +37,7 @@
       <a href="#sources">Sources</a>
       <a href="#changes">Changes</a>
       <a href="#history">History</a>
+      <a href="#activity">Activity</a>
       <a href="#inventory">Inventory</a>
     </nav>
   </div>
@@ -89,7 +91,7 @@
         <h3 id="providerHeading">EPG provider watch</h3>
         <p class="muted">Selected mappings, not a full provider availability test.</p>
         <div id="overviewProviders">Loading provider report…</div>
-        <p><a href="#epg">Explore EPG quality</a> · <a href="epg-provider-monitor.json">Provider history</a></p>
+        <p><a href="#epg">Explore EPG quality</a> · <a href="#providers">Provider health</a></p>
       </section>
     </div>
     <p id="overviewReportNote" class="muted" role="status">Reports are loaded independently; missing data is not treated as zero.</p>
@@ -584,6 +586,43 @@
     <p><a href="collection-history.json">Download historical statistics (JSON)</a></p>
   </section>
 
+  <section id="providers" class="dashboard-section" aria-labelledby="providersHeading">
+    <h2 id="providersHeading">EPG provider health</h2>
+    <p class="muted">Published observations only. Selected mappings are not a complete provider availability test. HTTP errors are captured log counts, not a request failure rate.</p>
+    <div id="providerHealthSummary" class="audit-summary"></div>
+    <div class="controls">
+      <label>Provider search<input id="providerSearch" type="search" placeholder="Provider name"></label>
+      <label>Status<select id="providerStatus"><option value="">All statuses</option><option value="healthy">Healthy</option><option value="degraded">Partial coverage</option><option value="no_live_data">No live data</option><option value="grab_data_available">Grab data available</option><option value="not_observed">Not observed</option></select></label>
+    </div>
+    <p id="providerHealthNote" role="status" class="muted">Open provider health to load observations.</p>
+    <div class="table-wrap"><table><thead><tr><th>Provider</th><th>Status</th><th>Live / mapped</th><th>Retained</th><th>HTTP errors</th><th>Maintenance advice</th></tr></thead><tbody id="providerHealthRows"></tbody></table></div>
+    <section class="panel provider-detail">
+      <h3>Provider history</h3>
+      <div class="controls"><label>Provider<select id="providerHistorySelect"></select></label></div>
+      <p class="muted">Latest observation per UTC date; up to 30 observed dates. No observation is not an outage.</p>
+      <div id="providerHistoryChart" class="history-chart"></div>
+      <div class="table-wrap"><table><thead><tr><th>Date (UTC)</th><th>Status</th><th>Live / mapped</th><th>Retained</th><th>HTTP errors</th></tr></thead><tbody id="providerHistoryRows"></tbody></table></div>
+      <h3>Selected channel mappings without unexpired programmes</h3>
+      <p id="providerGapNote" class="muted"></p>
+      <div class="table-wrap"><table><thead><tr><th>Country</th><th>TVG ID</th><th>Continuity status</th></tr></thead><tbody id="providerGapRows"></tbody></table></div>
+    </section>
+    <p><a href="epg-provider-monitor.json">Provider monitoring JSON</a> · <a href="epg-continuity.json">Continuity JSON</a></p>
+  </section>
+
+  <section id="activity" class="dashboard-section" aria-labelledby="activityHeading">
+    <h2 id="activityHeading">Collection activity</h2>
+    <p class="muted">Changes observed between published builds. Playback checks are advisory; logo changes refer to URL presence.</p>
+    <div class="controls">
+      <label>Country<select id="activityCountry"><option value="">All markets</option></select></label>
+      <label>Event<select id="activityKind"><option value="">All events</option></select></label>
+      <label>Search<input id="activitySearch" type="search" placeholder="Channel name"></label>
+    </div>
+    <p id="activityStatus" role="status" class="muted">Open activity to load observations.</p>
+    <div id="activityList" class="activity-list"></div>
+    <button id="activityMore" type="button" hidden>Show more events</button>
+    <p><a href="collection-activity.json">Download activity report (JSON)</a></p>
+  </section>
+
   <section id="changes" class="dashboard-section">
   <h2>Changes since previous build</h2>
   @@CHANGE_HTML@@
@@ -680,5 +719,7 @@
 <script src="static/personal-collections.js" defer></script>
 <script src="static/channel-browser.js" defer></script>
 <script src="static/collection-history.js" defer></script>
+<script src="static/collection-activity.js" defer></script>
+<script src="static/provider-health.js" defer></script>
 </body>
 </html>
