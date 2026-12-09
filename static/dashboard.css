@@ -255,3 +255,23 @@ body.detail-view #overviewPanel,body.detail-view .legacy-metrics,body.detail-vie
 @media(max-width:900px) { .overview-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } .overview-panels { grid-template-columns:1fr; } }
 @media(max-width:540px) { .site-header { align-items:flex-start; flex-direction:column; gap:14px; } .overview-metric { padding:12px; } .overview-panel { padding:12px; } .market-row { grid-template-columns:2.4rem minmax(0,1fr) minmax(0,1fr); gap:7px; } }
 @media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
+
+/* Stable channel browser */
+.browser-controls label { display:grid; gap:5px; font-size:.8rem; color:var(--muted); font-weight:650; }
+.browser-controls input,.browser-controls select { min-width:0; font-size:.9rem; }
+.browser-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(min(100%,235px),1fr)); gap:12px; }
+.browser-card { min-width:0; display:flex; flex-direction:column; padding:14px; gap:10px; background:var(--card); border:1px solid var(--border); border-radius:12px; }
+.browser-art { height:84px; background:var(--bg); border:1px solid var(--border); border-radius:8px; display:grid; place-items:center; overflow:hidden; }
+.browser-art > * { grid-area:1/1; }
+.browser-art img { max-width:90%; max-height:68px; object-fit:contain; }
+.browser-placeholder { color:var(--muted); font-weight:750; font-size:1.55rem; }
+.browser-label h3 { margin:0; font-size:1.03rem; overflow-wrap:anywhere; }
+.browser-label p { margin:4px 0 0; font-size:.8rem; overflow-wrap:anywhere; }
+.browser-facts { display:flex; flex-wrap:wrap; gap:5px; }
+.browser-card details { margin-top:auto; border-top:1px solid var(--border); padding-top:9px; font-size:.83rem; }
+.browser-card summary { cursor:pointer; font-weight:650; }
+.browser-card dl { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.4fr); gap:6px; margin:9px 0 0; }
+.browser-card dt { color:var(--muted); }
+.browser-card dd { margin:0; overflow-wrap:anywhere; }
+#browserMore { margin-top:14px; cursor:pointer; }
+@media(max-width:540px) { .browser-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; } .browser-card { padding:9px; } .browser-card dl { grid-template-columns:1fr; gap:3px; } .browser-card dd { margin-bottom:5px; } .browser-facts .badge { white-space:normal; } }

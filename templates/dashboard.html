@@ -23,6 +23,7 @@
   <div class="dashboard-toolbar" aria-label="Dashboard navigation">
     <nav class="dashboard-view-tabs" aria-label="Dashboard view">
       <a href="#overview">Overview</a>
+      <a href="#browser">Channel browser</a>
       <a href="#attention">Needs attention</a>
       <a href="#candidates">Candidates</a>
       <a href="#health">Stream health</a>
@@ -573,6 +574,23 @@
   @@CHANGE_HTML@@
   </section>
 
+  <section id="browser" class="dashboard-section" aria-labelledby="browserHeading">
+    <h2 id="browserHeading">Channel browser</h2>
+    <p class="muted">Stable collection only. Network checks are advisory, and quality is declared by the HLS manifest, not decoded video.</p>
+    <div class="controls browser-controls">
+      <label>Search<input id="browserSearch" type="search" placeholder="Channel or TVG ID"></label>
+      <label>Country<select id="browserCountry"><option value="">All countries</option></select></label>
+      <label>Category<select id="browserCategory"><option value="">All categories</option></select></label>
+      <label>EPG<select id="browserEpg"><option value="">All EPG states</option><option value="live">Live</option><option value="retained">Retained</option><option value="unavailable">Unavailable</option><option value="unknown">Not assessed</option></select></label>
+      <label>Logo<select id="browserLogo"><option value="">All logos</option><option value="present">Logo URL present</option><option value="missing">Missing</option></select></label>
+      <label>Sort<select id="browserSort"><option value="name">Name A–Z</option><option value="country">Country then name</option></select></label>
+    </div>
+    <p id="browserCount" role="status" class="muted">Loading stable channel inventory…</p>
+    <div id="browserGrid" class="browser-grid"></div>
+    <button id="browserMore" type="button" hidden>Show more channels</button>
+    <noscript><p>JavaScript is required for the channel browser. Use the existing <a href="#inventory">inventory</a> instead.</p></noscript>
+  </section>
+
   <section id="inventory" class="dashboard-section">
   <h2>Channel inventory</h2>
   <p class="muted">
@@ -622,5 +640,6 @@
 
 <script src="static/dashboard.js" defer></script>
 <script src="static/dashboard-overview.js" defer></script>
+<script src="static/channel-browser.js" defer></script>
 </body>
 </html>

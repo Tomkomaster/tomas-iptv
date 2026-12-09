@@ -23,7 +23,8 @@ jobs:
         run: |
           node --check static/dashboard.js
           node --check static/dashboard-overview.js
-          node --test tests/test_dashboard_overview.cjs
+          node --check static/channel-browser.js
+          node --test tests/test_dashboard_overview.cjs tests/test_channel_browser.cjs
 
       - name: Validate repository health policy
         shell: bash

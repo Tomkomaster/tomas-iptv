@@ -231,6 +231,7 @@ def build_report_context(
             "canonical_id": entry.get("canonical_id", ""),
             "tvg_id": entry.get("tvg_id", ""),
             "logo": entry.get("logo", ""),
+            "group_title": entry.get("group_title", ""),
             "logo_quality": entry.get("logo_quality", ""),
             "logo_match_type": entry.get("logo_match_type", ""),
             "logo_provenance": entry.get("logo_provenance", ""),
