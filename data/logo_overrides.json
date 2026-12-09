@@ -468,6 +468,69 @@
       "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/National_Geographic_Wild_Logo_2019.svg/960px-National_Geographic_Wild_Logo_2019.svg.png",
       "source": "National Geographic Wild European branding; Commons PD-textlogo; https://commons.wikimedia.org/wiki/File:National_Geographic_Wild_Logo_2019.svg",
       "note": "Reviewed visible artwork and source page 2026-12-09; country-scoped exact channel name; no TVG ID assigned. Trademark rights remain with owners."
+    },
+    {
+      "match": {
+        "country_code": "CZ",
+        "tvg_id": "Rebel.cz@SD"
+      },
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Rebel_TV_logo.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Rebel_TV_logo.png; Alík2002; CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/; original unmodified PNG; trademark rights reserved.",
+      "note": "Exact country and channel ID; image and source page reviewed 2026-12-09; externally linked artwork, no local copy."
+    },
+    {
+      "match": {
+        "country_code": "CZ",
+        "tvg_id": "Relax.cz@SD"
+      },
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Relax_logo.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Relax_logo.png; Alík2002; CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/; original unmodified PNG; trademark rights reserved.",
+      "note": "Exact country and channel ID; image and source page reviewed 2026-12-09; externally linked artwork, no local copy."
+    },
+    {
+      "match": {
+        "country_code": "CZ",
+        "tvg_id": "Ocko.cz@SD"
+      },
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/2/20/%C3%93%C4%8Dko_logo_2012.png",
+      "source": "https://commons.wikimedia.org/wiki/File:%C3%93%C4%8Dko_logo_2012.png; Alík2002; CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/; original unmodified PNG; trademark rights reserved.",
+      "note": "Exact country and channel ID; image and source page reviewed 2026-12-09; externally linked artwork, no local copy."
+    },
+    {
+      "match": {
+        "country_code": "RS",
+        "tvg_id": "N1.rs"
+      },
+      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/N1_logo.svg/330px-N1_logo.svg.png",
+      "source": "Adria News S.à r.l., n1info.com; Commons PD-textlogo; PNG rendering; https://commons.wikimedia.org/wiki/File:N1_logo.svg",
+      "note": "Exact country and channel ID; image and source page reviewed 2026-12-09; externally linked artwork, no local copy."
+    },
+    {
+      "match": {
+        "country_code": "HU",
+        "tvg_id": "OzdiVarosiTV.hu"
+      },
+      "logo": "https://www.ovtv.eu/images/headers/ovtv_fejlec_2018.png",
+      "source": "Ózdi Városi Televízió official website header artwork https://www.ovtv.eu/; broadcaster rights retained",
+      "note": "Exact country and channel ID; image and source page reviewed 2026-12-09; externally linked artwork, no local copy."
+    },
+    {
+      "match": {
+        "country_code": "HU",
+        "tvg_id": "CeglediVarosiTelevizio.hu"
+      },
+      "logo": "https://www.lastminutemedia.hu/image/cache/catalog/2022/cegl%C3%A9ditv-550x550w.jpg",
+      "source": "Ceglédi Városi Televízió logo shown in media sales listing https://www.lastminutemedia.hu/televizio/regionalis/cegledi-varositelevizio-hu-hu; image rights retained",
+      "note": "Exact country and channel ID; image and source page reviewed 2026-12-09; externally linked artwork, no local copy."
+    },
+    {
+      "match": {
+        "country_code": "HU",
+        "tvg_id": "DTV.hu"
+      },
+      "logo": "https://onlinestream.live/logos/4247.png",
+      "source": "Debrecen Televízió artwork from station listing https://onlinestream.live/debrecen-televizio/online/4247-1; station identity confirmed by link to dehir.hu/dtv; image rights retained",
+      "note": "Exact country and channel ID; image and source page reviewed 2026-12-09; externally linked artwork, no local copy."
     }
   ]
 }
