@@ -405,6 +405,9 @@ jobs:
           )
           PY
 
+      - name: Record daily collection history
+        run: python3 -m tools.collection_history
+
       - name: Retain validated release snapshot
         uses: actions/upload-artifact@v4
         with:
