@@ -19,6 +19,12 @@ jobs:
       - name: Run unit tests
         run: python3 run_tests.py
 
+      - name: Validate dashboard JavaScript and overview metrics
+        run: |
+          node --check static/dashboard.js
+          node --check static/dashboard-overview.js
+          node --test tests/test_dashboard_overview.cjs
+
       - name: Validate repository health policy
         shell: bash
         run: |
