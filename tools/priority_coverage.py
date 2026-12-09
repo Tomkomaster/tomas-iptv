@@ -28,6 +28,7 @@ STATUS_LABELS = {
     "CANDIDATES TO TEST": "Candidates still need testing",
     "NO WORKING FEED": "No working feed",
     "NOT RESEARCHED": "Not researched yet",
+    "IDENTITY REVIEW": "Ambiguous channel identity — manual review required",
 }
 FLAG_BY_COUNTRY = {
     "HU": "🇭🇺",
@@ -64,8 +65,10 @@ def _same_target(left: dict, right: dict) -> bool:
     )
     if not left_country or left_country != right_country:
         return False
-    if left_id and right_id and left_id == right_id:
-        return True
+    if (left.get("status") == "IDENTITY REVIEW") != (right.get("status") == "IDENTITY REVIEW"):
+        return False
+    if left_id and right_id:
+        return left_id == right_id
     return bool(left_name and right_name and left_name == right_name)
 
 
@@ -223,11 +226,11 @@ def build_priority_coverage(
 ) -> dict:
     grouped = group_channels(audit_rows)
     compiled_priority = compile_research_priority_policy(priority_policy)
-    matched_wanted, unmatched_wanted = match_wanted_channels(grouped, wanted_channels)
+    matched_wanted, unmatched_wanted = match_wanted_channels(grouped, wanted_channels, strict=False)
     policy_targets = _policy_targets(priority_policy)
     unmatched_policy_targets: list[dict[str, str]] = []
     for policy_target in policy_targets:
-        _, unmatched = match_wanted_channels(grouped, [policy_target])
+        _, unmatched = match_wanted_channels(grouped, [policy_target], strict=False)
         unmatched_policy_targets.extend(unmatched)
 
     targets: list[dict] = []
@@ -274,7 +277,7 @@ def build_priority_coverage(
                 "channel": wanted.get("channel", "") or wanted.get("tvg_id", ""),
                 "tvg_id": wanted.get("tvg_id", ""),
                 "priority": priority,
-                "status": "NOT RESEARCHED",
+                "status": "IDENTITY REVIEW" if wanted.get("identity_review") else "NOT RESEARCHED",
             },
         )
 
@@ -286,7 +289,7 @@ def build_priority_coverage(
                 "channel": target.get("channel", "") or target.get("tvg_id", ""),
                 "tvg_id": target.get("tvg_id", ""),
                 "priority": target.get("priority", ""),
-                "status": "NOT RESEARCHED",
+                "status": "IDENTITY REVIEW" if target.get("identity_review") else "NOT RESEARCHED",
             },
         )
 
@@ -329,6 +332,10 @@ def build_priority_coverage(
 
     return {
         "schema_version": 1,
+        "identity_review": [
+            target for target in unmatched_wanted + unmatched_policy_targets
+            if target.get("identity_review")
+        ],
         "definition": "found means at least one stable family feed (WORKING)",
         "logo_metric": {
             "definition": (
