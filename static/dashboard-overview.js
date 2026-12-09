@@ -111,6 +111,7 @@
     const hash=location.hash || '#overview';
     const target=document.getElementById(hash.slice(1));
     document.body.classList.toggle('detail-view',!!target?.classList.contains('dashboard-section'));
+    document.body.classList.toggle('independent-view',['#browser','#history','#activity','#providers'].includes(hash));
     for (const link of document.querySelectorAll('.dashboard-view-tabs a')) {
       if(link.getAttribute('href')===hash) link.setAttribute('aria-current','page');
       else link.removeAttribute('aria-current');
