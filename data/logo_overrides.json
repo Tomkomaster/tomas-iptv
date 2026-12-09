@@ -306,6 +306,69 @@
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/%C4%8CT-D_logo.svg/960px-%C4%8CT-D_logo.svg.png",
       "source": "Česká televize official logo-download page; clean PNG rendering of the ČT :D identity",
       "note": "P2; shared ČT :D/ČT art service row; manually reviewed 2026-08-13"
+    },
+    {
+      "match": {
+        "country_code": "SK",
+        "tvg_id": "Markiza.sk"
+      },
+      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Mark%C3%ADza_(2022).svg/960px-Mark%C3%ADza_(2022).svg.png",
+      "source": "TV Markíza, 2022 logo, Commons public-domain textlogo; https://commons.wikimedia.org/wiki/File:Mark%C3%ADza_(2022).svg",
+      "note": "Reviewed broadcaster-attributed artwork and file image, 2026-12-09; exact stable identity."
+    },
+    {
+      "match": {
+        "country_code": "SK",
+        "tvg_id": "MarkizaDajto.sk"
+      },
+      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Mark%C3%ADza_Dajto_(2022).svg/960px-Mark%C3%ADza_Dajto_(2022).svg.png",
+      "source": "TV Markíza, Dajto 2022 logo, Commons public-domain textlogo; https://commons.wikimedia.org/wiki/File:Mark%C3%ADza_Dajto_(2022).svg",
+      "note": "Reviewed broadcaster-attributed artwork and file image, 2026-12-09; exact stable identity."
+    },
+    {
+      "match": {
+        "country_code": "SK",
+        "tvg_id": "MarkizaDoma.sk"
+      },
+      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Mark%C3%ADza_Doma_(2022).svg/960px-Mark%C3%ADza_Doma_(2022).svg.png",
+      "source": "TV Markíza, Doma 2022 logo, Commons public-domain textlogo; https://commons.wikimedia.org/wiki/File:Mark%C3%ADza_Doma_(2022).svg",
+      "note": "Reviewed broadcaster-attributed artwork and file image, 2026-12-09; exact stable identity."
+    },
+    {
+      "match": {
+        "country_code": "SK",
+        "tvg_id": "MarkizaKrimi.sk"
+      },
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Logo_Mark%C3%ADza_KRIMI.png",
+      "source": "TV Markíza, Commons CC0 file; https://commons.wikimedia.org/wiki/File:Logo_Mark%C3%ADza_KRIMI.png",
+      "note": "Reviewed broadcaster-attributed artwork and file image, 2026-12-09; exact stable identity."
+    },
+    {
+      "match": {
+        "country_code": "SK",
+        "tvg_id": "TA3.sk"
+      },
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/3/34/Ta3-logo-png.png",
+      "source": "TA3, Commons CC BY 3.0 https://creativecommons.org/licenses/by/3.0/; unmodified; https://commons.wikimedia.org/wiki/File:Ta3-logo-png.png",
+      "note": "Reviewed broadcaster-attributed artwork and file image, 2026-12-09; exact stable identity."
+    },
+    {
+      "match": {
+        "country_code": "HU",
+        "tvg_id": "M4Sport.hu@SD"
+      },
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/d/db/M4_Sport_2025.png",
+      "source": "M4 Sport, Commons CC BY 4.0 https://creativecommons.org/licenses/by/4.0/; unmodified; https://commons.wikimedia.org/wiki/File:M4_Sport_2025.png",
+      "note": "Reviewed broadcaster-attributed artwork and file image, 2026-12-09; exact stable identity."
+    },
+    {
+      "match": {
+        "country_code": "SK",
+        "tvg_id": "JOJWAU.sk"
+      },
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Logo_JOJ_Krimi.png",
+      "source": "JOJ Group, 2026 JOJ Krimi logo, Commons public-domain textlogo; legacy WAU ID verified by published display name; https://commons.wikimedia.org/wiki/File:Logo_JOJ_Krimi.png",
+      "note": "Reviewed broadcaster-attributed artwork and file image, 2026-12-09; exact stable identity."
     }
   ]
 }
