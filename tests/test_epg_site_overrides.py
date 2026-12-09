@@ -123,6 +123,56 @@ class EpgSiteOverrideTests(unittest.TestCase):
             self.assertEqual({row.get("xmltv_id"): (row.get("site"), row.get("site_id"))
                               for row in ET.parse(root / "channels.xml").getroot()}, expected)
 
+    def test_reviewed_only_provider_excludes_unapproved_names_and_ids(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            playlist = root / "hu.m3u"
+            playlist.write_text(
+                '#EXTM3U\n#EXTINF:-1 tvg-id="KecskemetiTV.hu@SD",Kecskeméti Televízió\nhttps://example.test/1\n'
+                '#EXTINF:-1 tvg-id="Other.hu",Other\nhttps://example.test/2\n'
+                '#EXTINF:-1 tvg-id="Explicit.hu",Explicit\nhttps://example.test/3\n',
+                encoding="utf-8")
+            site = root / "epg" / "sites" / "port.hu"
+            site.mkdir(parents=True)
+            (site / "port.hu.channels.xml").write_text(
+                '<channels>'
+                '<channel site="port.hu" site_id="196" lang="hu" xmltv_id="">Kecskeméti Televízió</channel>'
+                '<channel site="port.hu" site_id="278" lang="hu" xmltv_id="">Gyöngyösi TV</channel>'
+                '<channel site="port.hu" site_id="297" lang="hu" xmltv_id="">Balaton Televízió</channel>'
+                '<channel site="port.hu" site_id="999" lang="hu" xmltv_id="">Other</channel>'
+                '<channel site="port.hu" site_id="998" lang="hu" xmltv_id="Explicit.hu">Explicit</channel>'
+                '</channels>', encoding="utf-8")
+            report = prepare_epg_channels(
+                playlist_path=playlist, epg_root=root / "epg",
+                sites=["reviewed:port.hu"], output_path=root / "channels.xml",
+                report_path=root / "coverage.json",
+                site_override_root=Path(__file__).resolve().parents[1] / "data" / "epg_site_overrides")
+            self.assertEqual(report["matched_tvg_ids"], 1)
+            self.assertEqual(set(report["unmatched_tvg_ids"]), {"Other.hu", "Explicit.hu"})
+            self.assertEqual(ET.parse(root / "channels.xml").getroot()[0].get("site_id"), "196")
+
+    def test_reviewed_only_provider_rejects_unverified_site_row(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            playlist = root / "hu.m3u"
+            playlist.write_text('#EXTM3U\n#EXTINF:-1 tvg-id="Example.hu",Example\nhttps://example.test/1\n',
+                                encoding="utf-8")
+            site = root / "epg" / "sites" / "port.hu"
+            site.mkdir(parents=True)
+            (site / "port.hu.channels.xml").write_text(
+                '<channels><channel site="port.hu" site_id="1" lang="hu" xmltv_id="">Example</channel></channels>',
+                encoding="utf-8")
+            overrides = root / "overrides" / "port.hu"
+            overrides.mkdir(parents=True)
+            (overrides / "reviewed.channels.xml").write_text(
+                '<channels><channel site="port.hu" site_id="2" lang="hu" xmltv_id="Example.hu">Example</channel></channels>',
+                encoding="utf-8")
+            with self.assertRaisesRegex(RuntimeError, "Unverified reviewed EPG row"):
+                prepare_epg_channels(
+                    playlist_path=playlist, epg_root=root / "epg",
+                    sites=["reviewed:port.hu"], output_path=root / "channels.xml",
+                    report_path=root / "coverage.json", site_override_root=root / "overrides")
+
     def test_pinned_upstream_exact_mapping_keeps_priority(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
