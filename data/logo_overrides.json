@@ -531,6 +531,24 @@
       "logo": "https://onlinestream.live/logos/4247.png",
       "source": "Debrecen Televízió artwork from station listing https://onlinestream.live/debrecen-televizio/online/4247-1; station identity confirmed by link to dehir.hu/dtv; image rights retained",
       "note": "Exact country and channel ID; image and source page reviewed 2026-12-09; externally linked artwork, no local copy."
+    },
+    {
+      "match": {
+        "country_code": "HU",
+        "tvg_id": "NYTV.hu"
+      },
+      "logo": "https://onlinestream.live/logos/1853.png",
+      "source": "Station logo listing https://onlinestream.live/nyiregyhazi-televizio/online/1853-1; station website nyiregyhazitv.hu; image rights retained",
+      "note": "Exact country and channel ID; image and listing reviewed 2026-12-09; third-party hosted artwork, not asserted to be latest brand revision."
+    },
+    {
+      "match": {
+        "country_code": "HU",
+        "tvg_id": "TV13.hu"
+      },
+      "logo": "https://onlinestream.live/logos/5462.png",
+      "source": "Station logo listing https://onlinestream.live/tv13/online/5462-1; station website media13.hu; image rights retained",
+      "note": "Exact country and channel ID; image and listing reviewed 2026-12-09; third-party hosted artwork, not asserted to be latest brand revision."
     }
   ]
 }
