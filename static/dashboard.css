@@ -298,3 +298,10 @@ body.detail-view #overviewPanel,body.detail-view .legacy-metrics,body.detail-vie
 .activity-event p { margin:4px 0 0; font-size:.8rem; }
 #activityMore { cursor:pointer; }
 #activity .controls label { display:grid; gap:5px; }
+
+/* Dedicated provider health view */
+.provider-detail { margin-top: 16px; }
+.provider-select { width:auto; text-align:left; color:var(--accent); cursor:pointer; padding:6px 9px; }
+#providers .controls label { display:grid; gap:5px; }
+#providers .table-wrap { margin-bottom:12px; }
+#providers td { overflow-wrap:anywhere; }
