@@ -63,7 +63,24 @@
     const present=keys.filter(k=>available.has(k)).length;
     return {present,missing:keys.length-present,total:keys.length};
   }
-  const api={STORAGE_KEY,blank,parse,load,save,update,membership,counts};
+  // Backups contain preferences only, never provider addresses or credentials.
+  const MAX_BACKUP_BYTES=2*1024*1024;
+  function backup(state){
+    validate(state);
+    const clean={version:1,nextId:state.nextId,favourites:[...state.favourites],
+      collections:state.collections.map(c=>({id:c.id,name:c.name,keys:[...c.keys]}))};
+    return JSON.stringify({format:'tomas-iptv-collections',version:1,preferences:clean},null,2)+'\n';
+  }
+  function importBackup(raw){
+    if(typeof raw!=='string'||raw.length>MAX_BACKUP_BYTES)throw Error('Backup exceeds the size limit.');
+    const doc=JSON.parse(raw);
+    if(!doc||doc.format!=='tomas-iptv-collections'||doc.version!==1)throw Error('Unsupported collection backup format.');
+    validate(doc.preferences);
+    const s=doc.preferences;
+    return {version:1,nextId:s.nextId,favourites:[...s.favourites],
+      collections:s.collections.map(c=>({id:c.id,name:c.name,keys:[...c.keys]}))};
+  }
+  const api={STORAGE_KEY,blank,parse,load,save,update,membership,counts,backup,importBackup,MAX_BACKUP_BYTES};
   if(typeof module!=='undefined'&&module.exports)module.exports=api;
   if(typeof window!=='undefined')window.IPTVCollections=api;
 })();
