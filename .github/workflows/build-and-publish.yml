@@ -163,6 +163,7 @@ jobs:
             --channels="$GITHUB_WORKSPACE/.epg.channels.xml" \
             --output="$GITHUB_WORKSPACE/.epg-iptv.xml" \
             --maxConnections="$EPG_MAX_CONNECTIONS" \
+            --delay=1000 \
             2>&1 | tee "$GITHUB_WORKSPACE/.epg-grab.log"
 
           cd "$GITHUB_WORKSPACE"
@@ -220,6 +221,9 @@ jobs:
             --coverage public/epg-coverage.json \
             --report public/local-epg.json \
             --future-days "$EPG_FUTURE_DAYS"
+
+      - name: Preserve still-valid EPG during provider outages
+        run: python3 -m epg.epg_continuity
 
       - name: Validate XMLTV EPG
         run: |

@@ -131,7 +131,9 @@ def load_provider_channels(
         dict[tuple[str, str, str], dict[str, str]],
     ] = defaultdict(dict)
 
-    for site in sites:
+    for selector in sites:
+        reviewed_only = selector.startswith("reviewed:")
+        site = selector.removeprefix("reviewed:") if reviewed_only else selector
         site_path = epg_root / "sites" / site
         if site_path.is_file():
             files = [site_path]
@@ -145,12 +147,32 @@ def load_provider_channels(
                 f"No channel file found for EPG site selector: {site}"
             )
 
+        override_files = []
         if site_override_root is not None:
             override_path = site_override_root / site
             if override_path.is_file():
-                files.append(override_path)
+                override_files.append(override_path)
             elif override_path.is_dir():
-                files.extend(sorted(override_path.glob("*.channels.xml")))
+                override_files.extend(sorted(override_path.glob("*.channels.xml")))
+
+        def fingerprint(node):
+            return ((node.get("site") or default_site).strip(),
+                    (node.get("site_id") or "").strip(),
+                    (node.get("lang") or "").strip(),
+                    channel_name_key(node.text or ""))
+
+        if reviewed_only:
+            if not override_files:
+                raise RuntimeError(f"No reviewed EPG rows for {selector}")
+            pinned = {fingerprint(node) for path in files
+                      for node in ET.parse(path).getroot().findall("channel")}
+            for path in override_files:
+                for node in ET.parse(path).getroot().findall("channel"):
+                    if not (node.get("xmltv_id") or "").strip() or fingerprint(node) not in pinned:
+                        raise RuntimeError(f"Unverified reviewed EPG row in {path}")
+            files = override_files
+        else:
+            files.extend(override_files)
 
         for file_path in files:
             root = ET.parse(file_path).getroot()
@@ -173,7 +195,7 @@ def load_provider_channels(
                 }
 
                 name_key = channel_name_key(name)
-                if name_key:
+                if name_key and not reviewed_only:
                     fingerprint = (source_site, site_id, lang)
                     name_candidates[name_key].setdefault(fingerprint, item)
 

@@ -453,7 +453,71 @@ def parse_tvmustra(lines: list[str], reference_date: date) -> list[Programme]:
     )
 
 
+def parse_dated_regional(lines: list[str], reference_date: date, *, kind: str) -> list[Programme]:
+    """Parse only an explicitly dated and weekday-checked daily schedule.
+
+    Kapos uses Hungarian month names, Jászság numeric headings. Neither
+    accepts the page header date as evidence of the schedule's date.
+    """
+    weekdays = "|".join(folded(day) for day in WEEKDAYS)
+    month_names = {folded(name): number for number, name in HU_MONTHS.items()}
+    if kind == "kapos":
+        pattern = re.compile(r"^(\d{4})\.\s*(" + "|".join(month_names) +
+                             r")\s+(\d{1,2})\.?\s*[-–—]\s*(" + weekdays + r")$")
+    elif kind == "jaszsag":
+        pattern = re.compile(r"^(\d{4})\.\s*(\d{1,2})\.\s*(\d{1,2})\.\s*(" +
+                             weekdays + r")$")
+    else:
+        raise ValueError(f"Unknown regional schedule kind: {kind}")
+
+    headings = [(i, pattern.fullmatch(folded(line))) for i, line in enumerate(lines)]
+    headings = [(i, match) for i, match in headings if match]
+    matching = []
+    for index, (start, match) in enumerate(headings):
+        year, month, day, weekday = match.groups()
+        try:
+            actual = date(int(year), month_names[month] if kind == "kapos" else int(month), int(day))
+        except ValueError:
+            continue
+        if actual != reference_date or weekday != folded(WEEKDAYS[actual.weekday()]):
+            continue
+        end = headings[index + 1][0] if index + 1 < len(headings) else len(lines)
+        matching.append(lines[start + 1:end])
+
+    # Conflicting duplicate day sections are not safe to combine.
+    if len(matching) != 1:
+        return []
+    entries = []
+    section = matching[0]
+    for index, line in enumerate(section):
+        match = re.fullmatch(r"(\d{1,2})[.:](\d{2})(?:\s*(?:\|\s*)?(.+))?", line)
+        if not match:
+            continue
+        hour, minute, title = match.groups()
+        # HTML table cells can become separate lines after flattening.
+        if not title and kind == "kapos" and index + 1 < len(section):
+            candidate = section[index + 1]
+            if not re.match(r"^\d{1,2}[.:]\d{2}", candidate):
+                title = candidate
+        if title:
+            entries.append(f"{hour}:{minute} {title.strip()}")
+    programmes = parse_entries(entries, reference_date, max_entries=80)
+    if len({item.start for item in programmes}) != len(programmes):
+        return []
+    return programmes
+
+
+def parse_kapos(lines: list[str], reference_date: date) -> list[Programme]:
+    return parse_dated_regional(lines, reference_date, kind="kapos")
+
+
+def parse_jaszsag(lines: list[str], reference_date: date) -> list[Programme]:
+    return parse_dated_regional(lines, reference_date, kind="jaszsag")
+
+
 PARSERS = {
+    "kapos": parse_kapos,
+    "jaszsag": parse_jaszsag,
     "nytv": parse_nytv,
     "cegled": parse_cegled,
     "halom": parse_halom,
@@ -472,6 +536,14 @@ def sources_for(reference_date: date) -> list[Source]:
     weekday_slug = PANNON_SLUGS[reference_date.weekday()]
     day_text = reference_date.isoformat()
     return [
+        Source(
+            "KaposTV.hu@SD", "Kapos TV", "kapos.hu", "kapos",
+            "https://kapos.hu/kapostv/tv-musor.html", 5,
+        ),
+        Source(
+            "JaszsagiTersegiTV.hu", "Jászsági Térségi TV", "jasztriotv.hu", "jaszsag",
+            "https://jasztriotv.hu/musorujsag", 5,
+        ),
         Source(
             "CeglediVarosiTelevizio.hu",
             "Ceglédi Városi Televízió",
