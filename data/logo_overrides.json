@@ -369,6 +369,105 @@
       "logo": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Logo_JOJ_Krimi.png",
       "source": "JOJ Group, 2026 JOJ Krimi logo, Commons public-domain textlogo; legacy WAU ID verified by published display name; https://commons.wikimedia.org/wiki/File:Logo_JOJ_Krimi.png",
       "note": "Reviewed broadcaster-attributed artwork and file image, 2026-12-09; exact stable identity."
+    },
+    {
+      "match": {
+        "country_code": "SK",
+        "tvg_id": "TVJOJ.sk"
+      },
+      "logo": "https://lookbook.jojgroup.sk/wp-content/uploads/2025/10/logo_tv-joj.png",
+      "source": "JOJ Group official 2026 station lookbook; https://lookbook.jojgroup.sk/tv-stanice/",
+      "note": "Reviewed visible artwork and source page 2026-12-09; exact TVG ID. Trademark rights remain with owners."
+    },
+    {
+      "match": {
+        "country_code": "SK",
+        "tvg_id": "JOJPlus.sk"
+      },
+      "logo": "https://lookbook.jojgroup.sk/wp-content/uploads/2025/10/logo_plus.png",
+      "source": "JOJ Group official 2026 station lookbook; https://lookbook.jojgroup.sk/tv-stanice/",
+      "note": "Reviewed visible artwork and source page 2026-12-09; exact TVG ID. Trademark rights remain with owners."
+    },
+    {
+      "match": {
+        "country_code": "SK",
+        "tvg_id": "JOJCinema.sk"
+      },
+      "logo": "https://lookbook.jojgroup.sk/wp-content/uploads/2025/10/logo_joj-cinema.png",
+      "source": "JOJ Group official 2026 station lookbook; https://lookbook.jojgroup.sk/tv-stanice/",
+      "note": "Reviewed visible artwork and source page 2026-12-09; exact TVG ID. Trademark rights remain with owners."
+    },
+    {
+      "match": {
+        "country_code": "SK",
+        "tvg_id": "JOJSport.sk"
+      },
+      "logo": "https://lookbook.jojgroup.sk/wp-content/uploads/2025/10/logo_joj-sport.png",
+      "source": "JOJ Group official 2026 station lookbook; https://lookbook.jojgroup.sk/tv-stanice/",
+      "note": "Reviewed visible artwork and source page 2026-12-09; exact TVG ID. Trademark rights remain with owners."
+    },
+    {
+      "match": {
+        "country_code": "SK",
+        "tvg_id": "JOJSvet.sk"
+      },
+      "logo": "https://lookbook.jojgroup.sk/wp-content/uploads/2025/10/logo_joj-svet.png",
+      "source": "JOJ Group official Slovak station artwork (Svet, not Czech Svět); https://lookbook.jojgroup.sk/tv-stanice/",
+      "note": "Reviewed visible artwork and source page 2026-12-09; exact TVG ID. Trademark rights remain with owners."
+    },
+    {
+      "match": {
+        "country_code": "SK",
+        "tvg_id": "PrimaLoveSK.sk"
+      },
+      "logo": "https://lookbook.jojgroup.sk/wp-content/uploads/2025/10/logo_prima_love_sk.png",
+      "source": "JOJ Group official 2026 station lookbook, Slovak Prima Love; https://lookbook.jojgroup.sk/tv-stanice/",
+      "note": "Reviewed visible artwork and source page 2026-12-09; exact TVG ID. Trademark rights remain with owners."
+    },
+    {
+      "match": {
+        "country_code": "SK",
+        "tvg_id": "MarkizaKlasik.sk"
+      },
+      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Mark%C3%ADza_Klasik.svg/960px-Mark%C3%ADza_Klasik.svg.png",
+      "source": "TV Markíza logo; Commons lists CC BY 4.0, PNG rendering of SVG by uploader IgiPolska; https://creativecommons.org/licenses/by/4.0/; https://commons.wikimedia.org/wiki/File:Mark%C3%ADza_Klasik.svg",
+      "note": "Reviewed visible artwork and source page 2026-12-09; exact TVG ID. Trademark rights remain with owners."
+    },
+    {
+      "match": {
+        "country_code": "SK",
+        "tvg_id": "TVLux.sk@SD"
+      },
+      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Logo_TV_Lux.svg/960px-Logo_TV_Lux.svg.png",
+      "source": "TV Lux; Commons CC0 1.0; PNG rendering; https://commons.wikimedia.org/wiki/File:Logo_TV_Lux.svg",
+      "note": "Reviewed visible artwork and source page 2026-12-09; exact TVG ID. Trademark rights remain with owners."
+    },
+    {
+      "match": {
+        "country_code": "SK",
+        "tvg_id": "TVRiK.sk"
+      },
+      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Logo_TV_RiK.png/960px-Logo_TV_RiK.png",
+      "source": "IFC Media TV RiK, April 2026 artwork; Commons PD-textlogo designation; https://commons.wikimedia.org/wiki/File:Logo_TV_RiK.png",
+      "note": "Reviewed visible artwork and source page 2026-12-09; exact TVG ID. Trademark rights remain with owners."
+    },
+    {
+      "match": {
+        "country_code": "SK",
+        "channel": "National Geographic"
+      },
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/f/f4/National_Geographic_Logo_2016.png",
+      "source": "National Geographic, 2016 television branding; Commons PD-textlogo; https://commons.wikimedia.org/wiki/File:National_Geographic_Logo_2016.png",
+      "note": "Reviewed visible artwork and source page 2026-12-09; country-scoped exact channel name; no TVG ID assigned. Trademark rights remain with owners."
+    },
+    {
+      "match": {
+        "country_code": "SK",
+        "channel": "National Geographic Wild"
+      },
+      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/National_Geographic_Wild_Logo_2019.svg/960px-National_Geographic_Wild_Logo_2019.svg.png",
+      "source": "National Geographic Wild European branding; Commons PD-textlogo; https://commons.wikimedia.org/wiki/File:National_Geographic_Wild_Logo_2019.svg",
+      "note": "Reviewed visible artwork and source page 2026-12-09; country-scoped exact channel name; no TVG ID assigned. Trademark rights remain with owners."
     }
   ]
 }
