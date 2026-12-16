@@ -91,7 +91,6 @@ from iptv.reports import (
     write_csv,
 )
 from iptv.channel_identity import logical_channel_key
-from iptv.single_channel import select_prima_cool_cz_entries
 from iptv.logo_quality import (
     LogoRegistry,
     load_logo_registry,
@@ -524,6 +523,10 @@ def main(strict: bool = False) -> None:
         exist_ok=True,
     )
 
+    # Retire the obsolete standalone playlist, including local rebuilds
+    # over an existing public directory. Prima Cool stays in normal outputs.
+    (public_dir / "prima-cool.m3u").unlink(missing_ok=True)
+
     generated = datetime.now(
         timezone.utc
     ).strftime(
@@ -569,24 +572,6 @@ def main(strict: bool = False) -> None:
         generated,
         "Stable family playlist",
         name_style="country",
-    )
-
-    # A dedicated, stable one-channel link. Take the selected stream from the
-    # main playlist instead of hardcoding a URL that can expire or be rejected.
-    prima_cool_cz = select_prima_cool_cz_entries(published_entries)
-    if not prima_cool_cz:
-        print(
-            "WARNING: Czech Prima Cool is not in the stable playlist; "
-            "prima-cool.m3u will contain no stream.",
-            file=sys.stderr,
-        )
-    write_m3u_playlist(
-        public_dir / "prima-cool.m3u",
-        cfg,
-        prima_cool_cz,
-        generated,
-        "Prima Cool (Czechia) only",
-        name_style="plain",
     )
 
     # Full testing/research playlist.

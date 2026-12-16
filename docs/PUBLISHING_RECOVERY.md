@@ -2,7 +2,7 @@
 
 The production workflow checks the main, six country, and six spoken-language stable playlists against the versions currently served by GitHub Pages. Each must be a syntactically complete, nonempty M3U with at least 80% of its previous entry count (rounded up). An unavailable previous playlist, invalid header, missing stream URI, missing output, or excessive count loss blocks the new deployment. The existing Pages site is not replaced when the build fails.
 
-The threshold is a conservative operational default, not a playback guarantee. It measures entry counts, not channel identities or the authorization or reachability of each stream. A deliberate large cleanup, new output, or discontinued output requires a reviewed change to the guard/baseline policy. Do not remove the guard just to make a run green. The single-channel Prima Cool and research/test playlists are not subject to the 80% stable-count rule.
+The threshold is a conservative operational default, not a playback guarantee. It measures entry counts, not channel identities or the authorization or reachability of each stream. A deliberate large cleanup, new output, or discontinued output requires a reviewed change to the guard/baseline policy. Do not remove the guard just to make a run green. The research/test playlist is not subject to the 80% stable-count rule.
 
 ## Diagnostics
 
