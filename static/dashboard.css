@@ -305,3 +305,10 @@ body.detail-view #overviewPanel,body.detail-view .legacy-metrics,body.detail-vie
 #providers .controls label { display:grid; gap:5px; }
 #providers .table-wrap { margin-bottom:12px; }
 #providers td { overflow-wrap:anywhere; }
+
+/* Final dashboard QA: fit independent views to small screens. */
+body.independent-view #countryTabs,body.independent-view #countryFilterLabel { display:none; }
+.panel,.overview-panel,.provider-detail,.dashboard-section,.table-wrap { min-width:0; }
+.links a,.provider-row,.browser-card { overflow-wrap:anywhere; }
+.browser-art [hidden],#browserMore[hidden],#activityMore[hidden],#personalImportFile[hidden] { display:none!important; }
+@media(max-width:540px) { .primary-downloads { width:100%; } .primary-downloads a { flex:1 1 125px; text-align:center; } .personal-actions button { min-height:44px; } .browser-personal-actions button { min-height:44px; } .dashboard-view-tabs a { min-height:40px; display:flex; align-items:center; } .browser-grid { grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr)); } }
