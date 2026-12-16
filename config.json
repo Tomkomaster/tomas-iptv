@@ -157,14 +157,6 @@
           "playlist_country_code": "HU"
         },
         {
-          "channel": "M2",
-          "stream_url": "http://88.212.7.14/live/m2_hun/index.m3u8",
-          "previous_stream_url": "http://88.212.15.19/live/m2_hun/index.m3u8",
-          "tvg_id": "M2.hu@SD",
-          "previous_tvg_id": "M2.hu@SD",
-          "playlist_country_code": "HU"
-        },
-        {
           "channel": "Minimax (Hungary)",
           "stream_url": "http://88.212.7.14/live/minimax_hun/index.m3u8",
           "previous_stream_url": "http://88.212.15.19/live/minimax_hun/index.m3u8",
@@ -301,28 +293,12 @@
           "playlist_country_code": "HU"
         },
         {
-          "channel": "Sport 2 (Hungary)",
-          "stream_url": "http://88.212.7.14/live/sport2_hun/index.m3u8",
-          "previous_stream_url": "http://88.212.15.19/live/sport2_hun/index.m3u8",
-          "tvg_id": "Sport2.hu@SD",
-          "previous_tvg_id": "Sport2.hu@SD",
-          "playlist_country_code": "HU"
-        },
-        {
           "channel": "AMC Europe Czech Republic",
           "stream_url": "http://88.212.7.14/live/test_amc_25p/playlist.m3u8",
           "previous_stream_url": "http://88.212.15.19/live/test_amc_25p/playlist.m3u8",
           "tvg_id": "AMCEurope.uk@CzechRepublic",
           "previous_tvg_id": "AMCEurope.uk@CzechRepublic",
           "playlist_country_code": "SK"
-        },
-        {
-          "channel": "ATV",
-          "stream_url": "http://88.212.7.14/live/test_atv_hungary_1200_atk/playlist.m3u8",
-          "previous_stream_url": "http://88.212.15.19/live/test_atv_hungary_1200_atk/playlist.m3u8",
-          "tvg_id": "ATV.hu@SD",
-          "previous_tvg_id": "ATV.hu@SD",
-          "playlist_country_code": "HU"
         },
         {
           "channel": "ATV Spirit",
@@ -381,14 +357,6 @@
           "playlist_country_code": "HU"
         },
         {
-          "channel": "RTL Ketto",
-          "stream_url": "http://88.212.7.14/live/test_rtl2_hungary_1200_atk/playlist.m3u8",
-          "previous_stream_url": "http://88.212.15.19/live/test_rtl2_hungary_1200_atk/playlist.m3u8",
-          "tvg_id": "RTLKetto.hu@SD",
-          "previous_tvg_id": "RTLKetto.hu@SD",
-          "playlist_country_code": "HU"
-        },
-        {
           "channel": "RTL Harom",
           "stream_url": "http://88.212.7.14/live/test_rtl_plus_hungary_1200_atk/playlist.m3u8",
           "previous_stream_url": "http://88.212.15.19/live/test_rtl_plus_hungary_1200_atk/playlist.m3u8",
@@ -418,14 +386,6 @@
           "previous_stream_url": "http://88.212.15.19/live/test_story_4_atk_1200/playlist.m3u8",
           "tvg_id": "Story4.hu@SD",
           "previous_tvg_id": "Story4.hu@SD",
-          "playlist_country_code": "HU"
-        },
-        {
-          "channel": "Super TV2",
-          "stream_url": "http://88.212.7.14/live/test_super_tv2_hungary_1200_atk/playlist.m3u8",
-          "previous_stream_url": "http://88.212.15.19/live/test_super_tv2_hungary_1200_atk/playlist.m3u8",
-          "tvg_id": "SuperTV2.hu@SD",
-          "previous_tvg_id": "SuperTV2.hu@SD",
           "playlist_country_code": "HU"
         },
         {
@@ -529,22 +489,6 @@
           "stream_url": "http://88.212.15.50/live/ct_art_avc_25p/playlist.m3u8",
           "previous_stream_url": "http://88.212.15.19/live/ct_art_avc_25p/playlist.m3u8",
           "tvg_id": "CTDecko.cz@SD",
-          "previous_tvg_id": "",
-          "playlist_country_code": "CZ"
-        },
-        {
-          "channel": "CT2",
-          "stream_url": "http://88.212.15.50/live/test_ct2_25p/playlist.m3u8",
-          "previous_stream_url": "http://88.212.15.19/live/test_ct2_25p/playlist.m3u8",
-          "tvg_id": "CT2.cz@SD",
-          "previous_tvg_id": "",
-          "playlist_country_code": "CZ"
-        },
-        {
-          "channel": "CT24",
-          "stream_url": "http://88.212.15.50/live/test_ct24_hevc/playlist.m3u8",
-          "previous_stream_url": "http://88.212.15.19/live/test_ct24_hevc/playlist.m3u8",
-          "tvg_id": "CT24.cz@SD",
           "previous_tvg_id": "",
           "playlist_country_code": "CZ"
         },
@@ -693,22 +637,6 @@
           "playlist_country_code": "HU"
         },
         {
-          "channel": ":24",
-          "stream_url": "http://88.212.15.50/live/test_trojka_25p/playlist.m3u8",
-          "previous_stream_url": "http://88.212.15.27/live/test_trojka_25p/playlist.m3u8",
-          "tvg_id": "24.sk@SD",
-          "previous_tvg_id": "24.sk@SD",
-          "playlist_country_code": "SK"
-        },
-        {
-          "channel": "Arena Sport 2",
-          "stream_url": "http://88.212.15.50/live/test_arenasport_dva/playlist.m3u8",
-          "previous_stream_url": "http://88.212.15.19/live/test_arenasport_dva/playlist.m3u8",
-          "tvg_id": "ArenaSport2.sk@SD",
-          "previous_tvg_id": "ArenaSport2.sk@SD",
-          "playlist_country_code": "SK"
-        },
-        {
           "channel": "FILMBOX+ Comedy Czechia",
           "stream_url": "http://88.212.15.50/live/test_filmbox_family_atk_1200/playlist.m3u8",
           "previous_stream_url": "http://88.212.15.19/live/test_filmbox_family_atk_1200/playlist.m3u8",
@@ -802,14 +730,6 @@
           "previous_stream_url": "http://88.212.15.19/live/test_home_hevc/playlist.m3u8",
           "tvg_id": "SpektrumHome.cz@SD",
           "previous_tvg_id": "SpektrumHome.cz@SD",
-          "playlist_country_code": "SK"
-        },
-        {
-          "channel": "Sport (Slovakia)",
-          "stream_url": "http://88.212.15.50/live/test_rtvs_sport_hevc/playlist.m3u8",
-          "previous_stream_url": "http://88.212.15.27/live/test_rtvs_sport_hevc/playlist.m3u8",
-          "tvg_id": "Sport.sk@SD",
-          "previous_tvg_id": "Sport.sk@SD",
           "playlist_country_code": "SK"
         },
         {
