@@ -41,6 +41,499 @@
       "Verified",
       "TV verified"
     ],
+    "provisional_restorations": {
+      "approved_on": "2026-12-16",
+      "feeds": [
+        {
+          "channel": "AMC Europe Hungary",
+          "stream_url": "http://88.212.7.14/live/amc_hun/index.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/amc_hun/index.m3u8",
+          "tvg_id": "AMCEurope.uk@Hungary",
+          "previous_tvg_id": "AMCEurope.uk@Hungary",
+          "playlist_country_code": "HU"
+        },
+        {
+          "channel": "Dikh TV",
+          "stream_url": "http://88.212.7.14/live/dikh/index.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/dikh/index.m3u8",
+          "tvg_id": "DikhTV.hu@SD",
+          "previous_tvg_id": "DikhTV.hu@SD",
+          "playlist_country_code": "HU"
+        },
+        {
+          "channel": "Disney Channel (Hungary)",
+          "stream_url": "http://88.212.7.14/live/disney_channel_hun/index.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/disney_channel_hun/index.m3u8",
+          "tvg_id": "DisneyChannel.hu@SD",
+          "previous_tvg_id": "DisneyChannel.hu@SD",
+          "playlist_country_code": "HU"
+        },
+        {
+          "channel": "Duna",
+          "stream_url": "http://88.212.7.14/live/duna_hun/index.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/duna_hun/index.m3u8",
+          "tvg_id": "Duna.hu@SD",
+          "previous_tvg_id": "Duna.hu@SD",
+          "playlist_country_code": "HU"
+        },
+        {
+          "channel": "Duna World",
+          "stream_url": "http://88.212.7.14/live/duna_world_hun/index.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/duna_world_hun/index.m3u8",
+          "tvg_id": "DunaWorld.hu@SD",
+          "previous_tvg_id": "DunaWorld.hu@SD",
+          "playlist_country_code": "HU"
+        },
+        {
+          "channel": "FILMBOX+ Hits Hungary",
+          "stream_url": "http://88.212.7.14/live/fb_premium_hungary/index.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/fb_premium_hungary/index.m3u8",
+          "tvg_id": "FILMBOXPlusHits.pl@Hungary",
+          "previous_tvg_id": "FILMBOXPlusHits.pl@Hungary",
+          "playlist_country_code": "HU"
+        },
+        {
+          "channel": "Film4",
+          "stream_url": "http://88.212.7.14/live/film4_hun/index.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/film4_hun/index.m3u8",
+          "tvg_id": "Film4.hu@SD",
+          "previous_tvg_id": "Film4.hu@SD",
+          "playlist_country_code": "HU"
+        },
+        {
+          "channel": "Film Cafe",
+          "stream_url": "http://88.212.7.14/live/film_cafe/index.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/film_cafe/index.m3u8",
+          "tvg_id": "FilmCafe.hu@Hungary",
+          "previous_tvg_id": "FilmCafe.hu@Hungary",
+          "playlist_country_code": "HU"
+        },
+        {
+          "channel": "Film+ (Hungary)",
+          "stream_url": "http://88.212.7.14/live/film_plus_hun_atk/index.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/film_plus_hun_atk/index.m3u8",
+          "tvg_id": "FilmPlus.hu@SD",
+          "previous_tvg_id": "",
+          "playlist_country_code": "HU"
+        },
+        {
+          "channel": "The Fishing & Hunting Channel HD",
+          "stream_url": "http://88.212.7.14/live/fishing_hun/index.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/fishing_hun/index.m3u8",
+          "tvg_id": "TheFishingHuntingChannel.hu@HD",
+          "previous_tvg_id": "",
+          "playlist_country_code": "HU"
+        },
+        {
+          "channel": "History (Hungary)",
+          "stream_url": "http://88.212.7.14/live/history_hun/index.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/history_hun/index.m3u8",
+          "tvg_id": "History.hu@SD",
+          "previous_tvg_id": "History.hu@SD",
+          "playlist_country_code": "HU"
+        },
+        {
+          "channel": "Izaura TV",
+          "stream_url": "http://88.212.7.14/live/izaura/index.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/izaura/index.m3u8",
+          "tvg_id": "IzauraTV.hu@SD",
+          "previous_tvg_id": "IzauraTV.hu@SD",
+          "playlist_country_code": "HU"
+        },
+        {
+          "channel": "Jocky TV",
+          "stream_url": "http://88.212.7.14/live/jocky/index.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/jocky/index.m3u8",
+          "tvg_id": "JockyTV.hu@SD",
+          "previous_tvg_id": "JockyTV.hu@SD",
+          "playlist_country_code": "HU"
+        },
+        {
+          "channel": "Kolyokklub",
+          "stream_url": "http://88.212.7.14/live/kolyokklub_atk/index.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/kolyokklub_atk/index.m3u8",
+          "tvg_id": "Kolyokklub.hu@SD",
+          "previous_tvg_id": "Kolyokklub.hu@SD",
+          "playlist_country_code": "HU"
+        },
+        {
+          "channel": "Life TV (Hungary)",
+          "stream_url": "http://88.212.7.14/live/lifetv/index.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/lifetv/index.m3u8",
+          "tvg_id": "LifeTV.hu@SD",
+          "previous_tvg_id": "LifeTV.hu@SD",
+          "playlist_country_code": "HU"
+        },
+        {
+          "channel": "M2",
+          "stream_url": "http://88.212.7.14/live/m2_hun/index.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/m2_hun/index.m3u8",
+          "tvg_id": "M2.hu@SD",
+          "previous_tvg_id": "M2.hu@SD",
+          "playlist_country_code": "HU"
+        },
+        {
+          "channel": "Minimax (Hungary)",
+          "stream_url": "http://88.212.7.14/live/minimax_hun/index.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/minimax_hun/index.m3u8",
+          "tvg_id": "Minimax.hu@SD",
+          "previous_tvg_id": "",
+          "playlist_country_code": "HU"
+        },
+        {
+          "channel": "Magyar Mozi TV",
+          "stream_url": "http://88.212.7.14/live/mozi/index.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/mozi/index.m3u8",
+          "tvg_id": "MagyarMoziTV.hu@SD",
+          "previous_tvg_id": "MagyarMoziTV.hu@SD",
+          "playlist_country_code": "HU"
+        },
+        {
+          "channel": "Mozi+",
+          "stream_url": "http://88.212.7.14/live/mozi_plusz/index.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/mozi_plusz/index.m3u8",
+          "tvg_id": "MoziPlus.hu@SD",
+          "previous_tvg_id": "MoziPlus.hu@SD",
+          "playlist_country_code": "HU"
+        },
+        {
+          "channel": "Moziklub",
+          "stream_url": "http://88.212.7.14/live/moziklub_atk/index.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/moziklub_atk/index.m3u8",
+          "tvg_id": "Moziklub.hu@SD",
+          "previous_tvg_id": "Moziklub.hu@SD",
+          "playlist_country_code": "HU"
+        },
+        {
+          "channel": "Moziverzum",
+          "stream_url": "http://88.212.7.14/live/moziverzum/index.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/moziverzum/index.m3u8",
+          "tvg_id": "Moziverzum.hu@SD",
+          "previous_tvg_id": "Moziverzum.hu@SD",
+          "playlist_country_code": "HU"
+        },
+        {
+          "channel": "National Geographic (Hungary)",
+          "stream_url": "http://88.212.7.14/live/ngc_hun/index.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/ngc_hun/index.m3u8",
+          "tvg_id": "NationalGeographic.hu@SD",
+          "previous_tvg_id": "NationalGeographic.hu@SD",
+          "playlist_country_code": "HU"
+        },
+        {
+          "channel": "National Geographic Wild (Hungary)",
+          "stream_url": "http://88.212.7.14/live/ngw_hun/index.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/ngw_hun/index.m3u8",
+          "tvg_id": "NationalGeographicWild.hu@SD",
+          "previous_tvg_id": "NationalGeographicWild.hu@SD",
+          "playlist_country_code": "HU"
+        },
+        {
+          "channel": "Nick Jr. (Hungary)",
+          "stream_url": "http://88.212.7.14/live/nick_junior_hun/index.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/nick_junior_hun/index.m3u8",
+          "tvg_id": "NickJr.hu@SD",
+          "previous_tvg_id": "NickJr.hu@SD",
+          "playlist_country_code": "HU"
+        },
+        {
+          "channel": "Nicktoons (Hungary)",
+          "stream_url": "http://88.212.7.14/live/nicktoons_hungary/index.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/nicktoons_hungary/index.m3u8",
+          "tvg_id": "Nicktoons.hu@SD",
+          "previous_tvg_id": "Nicktoons.hu@SD",
+          "playlist_country_code": "HU"
+        },
+        {
+          "channel": "Ozone TV",
+          "stream_url": "http://88.212.7.14/live/ozone/index.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/ozone/index.m3u8",
+          "tvg_id": "OzoneTV.hu@SD",
+          "previous_tvg_id": "OzoneTV.hu@SD",
+          "playlist_country_code": "HU"
+        },
+        {
+          "channel": "Prime (Hungary)",
+          "stream_url": "http://88.212.7.14/live/prime/index.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/prime/index.m3u8",
+          "tvg_id": "Prime.hu@SD",
+          "previous_tvg_id": "Prime.hu@SD",
+          "playlist_country_code": "HU"
+        },
+        {
+          "channel": "RTL Otthon",
+          "stream_url": "http://88.212.7.14/live/rtl_otthon_atk/index.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/rtl_otthon_atk/index.m3u8",
+          "tvg_id": "RTLOtthon.hu@SD",
+          "previous_tvg_id": "RTLOtthon.hu@SD",
+          "playlist_country_code": "HU"
+        },
+        {
+          "channel": "Sorozatklub",
+          "stream_url": "http://88.212.7.14/live/sorozatklub_atk/index.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/sorozatklub_atk/index.m3u8",
+          "tvg_id": "Sorozatklub.hu@SD",
+          "previous_tvg_id": "Sorozatklub.hu@SD",
+          "playlist_country_code": "HU"
+        },
+        {
+          "channel": "Spektrum Home (Hungary)",
+          "stream_url": "http://88.212.7.14/live/spektrum_home_hun/index.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/spektrum_home_hun/index.m3u8",
+          "tvg_id": "SpektrumHome.hu@SD",
+          "previous_tvg_id": "",
+          "playlist_country_code": "HU"
+        },
+        {
+          "channel": "Spektrum (Hungary)",
+          "stream_url": "http://88.212.7.14/live/spektrum_hun/index.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/spektrum_hun/index.m3u8",
+          "tvg_id": "Spektrum.hu@SD",
+          "previous_tvg_id": "",
+          "playlist_country_code": "HU"
+        },
+        {
+          "channel": "Spiler 1",
+          "stream_url": "http://88.212.7.14/live/spiler1/index.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/spiler1/index.m3u8",
+          "tvg_id": "Spiler1.hu@SD",
+          "previous_tvg_id": "Spiler1.hu@SD",
+          "playlist_country_code": "HU"
+        },
+        {
+          "channel": "Spiler 2",
+          "stream_url": "http://88.212.7.14/live/spiler2/index.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/spiler2/index.m3u8",
+          "tvg_id": "Spiler2.hu@SD",
+          "previous_tvg_id": "Spiler2.hu@SD",
+          "playlist_country_code": "HU"
+        },
+        {
+          "channel": "Sport 1 (Hungary)",
+          "stream_url": "http://88.212.7.14/live/sport1_hun/index.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/sport1_hun/index.m3u8",
+          "tvg_id": "Sport1.hu@SD",
+          "previous_tvg_id": "Sport1.hu@SD",
+          "playlist_country_code": "HU"
+        },
+        {
+          "channel": "Sport 2 (Hungary)",
+          "stream_url": "http://88.212.7.14/live/sport2_hun/index.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/sport2_hun/index.m3u8",
+          "tvg_id": "Sport2.hu@SD",
+          "previous_tvg_id": "Sport2.hu@SD",
+          "playlist_country_code": "HU"
+        },
+        {
+          "channel": "AMC Europe Czech Republic",
+          "stream_url": "http://88.212.7.14/live/test_amc_25p/playlist.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/test_amc_25p/playlist.m3u8",
+          "tvg_id": "AMCEurope.uk@CzechRepublic",
+          "previous_tvg_id": "AMCEurope.uk@CzechRepublic",
+          "playlist_country_code": "SK"
+        },
+        {
+          "channel": "ATV",
+          "stream_url": "http://88.212.7.14/live/test_atv_hungary_1200_atk/playlist.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/test_atv_hungary_1200_atk/playlist.m3u8",
+          "tvg_id": "ATV.hu@SD",
+          "previous_tvg_id": "ATV.hu@SD",
+          "playlist_country_code": "HU"
+        },
+        {
+          "channel": "ATV Spirit",
+          "stream_url": "http://88.212.7.14/live/test_atv_spirit/playlist.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/test_atv_spirit/playlist.m3u8",
+          "tvg_id": "ATVSpirit.hu@SD",
+          "previous_tvg_id": "ATVSpirit.hu@SD",
+          "playlist_country_code": "HU"
+        },
+        {
+          "channel": "FEM3",
+          "stream_url": "http://88.212.7.14/live/test_fem3_atktv/playlist.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/test_fem3_atktv/playlist.m3u8",
+          "tvg_id": "FEM3.hu@SD",
+          "previous_tvg_id": "FEM3.hu@SD",
+          "playlist_country_code": "HU"
+        },
+        {
+          "channel": "The Fishing & Hunting Channel",
+          "stream_url": "http://88.212.7.14/live/test_fishing_hunting/playlist.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/test_fishing_hunting/playlist.m3u8",
+          "tvg_id": "TheFishingHuntingChannel.hu@SD",
+          "previous_tvg_id": "TheFishingHuntingChannel.hu@SD",
+          "playlist_country_code": "HU"
+        },
+        {
+          "channel": "TV2 Sef",
+          "stream_url": "http://88.212.7.14/live/test_lichi_tv_atk_tv/playlist.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/test_lichi_tv_atk_tv/playlist.m3u8",
+          "tvg_id": "TV2Sef.hu@SD",
+          "previous_tvg_id": "TV2Sef.hu@SD",
+          "playlist_country_code": "HU"
+        },
+        {
+          "channel": "M1 (Hungary) HD",
+          "stream_url": "http://88.212.7.14/live/test_m_1_hungary_1200_atk/playlist.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/test_m_1_hungary_1200_atk/playlist.m3u8",
+          "tvg_id": "M1.hu@HD",
+          "previous_tvg_id": "M1.hu@HD",
+          "playlist_country_code": "HU"
+        },
+        {
+          "channel": "M5",
+          "stream_url": "http://88.212.7.14/live/test_m_5_hun_atk_1200/playlist.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/test_m_5_hun_atk_1200/playlist.m3u8",
+          "tvg_id": "M5.hu@SD",
+          "previous_tvg_id": "M5.hu@SD",
+          "playlist_country_code": "HU"
+        },
+        {
+          "channel": "Muzsika TV",
+          "stream_url": "http://88.212.7.14/live/test_muzsika_hungary_1200_atk/playlist.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/test_muzsika_hungary_1200_atk/playlist.m3u8",
+          "tvg_id": "MuzsikaTV.hu@SD",
+          "previous_tvg_id": "MuzsikaTV.hu@SD",
+          "playlist_country_code": "HU"
+        },
+        {
+          "channel": "Nickelodeon (Hungary)",
+          "stream_url": "http://88.212.7.14/live/test_nickelodeon_hu_1200_atk/playlist.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/test_nickelodeon_hu_1200_atk/playlist.m3u8",
+          "tvg_id": "Nickelodeon.hu@SD",
+          "previous_tvg_id": "Nickelodeon.hu@SD",
+          "playlist_country_code": "HU"
+        },
+        {
+          "channel": "ORF 2",
+          "stream_url": "http://88.212.7.14/live/test_orf_zwei_tizen/playlist.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/test_orf_zwei_tizen/playlist.m3u8",
+          "tvg_id": "ORF2.at@SD",
+          "previous_tvg_id": "ORF2.at@SD",
+          "playlist_country_code": "AT"
+        },
+        {
+          "channel": "RTL Ketto",
+          "stream_url": "http://88.212.7.14/live/test_rtl2_hungary_1200_atk/playlist.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/test_rtl2_hungary_1200_atk/playlist.m3u8",
+          "tvg_id": "RTLKetto.hu@SD",
+          "previous_tvg_id": "RTLKetto.hu@SD",
+          "playlist_country_code": "HU"
+        },
+        {
+          "channel": "RTL (Hungary)",
+          "stream_url": "http://88.212.7.14/live/test_rtl_klub_hungary_1200_atk/playlist.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/test_rtl_klub_hungary_1200_atk/playlist.m3u8",
+          "tvg_id": "RTL.hu@SD",
+          "previous_tvg_id": "RTL.hu@SD",
+          "playlist_country_code": "HU"
+        },
+        {
+          "channel": "RTL Harom",
+          "stream_url": "http://88.212.7.14/live/test_rtl_plus_hungary_1200_atk/playlist.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/test_rtl_plus_hungary_1200_atk/playlist.m3u8",
+          "tvg_id": "RTLHarom.hu@SD",
+          "previous_tvg_id": "RTLHarom.hu@SD",
+          "playlist_country_code": "HU"
+        },
+        {
+          "channel": "Slager TV",
+          "stream_url": "http://88.212.7.14/live/test_slager_tv_hungary_1200_atk/playlist.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/test_slager_tv_hungary_1200_atk/playlist.m3u8",
+          "tvg_id": "SlagerTV.hu@SD",
+          "previous_tvg_id": "SlagerTV.hu@SD",
+          "playlist_country_code": "HU"
+        },
+        {
+          "channel": "Sorozat+",
+          "stream_url": "http://88.212.7.14/live/test_sorozat_hungary_1200_atk/playlist.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/test_sorozat_hungary_1200_atk/playlist.m3u8",
+          "tvg_id": "SorozatPlus.hu@SD",
+          "previous_tvg_id": "SorozatPlus.hu@SD",
+          "playlist_country_code": "HU"
+        },
+        {
+          "channel": "Story4",
+          "stream_url": "http://88.212.7.14/live/test_story_4_atk_1200/playlist.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/test_story_4_atk_1200/playlist.m3u8",
+          "tvg_id": "Story4.hu@SD",
+          "previous_tvg_id": "Story4.hu@SD",
+          "playlist_country_code": "HU"
+        },
+        {
+          "channel": "Super TV2",
+          "stream_url": "http://88.212.7.14/live/test_super_tv2_hungary_1200_atk/playlist.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/test_super_tv2_hungary_1200_atk/playlist.m3u8",
+          "tvg_id": "SuperTV2.hu@SD",
+          "previous_tvg_id": "SuperTV2.hu@SD",
+          "playlist_country_code": "HU"
+        },
+        {
+          "channel": "TV2 (Hungary)",
+          "stream_url": "http://88.212.7.14/live/test_tv_2_hungary_1200_atk/playlist.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/test_tv_2_hungary_1200_atk/playlist.m3u8",
+          "tvg_id": "TV2.hu@SD",
+          "previous_tvg_id": "TV2.hu@SD",
+          "playlist_country_code": "HU"
+        },
+        {
+          "channel": "TV4 (Hungary)",
+          "stream_url": "http://88.212.7.14/live/test_tv_4_hun_atk_1200/playlist.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/test_tv_4_hun_atk_1200/playlist.m3u8",
+          "tvg_id": "TV4.hu@SD",
+          "previous_tvg_id": "TV4.hu@SD",
+          "playlist_country_code": "HU"
+        },
+        {
+          "channel": "TV2 Comedy",
+          "stream_url": "http://88.212.7.14/live/tv2_comedy/index.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/tv2_comedy/index.m3u8",
+          "tvg_id": "TV2Comedy.hu@SD",
+          "previous_tvg_id": "TV2Comedy.hu@SD",
+          "playlist_country_code": "HU"
+        },
+        {
+          "channel": "TV2 Kids",
+          "stream_url": "http://88.212.7.14/live/tv2_kids/index.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/tv2_kids/index.m3u8",
+          "tvg_id": "TV2Kids.hu@SD",
+          "previous_tvg_id": "TV2Kids.hu@SD",
+          "playlist_country_code": "HU"
+        },
+        {
+          "channel": "Viasat2",
+          "stream_url": "http://88.212.7.14/live/viasat2/index.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/viasat2/index.m3u8",
+          "tvg_id": "Viasat2.hu@SD",
+          "previous_tvg_id": "Viasat2.hu@SD",
+          "playlist_country_code": "HU"
+        },
+        {
+          "channel": "Viasat 3",
+          "stream_url": "http://88.212.7.14/live/viasat3/index.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/viasat3/index.m3u8",
+          "tvg_id": "Viasat3.hu@SD",
+          "previous_tvg_id": "Viasat3.hu@SD",
+          "playlist_country_code": "HU"
+        },
+        {
+          "channel": "Viasat 6",
+          "stream_url": "http://88.212.7.14/live/viasat6/index.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/viasat6/index.m3u8",
+          "tvg_id": "Viasat6.hu@SD",
+          "previous_tvg_id": "Viasat6.hu@SD",
+          "playlist_country_code": "HU"
+        },
+        {
+          "channel": "Zenebutik",
+          "stream_url": "http://88.212.7.14/live/zenebutik/index.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/zenebutik/index.m3u8",
+          "tvg_id": "Zenebutik.hu@SD",
+          "previous_tvg_id": "Zenebutik.hu@SD",
+          "playlist_country_code": "HU"
+        }
+      ]
+    },
     "blocked_hosts": [
       "youtube.com",
       "youtube-nocookie.com",
