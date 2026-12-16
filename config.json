@@ -531,6 +531,430 @@
           "tvg_id": "Zenebutik.hu@SD",
           "previous_tvg_id": "Zenebutik.hu@SD",
           "playlist_country_code": "HU"
+        },
+        {
+          "channel": "AXN Black (United States) Czech Republic",
+          "stream_url": "http://88.212.15.50/live/test_black/playlist.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/test_black/playlist.m3u8",
+          "tvg_id": "AXNBlack.us@CzechRepublic",
+          "previous_tvg_id": "",
+          "playlist_country_code": "CZ"
+        },
+        {
+          "channel": "AXN CEE Czech Republic",
+          "stream_url": "http://88.212.15.50/live/test_axn/playlist.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/test_axn/playlist.m3u8",
+          "tvg_id": "AXNCEE.es@CzechRepublic",
+          "previous_tvg_id": "",
+          "playlist_country_code": "CZ"
+        },
+        {
+          "channel": "AXN White (United States) CzechRepublic",
+          "stream_url": "http://88.212.15.50/live/test_white/playlist.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/test_white/playlist.m3u8",
+          "tvg_id": "AXNWhite.us@CzechRepublic",
+          "previous_tvg_id": "",
+          "playlist_country_code": "CZ"
+        },
+        {
+          "channel": "BBC Earth Czechia",
+          "stream_url": "http://88.212.7.14/live/test_bbc_eartch_hevc/playlist.m3u8",
+          "previous_stream_url": "http://88.212.15.29/live/test_bbc_eartch_hevc/playlist.m3u8",
+          "tvg_id": "BBCEarth.uk@Czechia",
+          "previous_tvg_id": "",
+          "playlist_country_code": "CZ"
+        },
+        {
+          "channel": "CNN Prima News",
+          "stream_url": "http://88.212.15.50/live/test_cnn_pirma_news/playlist.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/test_cnn_pirma_news/playlist.m3u8",
+          "tvg_id": "CNNPrimaNews.cz@SD",
+          "previous_tvg_id": "",
+          "playlist_country_code": "CZ"
+        },
+        {
+          "channel": "CT Decko",
+          "stream_url": "http://88.212.15.50/live/ct_art_avc_25p/playlist.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/ct_art_avc_25p/playlist.m3u8",
+          "tvg_id": "CTDecko.cz@SD",
+          "previous_tvg_id": "",
+          "playlist_country_code": "CZ"
+        },
+        {
+          "channel": "CT Sport",
+          "stream_url": "http://88.212.15.50/live/test_ctsport_25p/playlist.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/test_ctsport_25p/playlist.m3u8",
+          "tvg_id": "CTSport.cz@SD",
+          "previous_tvg_id": "",
+          "playlist_country_code": "CZ"
+        },
+        {
+          "channel": "CT1",
+          "stream_url": "http://88.212.15.50/live/test_ct1_25p/playlist.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/test_ct1_25p/playlist.m3u8",
+          "tvg_id": "CT1.cz@SD",
+          "previous_tvg_id": "",
+          "playlist_country_code": "CZ"
+        },
+        {
+          "channel": "CT2",
+          "stream_url": "http://88.212.15.50/live/test_ct2_25p/playlist.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/test_ct2_25p/playlist.m3u8",
+          "tvg_id": "CT2.cz@SD",
+          "previous_tvg_id": "",
+          "playlist_country_code": "CZ"
+        },
+        {
+          "channel": "CT24",
+          "stream_url": "http://88.212.15.50/live/test_ct24_hevc/playlist.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/test_ct24_hevc/playlist.m3u8",
+          "tvg_id": "CT24.cz@SD",
+          "previous_tvg_id": "",
+          "playlist_country_code": "CZ"
+        },
+        {
+          "channel": "History (Czech Republic)",
+          "stream_url": "http://88.212.15.50/live/test_history/playlist.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/test_history/playlist.m3u8",
+          "tvg_id": "History.cz@SD",
+          "previous_tvg_id": "",
+          "playlist_country_code": "CZ"
+        },
+        {
+          "channel": "History2",
+          "stream_url": "http://88.212.15.50/live/test_h2/playlist.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/test_h2/playlist.m3u8",
+          "tvg_id": "History2.cz@SD",
+          "previous_tvg_id": "",
+          "playlist_country_code": "CZ"
+        },
+        {
+          "channel": "Music Box Classic",
+          "stream_url": "http://88.212.15.50/live/mb_classic/index.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/mb_classic/index.m3u8",
+          "tvg_id": "MusicBoxClassic.cz@SD",
+          "previous_tvg_id": "",
+          "playlist_country_code": "CZ"
+        },
+        {
+          "channel": "Music Box Dance",
+          "stream_url": "http://88.212.15.50/live/mb_dance/index.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/mb_dance/index.m3u8",
+          "tvg_id": "MusicBoxDance.cz@SD",
+          "previous_tvg_id": "",
+          "playlist_country_code": "CZ"
+        },
+        {
+          "channel": "Music Box Hits",
+          "stream_url": "http://88.212.15.50/live/mb_hits/index.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/mb_hits/index.m3u8",
+          "tvg_id": "MusicBoxHits.cz@SD",
+          "previous_tvg_id": "",
+          "playlist_country_code": "CZ"
+        },
+        {
+          "channel": "Music Box Sexy",
+          "stream_url": "http://88.212.15.50/live/mb_sexy/index.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/mb_sexy/index.m3u8",
+          "tvg_id": "MusicBoxSexy.cz@SD",
+          "previous_tvg_id": "",
+          "playlist_country_code": "CZ"
+        },
+        {
+          "channel": "Nickelodeon (Czech Republic)",
+          "stream_url": "http://88.212.15.50/live/test_nickelodeon_hevc_25p/playlist.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/test_nickelodeon_hevc_25p/playlist.m3u8",
+          "tvg_id": "Nickelodeon.cz@SD",
+          "previous_tvg_id": "",
+          "playlist_country_code": "CZ"
+        },
+        {
+          "channel": "Nicktoons (Czech Republic)",
+          "stream_url": "http://88.212.15.50/live/test_nicktoons/playlist.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/test_nicktoons/playlist.m3u8",
+          "tvg_id": "Nicktoons.cz@SD",
+          "previous_tvg_id": "Nicktoons.cz@SD",
+          "playlist_country_code": "CZ"
+        },
+        {
+          "channel": "Prima (Czech Republic)",
+          "stream_url": "http://88.212.15.50/live/prima_avc_25p/playlist.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/prima_avc_25p/playlist.m3u8",
+          "tvg_id": "Prima.cz@SD",
+          "previous_tvg_id": "",
+          "playlist_country_code": "CZ"
+        },
+        {
+          "channel": "Prima Cool",
+          "stream_url": "http://88.212.15.50/live/prima_cool_cz_avc/index.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/prima_cool_cz_avc/index.m3u8",
+          "tvg_id": "PrimaCool.cz@SD",
+          "previous_tvg_id": "",
+          "playlist_country_code": "CZ"
+        },
+        {
+          "channel": "Prima Love",
+          "stream_url": "http://88.212.15.50/live/prima_love_cz_avc/index.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/prima_love_cz_avc/index.m3u8",
+          "tvg_id": "PrimaLove.cz@SD",
+          "previous_tvg_id": "",
+          "playlist_country_code": "CZ"
+        },
+        {
+          "channel": "Prima Show",
+          "stream_url": "http://88.212.15.50/live/test_prima_show_hevc_25p/playlist.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/test_prima_show_hevc_25p/playlist.m3u8",
+          "tvg_id": "PrimaShow.cz@SD",
+          "previous_tvg_id": "",
+          "playlist_country_code": "CZ"
+        },
+        {
+          "channel": "Prima Star",
+          "stream_url": "http://88.212.15.50/live/test_prima_star_hevc_25p/playlist.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/test_prima_star_hevc_25p/playlist.m3u8",
+          "tvg_id": "PrimaStar.cz@SD",
+          "previous_tvg_id": "",
+          "playlist_country_code": "CZ"
+        },
+        {
+          "channel": "Prima Zoom",
+          "stream_url": "http://88.212.15.50/live/prima_zoom_avc_25p/playlist.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/prima_zoom_avc_25p/playlist.m3u8",
+          "tvg_id": "PrimaZoom.cz@SD",
+          "previous_tvg_id": "",
+          "playlist_country_code": "CZ"
+        },
+        {
+          "channel": "TV Barrandov",
+          "stream_url": "http://88.212.15.50/live/test_barrandov/playlist.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/test_barrandov/playlist.m3u8",
+          "tvg_id": "TVBarrandov.cz@SD",
+          "previous_tvg_id": "",
+          "playlist_country_code": "CZ"
+        },
+        {
+          "channel": "Televize Seznam",
+          "stream_url": "http://88.212.15.50/live/test_seznam_hevc_25p/playlist.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/test_seznam_hevc_25p/playlist.m3u8",
+          "tvg_id": "TelevizeSeznam.cz@SD",
+          "previous_tvg_id": "",
+          "playlist_country_code": "CZ"
+        },
+        {
+          "channel": "Viasat Epic Drama Czechia",
+          "stream_url": "http://88.212.7.14/live/test_epic_drama_atk_tv/playlist.m3u8",
+          "previous_stream_url": "http://88.212.15.29/live/test_epic_drama_atk_tv/playlist.m3u8",
+          "tvg_id": "ViasatEpicDrama.uk@Czechia",
+          "previous_tvg_id": "",
+          "playlist_country_code": "CZ"
+        },
+        {
+          "channel": "AXN CEE",
+          "stream_url": "http://88.212.15.50/live/axn_hun/index.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/axn_hun/index.m3u8",
+          "tvg_id": "AXNCEE.es@Hungary",
+          "previous_tvg_id": "AXNCEE.es@Hungary",
+          "playlist_country_code": "HU"
+        },
+        {
+          "channel": "Disney Channel (Czech Republic)",
+          "stream_url": "http://88.212.15.50/live/test_disney/playlist.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/test_disney/playlist.m3u8",
+          "tvg_id": "DisneyChannel.cz@SD",
+          "previous_tvg_id": "DisneyChannel.cz@SD",
+          "playlist_country_code": "HU"
+        },
+        {
+          "channel": "FILMBOX+ Emotion Hungary",
+          "stream_url": "http://88.212.15.50/live/test_filmbox_extra_hd_hun_atk_1200/playlist.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/test_filmbox_extra_hd_hun_atk_1200/playlist.m3u8",
+          "tvg_id": "FILMBOXPlusEmotion.pl@Hungary",
+          "previous_tvg_id": "FILMBOXPlusEmotion.pl@Hungary",
+          "playlist_country_code": "HU"
+        },
+        {
+          "channel": ":24",
+          "stream_url": "http://88.212.15.50/live/test_trojka_25p/playlist.m3u8",
+          "previous_stream_url": "http://88.212.15.27/live/test_trojka_25p/playlist.m3u8",
+          "tvg_id": "24.sk@SD",
+          "previous_tvg_id": "24.sk@SD",
+          "playlist_country_code": "SK"
+        },
+        {
+          "channel": "Arena Sport 1",
+          "stream_url": "http://88.212.15.50/live/test_arenasport/playlist.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/test_arenasport/playlist.m3u8",
+          "tvg_id": "ArenaSport1.sk@SD",
+          "previous_tvg_id": "ArenaSport1.sk@SD",
+          "playlist_country_code": "SK"
+        },
+        {
+          "channel": "Arena Sport 2",
+          "stream_url": "http://88.212.15.50/live/test_arenasport_dva/playlist.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/test_arenasport_dva/playlist.m3u8",
+          "tvg_id": "ArenaSport2.sk@SD",
+          "previous_tvg_id": "ArenaSport2.sk@SD",
+          "playlist_country_code": "SK"
+        },
+        {
+          "channel": "Dvojka",
+          "stream_url": "http://88.212.15.50/live/test_dvojka_25p/playlist.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/test_dvojka_25p/playlist.m3u8",
+          "tvg_id": "Dvojka.sk@SD",
+          "previous_tvg_id": "Dvojka.sk@SD",
+          "playlist_country_code": "SK"
+        },
+        {
+          "channel": "FILMBOX+ Comedy Czechia",
+          "stream_url": "http://88.212.15.50/live/test_filmbox_family_atk_1200/playlist.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/test_filmbox_family_atk_1200/playlist.m3u8",
+          "tvg_id": "FILMBOXPlusComedy.pl@Czechia",
+          "previous_tvg_id": "FILMBOXPlusComedy.pl@Czechia",
+          "playlist_country_code": "SK"
+        },
+        {
+          "channel": "FILMBOX+ Emotion Czechia",
+          "stream_url": "http://88.212.15.50/live/test_film_boxextra_hd_hevc/playlist.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/test_film_boxextra_hd_hevc/playlist.m3u8",
+          "tvg_id": "FILMBOXPlusEmotion.pl@Czechia",
+          "previous_tvg_id": "FILMBOXPlusEmotion.pl@Czechia",
+          "playlist_country_code": "SK"
+        },
+        {
+          "channel": "FILMBOX+ Hits Czechia",
+          "stream_url": "http://88.212.15.50/live/test_film_boxpremium_hd_hevc/playlist.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/test_film_boxpremium_hd_hevc/playlist.m3u8",
+          "tvg_id": "FILMBOXPlusHits.pl@Czechia",
+          "previous_tvg_id": "FILMBOXPlusHits.pl@Czechia",
+          "playlist_country_code": "SK"
+        },
+        {
+          "channel": "FILMBOX+ Love & Crime",
+          "stream_url": "http://88.212.15.50/live/test_filmbox_plus_atk_1200/playlist.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/test_filmbox_plus_atk_1200/playlist.m3u8",
+          "tvg_id": "FILMBOXPlusLoveCrime.pl@Czechia",
+          "previous_tvg_id": "FILMBOXPlusLoveCrime.pl@Czechia",
+          "playlist_country_code": "SK"
+        },
+        {
+          "channel": "Film+ (Czech Republic)",
+          "stream_url": "http://88.212.15.50/live/test_film_plus_25p/playlist.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/test_film_plus_25p/playlist.m3u8",
+          "tvg_id": "FilmPlus.cz@SD",
+          "previous_tvg_id": "FilmPlus.cz@SD",
+          "playlist_country_code": "SK"
+        },
+        {
+          "channel": "Jednotka",
+          "stream_url": "http://88.212.15.50/live/test_jednotka_25p/playlist.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/test_jednotka_25p/playlist.m3u8",
+          "tvg_id": "Jednotka.sk@SD",
+          "previous_tvg_id": "Jednotka.sk@SD",
+          "playlist_country_code": "SK"
+        },
+        {
+          "channel": "Kino Barrandov",
+          "stream_url": "http://88.212.15.50/live/test_kino_barrandov_sd_hevc50/playlist.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/test_kino_barrandov_sd_hevc50/playlist.m3u8",
+          "tvg_id": "KinoBarrandov.cz@SD",
+          "previous_tvg_id": "KinoBarrandov.cz@SD",
+          "playlist_country_code": "SK"
+        },
+        {
+          "channel": "Minimax CEE",
+          "stream_url": "http://88.212.15.50/live/test_minimax/playlist.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/test_minimax/playlist.m3u8",
+          "tvg_id": "MinimaxCEE.cz@SD",
+          "previous_tvg_id": "MinimaxCEE.cz@SD",
+          "playlist_country_code": "SK"
+        },
+        {
+          "channel": "Prima Cool SK",
+          "stream_url": "http://88.212.15.50/live/prima_cool_avc_25p/playlist.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/prima_cool_avc_25p/playlist.m3u8",
+          "tvg_id": "PrimaCoolSK.sk@SD",
+          "previous_tvg_id": "PrimaCoolSK.sk@SD",
+          "playlist_country_code": "SK"
+        },
+        {
+          "channel": "Prima Krimi SK",
+          "stream_url": "http://88.212.15.50/live/prima_krimi_avc_25p/playlist.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/prima_krimi_avc_25p/playlist.m3u8",
+          "tvg_id": "PrimaKrimiSK.sk@HD",
+          "previous_tvg_id": "PrimaKrimiSK.sk@HD",
+          "playlist_country_code": "SK"
+        },
+        {
+          "channel": "Prima SK",
+          "stream_url": "http://88.212.15.50/live/test_prima_plus_25p/playlist.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/test_prima_plus_25p/playlist.m3u8",
+          "tvg_id": "PrimaSK.sk@HD",
+          "previous_tvg_id": "",
+          "playlist_country_code": "SK"
+        },
+        {
+          "channel": "Spektrum (Czech Republic)",
+          "stream_url": "http://88.212.15.50/live/test_spektrum/playlist.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/test_spektrum/playlist.m3u8",
+          "tvg_id": "Spektrum.cz@SD",
+          "previous_tvg_id": "Spektrum.cz@SD",
+          "playlist_country_code": "SK"
+        },
+        {
+          "channel": "Spektrum Home (Czech Republic)",
+          "stream_url": "http://88.212.15.50/live/test_home_hevc/playlist.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/test_home_hevc/playlist.m3u8",
+          "tvg_id": "SpektrumHome.cz@SD",
+          "previous_tvg_id": "SpektrumHome.cz@SD",
+          "playlist_country_code": "SK"
+        },
+        {
+          "channel": "Sport (Slovakia)",
+          "stream_url": "http://88.212.15.50/live/test_rtvs_sport_hevc/playlist.m3u8",
+          "previous_stream_url": "http://88.212.15.27/live/test_rtvs_sport_hevc/playlist.m3u8",
+          "tvg_id": "Sport.sk@SD",
+          "previous_tvg_id": "Sport.sk@SD",
+          "playlist_country_code": "SK"
+        },
+        {
+          "channel": "Sport1 (Czech Republic)",
+          "stream_url": "http://88.212.15.50/live/test_sport1_25p/playlist.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/test_sport1_25p/playlist.m3u8",
+          "tvg_id": "Sport1.cz@SD",
+          "previous_tvg_id": "Sport1.cz@SD",
+          "playlist_country_code": "SK"
+        },
+        {
+          "channel": "Sport2",
+          "stream_url": "http://88.212.15.50/live/test_sport_2/playlist.m3u8",
+          "previous_stream_url": "http://88.212.15.19/live/test_sport_2/playlist.m3u8",
+          "tvg_id": "Sport2.cz@SD",
+          "previous_tvg_id": "Sport2.cz@SD",
+          "playlist_country_code": "SK"
+        },
+        {
+          "channel": "Viasat Explore (Czech Republic)",
+          "stream_url": "http://88.212.15.50/live/test_viasat_explore_atk_tv/playlist.m3u8",
+          "previous_stream_url": "http://88.212.15.29/live/test_viasat_explore_atk_tv/playlist.m3u8",
+          "tvg_id": "ViasatExplore.cz@SD",
+          "previous_tvg_id": "ViasatExplore.cz@SD",
+          "playlist_country_code": "SK"
+        },
+        {
+          "channel": "Viasat History (Czech Republic)",
+          "stream_url": "http://88.212.15.50/live/test_viasat_history_atk_tv/playlist.m3u8",
+          "previous_stream_url": "http://88.212.15.29/live/test_viasat_history_atk_tv/playlist.m3u8",
+          "tvg_id": "ViasatHistory.cz@SD",
+          "previous_tvg_id": "ViasatHistory.cz@SD",
+          "playlist_country_code": "SK"
+        },
+        {
+          "channel": "Viasat Nature (Czech Republic)",
+          "stream_url": "http://88.212.15.50/live/test_viasat_nature_atk_tv/playlist.m3u8",
+          "previous_stream_url": "http://88.212.15.29/live/test_viasat_nature_atk_tv/playlist.m3u8",
+          "tvg_id": "ViasatNature.cz@SD",
+          "previous_tvg_id": "ViasatNature.cz@SD",
+          "playlist_country_code": "SK"
         }
       ]
     },
