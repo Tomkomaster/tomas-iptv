@@ -85,27 +85,11 @@
           "playlist_country_code": "HU"
         },
         {
-          "channel": "Film4",
-          "stream_url": "http://88.212.7.14/live/film4_hun/index.m3u8",
-          "previous_stream_url": "http://88.212.15.19/live/film4_hun/index.m3u8",
-          "tvg_id": "Film4.hu@SD",
-          "previous_tvg_id": "Film4.hu@SD",
-          "playlist_country_code": "HU"
-        },
-        {
           "channel": "Film Cafe",
           "stream_url": "http://88.212.7.14/live/film_cafe/index.m3u8",
           "previous_stream_url": "http://88.212.15.19/live/film_cafe/index.m3u8",
           "tvg_id": "FilmCafe.hu@Hungary",
           "previous_tvg_id": "FilmCafe.hu@Hungary",
-          "playlist_country_code": "HU"
-        },
-        {
-          "channel": "Film+ (Hungary)",
-          "stream_url": "http://88.212.7.14/live/film_plus_hun_atk/index.m3u8",
-          "previous_stream_url": "http://88.212.15.19/live/film_plus_hun_atk/index.m3u8",
-          "tvg_id": "FilmPlus.hu@SD",
-          "previous_tvg_id": "",
           "playlist_country_code": "HU"
         },
         {
@@ -309,14 +293,6 @@
           "playlist_country_code": "HU"
         },
         {
-          "channel": "TV2 Sef",
-          "stream_url": "http://88.212.7.14/live/test_lichi_tv_atk_tv/playlist.m3u8",
-          "previous_stream_url": "http://88.212.15.19/live/test_lichi_tv_atk_tv/playlist.m3u8",
-          "tvg_id": "TV2Sef.hu@SD",
-          "previous_tvg_id": "TV2Sef.hu@SD",
-          "playlist_country_code": "HU"
-        },
-        {
           "channel": "M5",
           "stream_url": "http://88.212.7.14/live/test_m_5_hun_atk_1200/playlist.m3u8",
           "previous_stream_url": "http://88.212.15.19/live/test_m_5_hun_atk_1200/playlist.m3u8",
@@ -338,14 +314,6 @@
           "previous_stream_url": "http://88.212.15.19/live/test_nickelodeon_hu_1200_atk/playlist.m3u8",
           "tvg_id": "Nickelodeon.hu@SD",
           "previous_tvg_id": "Nickelodeon.hu@SD",
-          "playlist_country_code": "HU"
-        },
-        {
-          "channel": "RTL Harom",
-          "stream_url": "http://88.212.7.14/live/test_rtl_plus_hungary_1200_atk/playlist.m3u8",
-          "previous_stream_url": "http://88.212.15.19/live/test_rtl_plus_hungary_1200_atk/playlist.m3u8",
-          "tvg_id": "RTLHarom.hu@SD",
-          "previous_tvg_id": "RTLHarom.hu@SD",
           "playlist_country_code": "HU"
         },
         {
@@ -445,14 +413,6 @@
           "playlist_country_code": "CZ"
         },
         {
-          "channel": "CT Decko",
-          "stream_url": "http://88.212.15.50/live/ct_art_avc_25p/playlist.m3u8",
-          "previous_stream_url": "http://88.212.15.19/live/ct_art_avc_25p/playlist.m3u8",
-          "tvg_id": "CTDecko.cz@SD",
-          "previous_tvg_id": "",
-          "playlist_country_code": "CZ"
-        },
-        {
           "channel": "History (Czech Republic)",
           "stream_url": "http://88.212.15.50/live/test_history/playlist.m3u8",
           "previous_stream_url": "http://88.212.15.19/live/test_history/playlist.m3u8",
@@ -529,14 +489,6 @@
           "stream_url": "http://88.212.15.50/live/test_prima_star_hevc_25p/playlist.m3u8",
           "previous_stream_url": "http://88.212.15.19/live/test_prima_star_hevc_25p/playlist.m3u8",
           "tvg_id": "PrimaStar.cz@SD",
-          "previous_tvg_id": "",
-          "playlist_country_code": "CZ"
-        },
-        {
-          "channel": "Prima Zoom",
-          "stream_url": "http://88.212.15.50/live/prima_zoom_avc_25p/playlist.m3u8",
-          "previous_stream_url": "http://88.212.15.19/live/prima_zoom_avc_25p/playlist.m3u8",
-          "tvg_id": "PrimaZoom.cz@SD",
           "previous_tvg_id": "",
           "playlist_country_code": "CZ"
         },
@@ -645,14 +597,6 @@
           "playlist_country_code": "SK"
         },
         {
-          "channel": "Prima Krimi SK",
-          "stream_url": "http://88.212.15.50/live/prima_krimi_avc_25p/playlist.m3u8",
-          "previous_stream_url": "http://88.212.15.19/live/prima_krimi_avc_25p/playlist.m3u8",
-          "tvg_id": "PrimaKrimiSK.sk@HD",
-          "previous_tvg_id": "PrimaKrimiSK.sk@HD",
-          "playlist_country_code": "SK"
-        },
-        {
           "channel": "Spektrum (Czech Republic)",
           "stream_url": "http://88.212.15.50/live/test_spektrum/playlist.m3u8",
           "previous_stream_url": "http://88.212.15.19/live/test_spektrum/playlist.m3u8",
@@ -690,14 +634,6 @@
           "previous_stream_url": "http://88.212.15.29/live/test_viasat_explore_atk_tv/playlist.m3u8",
           "tvg_id": "ViasatExplore.cz@SD",
           "previous_tvg_id": "ViasatExplore.cz@SD",
-          "playlist_country_code": "SK"
-        },
-        {
-          "channel": "Viasat History (Czech Republic)",
-          "stream_url": "http://88.212.15.50/live/test_viasat_history_atk_tv/playlist.m3u8",
-          "previous_stream_url": "http://88.212.15.29/live/test_viasat_history_atk_tv/playlist.m3u8",
-          "tvg_id": "ViasatHistory.cz@SD",
-          "previous_tvg_id": "ViasatHistory.cz@SD",
           "playlist_country_code": "SK"
         },
         {
