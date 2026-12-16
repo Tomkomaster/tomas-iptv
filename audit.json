@@ -6471,12 +6471,12 @@
         "slk"
       ],
       "vlc": "works",
-      "samsung": "works",
+      "samsung": "generic_error",
       "vlc_note": "ok",
-      "samsung_note": "ok",
-      "tested_on": "2026-08-11",
-      "reason": "Passed manual VLC and Samsung playback tests with the expected Slovak language.",
-      "notes": "Verified working on both tested devices.",
+      "samsung_note": "Owner TV retest 2026-12-16 (SK batch): not working; exact failure mode not specified.",
+      "tested_on": "2026-12-16",
+      "reason": "Samsung-only retest failed on 2026-12-16. Historical VLC result retained; VLC not retested.",
+      "notes": "Verified working on both tested devices. Owner Samsung TV test 2026-12-16 (SK batch): playback not working, without specific failure detail. VLC and spoken-language identity were not newly verified.",
       "provenance": "Curated extras/sk.m3u candidate; manually tested",
       "discovery": "extras/sk.m3u manual playback test",
       "exclude_from_playlist": false
@@ -6627,12 +6627,12 @@
         "slk"
       ],
       "vlc": "works",
-      "samsung": "works",
+      "samsung": "generic_error",
       "vlc_note": "ok",
-      "samsung_note": "ok",
-      "tested_on": "2026-08-11",
-      "reason": "Passed manual VLC and Samsung playback tests with the expected Slovak language.",
-      "notes": "Verified working on both tested devices.",
+      "samsung_note": "Owner TV retest 2026-12-16 (SK batch): not working; exact failure mode not specified.",
+      "tested_on": "2026-12-16",
+      "reason": "Samsung-only retest failed on 2026-12-16. Historical VLC result retained; VLC not retested.",
+      "notes": "Verified working on both tested devices. Owner Samsung TV test 2026-12-16 (SK batch): playback not working, without specific failure detail. VLC and spoken-language identity were not newly verified.",
       "provenance": "Curated extras/sk.m3u Slovak stream candidate; manually tested",
       "discovery": "extras/sk.m3u manual playback test",
       "exclude_from_playlist": false
@@ -6797,12 +6797,12 @@
         "slk"
       ],
       "vlc": "works",
-      "samsung": "works",
+      "samsung": "generic_error",
       "vlc_note": "ok",
-      "samsung_note": "ok",
-      "tested_on": "2026-08-11",
-      "reason": "Passed manual VLC and Samsung playback tests with the expected Slovak language.",
-      "notes": "Verified working on both tested devices.",
+      "samsung_note": "Owner TV retest 2026-12-16 (SK batch): not working; exact failure mode not specified.",
+      "tested_on": "2026-12-16",
+      "reason": "Samsung-only retest failed on 2026-12-16. Historical VLC result retained; VLC not retested.",
+      "notes": "Verified working on both tested devices. Owner Samsung TV test 2026-12-16 (SK batch): playback not working, without specific failure detail. VLC and spoken-language identity were not newly verified.",
       "provenance": "Curated extras/sk.m3u Antik candidate; manually tested",
       "discovery": "extras/sk.m3u manual playback test",
       "exclude_from_playlist": false
@@ -7423,12 +7423,12 @@
         "slk"
       ],
       "vlc": "works",
-      "samsung": "works",
+      "samsung": "generic_error",
       "vlc_note": "ok",
-      "samsung_note": "ok",
-      "tested_on": "2026-08-11",
-      "reason": "Passed manual VLC and Samsung playback tests with the expected Slovak language.",
-      "notes": "TV LocAll 406p feed verified working on both tested devices.",
+      "samsung_note": "Owner TV retest 2026-12-16 (SK batch): not working; exact failure mode not specified.",
+      "tested_on": "2026-12-16",
+      "reason": "Samsung-only retest failed on 2026-12-16. Historical VLC result retained; VLC not retested.",
+      "notes": "TV LocAll 406p feed verified working on both tested devices. Owner Samsung TV test 2026-12-16 (SK batch): playback not working, without specific failure detail. VLC and spoken-language identity were not newly verified.",
       "provenance": "IPTV-org Slovak-language stream; manually tested",
       "discovery": "Current generated Slovak playlist; manual playback test",
       "exclude_from_playlist": false
@@ -8489,12 +8489,12 @@
         "slk"
       ],
       "vlc": "works",
-      "samsung": "works",
+      "samsung": "generic_error",
       "vlc_note": "ok",
-      "samsung_note": "ok",
-      "tested_on": "2026-08-11",
-      "reason": "Passed manual VLC and Samsung playback tests with the expected Slovak language.",
-      "notes": "Verified working on both tested devices.",
+      "samsung_note": "Owner TV retest 2026-12-16 (SK batch): not working; exact failure mode not specified.",
+      "tested_on": "2026-12-16",
+      "reason": "Samsung-only retest failed on 2026-12-16. Historical VLC result retained; VLC not retested.",
+      "notes": "Verified working on both tested devices. Owner Samsung TV test 2026-12-16 (SK batch): playback not working, without specific failure detail. VLC and spoken-language identity were not newly verified.",
       "provenance": "Curated extras/sk.m3u direct Antik candidate; manually tested",
       "discovery": "extras/sk.m3u manual playback test",
       "exclude_from_playlist": false
@@ -8833,12 +8833,12 @@
         "slk"
       ],
       "vlc": "works",
-      "samsung": "works",
+      "samsung": "generic_error",
       "vlc_note": "ok",
-      "samsung_note": "ok",
-      "tested_on": "2026-08-11",
-      "reason": "Passed manual VLC and Samsung playback tests with the expected Slovak language.",
-      "notes": "Verified working on both tested devices.",
+      "samsung_note": "Owner TV retest 2026-12-16 (SK batch): not working; exact failure mode not specified.",
+      "tested_on": "2026-12-16",
+      "reason": "Samsung-only retest failed on 2026-12-16. Historical VLC result retained; VLC not retested.",
+      "notes": "Verified working on both tested devices. Owner Samsung TV test 2026-12-16 (SK batch): playback not working, without specific failure detail. VLC and spoken-language identity were not newly verified.",
       "provenance": "Curated extras/sk.m3u Antik candidate; manually tested",
       "discovery": "extras/sk.m3u manual playback test",
       "exclude_from_playlist": false
@@ -9221,12 +9221,12 @@
         "ces"
       ],
       "vlc": "works",
-      "samsung": "works",
+      "samsung": "generic_error",
       "vlc_note": "Stream works, but playback is in Czech.",
-      "samsung_note": "Stream works, but playback is in Czech.",
-      "tested_on": "2026-08-11",
-      "reason": "Playback verified on VLC and Samsung. Observed spoken language CZ is supported; publish this stream once in the CZ playlist.",
-      "notes": "Verified Czech-speaking stream. Publish this URL once in the CZ playlist; the saved SK source scope is retained only for exact-URL audit identity.",
+      "samsung_note": "Owner TV retest 2026-12-16 (SK batch): not working; exact failure mode not specified.",
+      "tested_on": "2026-12-16",
+      "reason": "Samsung-only retest failed on 2026-12-16. Historical VLC result retained; VLC not retested.",
+      "notes": "Verified Czech-speaking stream. Publish this URL once in the CZ playlist; the saved SK source scope is retained only for exact-URL audit identity. Owner Samsung TV test 2026-12-16 (SK batch): playback not working, without specific failure detail. VLC and spoken-language identity were not newly verified.",
       "provenance": "IPTV-org Canal+ Action Europe Czechia variant; manually tested",
       "discovery": "Slovak playlist candidate; manual VLC + Samsung language verification",
       "exclude_from_playlist": false
@@ -12458,12 +12458,12 @@
         "slk"
       ],
       "vlc": "works",
-      "samsung": "works",
+      "samsung": "generic_error",
       "vlc_note": "ok",
-      "samsung_note": "ok",
-      "tested_on": "2026-08-12",
-      "reason": "Working on both VLC and Samsung in the 2026-08-12 manual test.",
-      "notes": "Passed both manual playback tests. This is the working replacement source for TV Myjava.",
+      "samsung_note": "Owner TV retest 2026-12-16 (SK batch): not working; exact failure mode not specified.",
+      "tested_on": "2026-12-16",
+      "reason": "Samsung-only retest failed on 2026-12-16. Historical VLC result retained; VLC not retested.",
+      "notes": "Passed both manual playback tests. This is the working replacement source for TV Myjava. Owner Samsung TV test 2026-12-16 (SK batch): playback not working, without specific failure detail. VLC and spoken-language identity were not newly verified.",
       "provenance": "User-provided Video Studio RIS stream (manual playback review)",
       "discovery": "Manual VLC + Samsung test; replacement TV Myjava feed",
       "exclude_from_playlist": false
@@ -12480,12 +12480,12 @@
         "slk"
       ],
       "vlc": "works",
-      "samsung": "works",
+      "samsung": "generic_error",
       "vlc_note": "ok; screenshot identifies the service as INFO TV SEN",
-      "samsung_note": "ok; screenshot identifies the service as INFO TV SEN",
-      "tested_on": "2026-08-12",
-      "reason": "Working on both devices and manually distinguished from the simultaneous TV SEN KULTÚRA service.",
-      "notes": "Passed both playback tests. A screenshot taken at the same time as the Panaccess feed shows this service carrying INFO TV SEN while the other feed simultaneously showed TV SEN KULTÚRA, confirming two distinct live services.",
+      "samsung_note": "Owner TV retest 2026-12-16 (SK batch): not working; exact failure mode not specified.",
+      "tested_on": "2026-12-16",
+      "reason": "Samsung-only retest failed on 2026-12-16. Historical VLC result retained; VLC not retested.",
+      "notes": "Passed both playback tests. A screenshot taken at the same time as the Panaccess feed shows this service carrying INFO TV SEN while the other feed simultaneously showed TV SEN KULTÚRA, confirming two distinct live services. Owner Samsung TV test 2026-12-16 (SK batch): playback not working, without specific failure detail. VLC and spoken-language identity were not newly verified.",
       "provenance": "Curated extras/sk.m3u Video Studio RIS stream; manual playback and screenshot identity review",
       "discovery": "Manual VLC + Samsung test; simultaneous TV SEN screenshot comparison",
       "exclude_from_playlist": false
@@ -12502,12 +12502,12 @@
         "slk"
       ],
       "vlc": "works",
-      "samsung": "works",
+      "samsung": "generic_error",
       "vlc_note": "ok",
-      "samsung_note": "ok",
-      "tested_on": "2026-08-13",
-      "reason": "Working on both VLC and Samsung in the 2026-08-13 manual test.",
-      "notes": "Passed both manual playback tests. This is the working replacement source for TV Skalica.",
+      "samsung_note": "Owner TV retest 2026-12-16 (SK batch): not working; exact failure mode not specified.",
+      "tested_on": "2026-12-16",
+      "reason": "Samsung-only retest failed on 2026-12-16. Historical VLC result retained; VLC not retested.",
+      "notes": "Passed both manual playback tests. This is the working replacement source for TV Skalica. Owner Samsung TV test 2026-12-16 (SK batch): playback not working, without specific failure detail. VLC and spoken-language identity were not newly verified.",
       "provenance": "Curated extras/sk.m3u Video Studio RIS replacement; manually tested",
       "discovery": "Manual VLC + Samsung test; TV Skalica replacement feed",
       "exclude_from_playlist": false
@@ -14608,12 +14608,12 @@
         "slk"
       ],
       "vlc": "works",
-      "samsung": "works",
+      "samsung": "generic_error",
       "vlc_note": "ok",
-      "samsung_note": "ok",
-      "tested_on": "2026-08-13",
-      "reason": "Working on both VLC and Samsung in the 2026-08-13 manual test.",
-      "notes": "Passed both manual playback tests.",
+      "samsung_note": "Owner TV retest 2026-12-16 (SK batch): not working; exact failure mode not specified.",
+      "tested_on": "2026-12-16",
+      "reason": "Samsung-only retest failed on 2026-12-16. Historical VLC result retained; VLC not retested.",
+      "notes": "Passed both manual playback tests. Owner Samsung TV test 2026-12-16 (SK batch): playback not working, without specific failure detail. VLC and spoken-language identity were not newly verified.",
       "provenance": "Our curated/test extra",
       "discovery": "Our Slovak test/verified extras",
       "exclude_from_playlist": false
@@ -19648,14 +19648,15 @@
       ],
       "language_match": "yes",
       "vlc": "works",
-      "samsung": "works",
+      "samsung": "generic_error",
       "vlc_note": "ok",
-      "samsung_note": "ok",
-      "tested_on": "2026-08-22",
+      "samsung_note": "Owner TV retest 2026-12-16 (SK batch): not working; exact failure mode not specified.",
+      "tested_on": "2026-12-16",
       "provenance": "User-provided manual playback result",
       "discovery": "Manual VLC + Samsung test supplied 2026-08-22",
-      "notes": "Passed both manual playback tests.",
-      "exclude_from_playlist": false
+      "notes": "Passed both manual playback tests. Owner Samsung TV test 2026-12-16 (SK batch): playback not working, without specific failure detail. VLC and spoken-language identity were not newly verified.",
+      "exclude_from_playlist": false,
+      "reason": "Samsung-only retest failed on 2026-12-16. Historical VLC result retained; VLC not retested."
     },
     {
       "channel": "National Geographic Wild",
@@ -21674,6 +21675,258 @@
       "notes": "Owner Samsung TV test 2026-12-16 (HU batch): playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed.",
       "provenance": "IPTV-org source (manual playback review)",
       "discovery": "IPTV-org Hungary",
+      "exclude_from_playlist": false
+    },
+    {
+      "channel": "FILMBOX+ Emotion Czechia",
+      "stream_url": "http://88.212.15.50/live/test_film_boxextra_hd_hevc/playlist.m3u8",
+      "tvg_id": "FILMBOXPlusEmotion.pl@Czechia",
+      "playlist_country_code": "SK",
+      "output_country_code": "SK",
+      "expected_language_codes": [
+        "slk"
+      ],
+      "samsung": "works",
+      "samsung_note": "Owner TV retest 2026-12-16 (SK batch): working.",
+      "tested_on": "2026-12-16",
+      "reason": "Samsung-only retest passed on 2026-12-16. VLC not tested.",
+      "notes": "Owner Samsung TV test 2026-12-16 (SK batch): playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed.",
+      "provenance": "IPTV-org source (manual playback review)",
+      "discovery": "IPTV-org Slovakia",
+      "exclude_from_playlist": false
+    },
+    {
+      "channel": "Sport1 (Czech Republic)",
+      "stream_url": "http://88.212.15.50/live/test_sport1_25p/playlist.m3u8",
+      "tvg_id": "Sport1.cz@SD",
+      "playlist_country_code": "SK",
+      "output_country_code": "SK",
+      "expected_language_codes": [
+        "slk"
+      ],
+      "samsung": "works",
+      "samsung_note": "Owner TV retest 2026-12-16 (SK batch): working.",
+      "tested_on": "2026-12-16",
+      "reason": "Samsung-only retest passed on 2026-12-16. VLC not tested.",
+      "notes": "Owner Samsung TV test 2026-12-16 (SK batch): playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed.",
+      "provenance": "IPTV-org source (manual playback review)",
+      "discovery": "IPTV-org Slovakia",
+      "exclude_from_playlist": false
+    },
+    {
+      "channel": "Kino Barrandov",
+      "stream_url": "http://88.212.15.50/live/test_kino_barrandov_sd_hevc50/playlist.m3u8",
+      "tvg_id": "KinoBarrandov.cz@SD",
+      "playlist_country_code": "SK",
+      "output_country_code": "SK",
+      "expected_language_codes": [
+        "slk"
+      ],
+      "samsung": "works",
+      "samsung_note": "Owner TV retest 2026-12-16 (SK batch): working.",
+      "tested_on": "2026-12-16",
+      "reason": "Samsung-only retest passed on 2026-12-16. VLC not tested.",
+      "notes": "Owner Samsung TV test 2026-12-16 (SK batch): playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed.",
+      "provenance": "IPTV-org source (manual playback review)",
+      "discovery": "IPTV-org Slovakia",
+      "exclude_from_playlist": false
+    },
+    {
+      "channel": "Sport2",
+      "stream_url": "http://88.212.15.50/live/test_sport_2/playlist.m3u8",
+      "tvg_id": "Sport2.cz@SD",
+      "playlist_country_code": "SK",
+      "output_country_code": "SK",
+      "expected_language_codes": [
+        "slk"
+      ],
+      "samsung": "works",
+      "samsung_note": "Owner TV retest 2026-12-16 (SK batch): working.",
+      "tested_on": "2026-12-16",
+      "reason": "Samsung-only retest passed on 2026-12-16. VLC not tested.",
+      "notes": "Owner Samsung TV test 2026-12-16 (SK batch): playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed.",
+      "provenance": "IPTV-org source (manual playback review)",
+      "discovery": "IPTV-org Slovakia",
+      "exclude_from_playlist": false
+    },
+    {
+      "channel": "Viasat Nature (Czech Republic)",
+      "stream_url": "http://88.212.15.50/live/test_viasat_nature_atk_tv/playlist.m3u8",
+      "tvg_id": "ViasatNature.cz@SD",
+      "playlist_country_code": "SK",
+      "output_country_code": "SK",
+      "expected_language_codes": [
+        "slk"
+      ],
+      "samsung": "works",
+      "samsung_note": "Owner TV retest 2026-12-16 (SK batch): working.",
+      "tested_on": "2026-12-16",
+      "reason": "Samsung-only retest passed on 2026-12-16. VLC not tested.",
+      "notes": "Owner Samsung TV test 2026-12-16 (SK batch): playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed.",
+      "provenance": "IPTV-org source (manual playback review)",
+      "discovery": "IPTV-org Slovakia",
+      "exclude_from_playlist": false
+    },
+    {
+      "channel": "FILMBOX+ Hits Czechia",
+      "stream_url": "http://88.212.15.50/live/test_film_boxpremium_hd_hevc/playlist.m3u8",
+      "tvg_id": "FILMBOXPlusHits.pl@Czechia",
+      "playlist_country_code": "SK",
+      "output_country_code": "SK",
+      "expected_language_codes": [
+        "slk"
+      ],
+      "samsung": "works",
+      "samsung_note": "Owner TV retest 2026-12-16 (SK batch): working.",
+      "tested_on": "2026-12-16",
+      "reason": "Samsung-only retest passed on 2026-12-16. VLC not tested.",
+      "notes": "Owner Samsung TV test 2026-12-16 (SK batch): playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed.",
+      "provenance": "IPTV-org source (manual playback review)",
+      "discovery": "IPTV-org Slovakia",
+      "exclude_from_playlist": false
+    },
+    {
+      "channel": "Viasat Explore (Czech Republic)",
+      "stream_url": "http://88.212.15.50/live/test_viasat_explore_atk_tv/playlist.m3u8",
+      "tvg_id": "ViasatExplore.cz@SD",
+      "playlist_country_code": "SK",
+      "output_country_code": "SK",
+      "expected_language_codes": [
+        "slk"
+      ],
+      "samsung": "works",
+      "samsung_note": "Owner TV retest 2026-12-16 (SK batch): working.",
+      "tested_on": "2026-12-16",
+      "reason": "Samsung-only retest passed on 2026-12-16. VLC not tested.",
+      "notes": "Owner Samsung TV test 2026-12-16 (SK batch): playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed.",
+      "provenance": "IPTV-org source (manual playback review)",
+      "discovery": "IPTV-org Slovakia",
+      "exclude_from_playlist": false
+    },
+    {
+      "channel": "AMC Europe Czech Republic",
+      "stream_url": "http://88.212.7.14/live/test_amc_25p/playlist.m3u8",
+      "tvg_id": "AMCEurope.uk@CzechRepublic",
+      "playlist_country_code": "SK",
+      "output_country_code": "SK",
+      "expected_language_codes": [
+        "slk"
+      ],
+      "samsung": "works",
+      "samsung_note": "Owner TV retest 2026-12-16 (SK batch): working.",
+      "tested_on": "2026-12-16",
+      "reason": "Samsung-only retest passed on 2026-12-16. VLC not tested.",
+      "notes": "Owner Samsung TV test 2026-12-16 (SK batch): playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed.",
+      "provenance": "IPTV-org source (manual playback review)",
+      "discovery": "IPTV-org Slovakia",
+      "exclude_from_playlist": false
+    },
+    {
+      "channel": "FILMBOX+ Love & Crime",
+      "stream_url": "http://88.212.15.50/live/test_filmbox_plus_atk_1200/playlist.m3u8",
+      "tvg_id": "FILMBOXPlusLoveCrime.pl@Czechia",
+      "playlist_country_code": "SK",
+      "output_country_code": "SK",
+      "expected_language_codes": [
+        "slk"
+      ],
+      "samsung": "works",
+      "samsung_note": "Owner TV retest 2026-12-16 (SK batch): working.",
+      "tested_on": "2026-12-16",
+      "reason": "Samsung-only retest passed on 2026-12-16. VLC not tested.",
+      "notes": "Owner Samsung TV test 2026-12-16 (SK batch): playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed.",
+      "provenance": "IPTV-org source (manual playback review)",
+      "discovery": "IPTV-org Slovakia",
+      "exclude_from_playlist": false
+    },
+    {
+      "channel": "Minimax CEE",
+      "stream_url": "http://88.212.15.50/live/test_minimax/playlist.m3u8",
+      "tvg_id": "MinimaxCEE.cz@SD",
+      "playlist_country_code": "SK",
+      "output_country_code": "SK",
+      "expected_language_codes": [
+        "slk"
+      ],
+      "samsung": "works",
+      "samsung_note": "Owner TV retest 2026-12-16 (SK batch): working.",
+      "tested_on": "2026-12-16",
+      "reason": "Samsung-only retest passed on 2026-12-16. VLC not tested.",
+      "notes": "Owner Samsung TV test 2026-12-16 (SK batch): playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed.",
+      "provenance": "IPTV-org source (manual playback review)",
+      "discovery": "IPTV-org Slovakia",
+      "exclude_from_playlist": false
+    },
+    {
+      "channel": "Film+ (Czech Republic)",
+      "stream_url": "http://88.212.15.50/live/test_film_plus_25p/playlist.m3u8",
+      "tvg_id": "FilmPlus.cz@SD",
+      "playlist_country_code": "SK",
+      "output_country_code": "SK",
+      "expected_language_codes": [
+        "slk"
+      ],
+      "samsung": "works",
+      "samsung_note": "Owner TV retest 2026-12-16 (SK batch): working.",
+      "tested_on": "2026-12-16",
+      "reason": "Samsung-only retest passed on 2026-12-16. VLC not tested.",
+      "notes": "Owner Samsung TV test 2026-12-16 (SK batch): playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed.",
+      "provenance": "IPTV-org source (manual playback review)",
+      "discovery": "IPTV-org Slovakia",
+      "exclude_from_playlist": false
+    },
+    {
+      "channel": "FILMBOX+ Comedy Czechia",
+      "stream_url": "http://88.212.15.50/live/test_filmbox_family_atk_1200/playlist.m3u8",
+      "tvg_id": "FILMBOXPlusComedy.pl@Czechia",
+      "playlist_country_code": "SK",
+      "output_country_code": "SK",
+      "expected_language_codes": [
+        "slk"
+      ],
+      "samsung": "works",
+      "samsung_note": "Owner TV retest 2026-12-16 (SK batch): working.",
+      "tested_on": "2026-12-16",
+      "reason": "Samsung-only retest passed on 2026-12-16. VLC not tested.",
+      "notes": "Owner Samsung TV test 2026-12-16 (SK batch): playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed.",
+      "provenance": "IPTV-org source (manual playback review)",
+      "discovery": "IPTV-org Slovakia",
+      "exclude_from_playlist": false
+    },
+    {
+      "channel": "Spektrum (Czech Republic)",
+      "stream_url": "http://88.212.15.50/live/test_spektrum/playlist.m3u8",
+      "tvg_id": "Spektrum.cz@SD",
+      "playlist_country_code": "SK",
+      "output_country_code": "SK",
+      "expected_language_codes": [
+        "slk"
+      ],
+      "samsung": "works",
+      "samsung_note": "Owner TV retest 2026-12-16 (SK batch): working.",
+      "tested_on": "2026-12-16",
+      "reason": "Samsung-only retest passed on 2026-12-16. VLC not tested.",
+      "notes": "Owner Samsung TV test 2026-12-16 (SK batch): playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed.",
+      "provenance": "IPTV-org source (manual playback review)",
+      "discovery": "IPTV-org Slovakia",
+      "exclude_from_playlist": false
+    },
+    {
+      "channel": "Spektrum Home (Czech Republic)",
+      "stream_url": "http://88.212.15.50/live/test_home_hevc/playlist.m3u8",
+      "tvg_id": "SpektrumHome.cz@SD",
+      "playlist_country_code": "SK",
+      "output_country_code": "SK",
+      "expected_language_codes": [
+        "slk"
+      ],
+      "samsung": "works",
+      "samsung_note": "Owner TV retest 2026-12-16 (SK batch): working.",
+      "tested_on": "2026-12-16",
+      "reason": "Samsung-only retest passed on 2026-12-16. VLC not tested.",
+      "notes": "Owner Samsung TV test 2026-12-16 (SK batch): playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed.",
+      "provenance": "IPTV-org source (manual playback review)",
+      "discovery": "IPTV-org Slovakia",
       "exclude_from_playlist": false
     }
   ]

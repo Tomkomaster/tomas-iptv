@@ -53,14 +53,6 @@
           "playlist_country_code": "HU"
         },
         {
-          "channel": "AMC Europe Czech Republic",
-          "stream_url": "http://88.212.7.14/live/test_amc_25p/playlist.m3u8",
-          "previous_stream_url": "http://88.212.15.19/live/test_amc_25p/playlist.m3u8",
-          "tvg_id": "AMCEurope.uk@CzechRepublic",
-          "previous_tvg_id": "AMCEurope.uk@CzechRepublic",
-          "playlist_country_code": "SK"
-        },
-        {
           "channel": "AXN Black (United States) Czech Republic",
           "stream_url": "http://88.212.15.50/live/test_black/playlist.m3u8",
           "previous_stream_url": "http://88.212.15.19/live/test_black/playlist.m3u8",
@@ -195,110 +187,6 @@
           "tvg_id": "ViasatEpicDrama.uk@Czechia",
           "previous_tvg_id": "",
           "playlist_country_code": "CZ"
-        },
-        {
-          "channel": "FILMBOX+ Comedy Czechia",
-          "stream_url": "http://88.212.15.50/live/test_filmbox_family_atk_1200/playlist.m3u8",
-          "previous_stream_url": "http://88.212.15.19/live/test_filmbox_family_atk_1200/playlist.m3u8",
-          "tvg_id": "FILMBOXPlusComedy.pl@Czechia",
-          "previous_tvg_id": "FILMBOXPlusComedy.pl@Czechia",
-          "playlist_country_code": "SK"
-        },
-        {
-          "channel": "FILMBOX+ Emotion Czechia",
-          "stream_url": "http://88.212.15.50/live/test_film_boxextra_hd_hevc/playlist.m3u8",
-          "previous_stream_url": "http://88.212.15.19/live/test_film_boxextra_hd_hevc/playlist.m3u8",
-          "tvg_id": "FILMBOXPlusEmotion.pl@Czechia",
-          "previous_tvg_id": "FILMBOXPlusEmotion.pl@Czechia",
-          "playlist_country_code": "SK"
-        },
-        {
-          "channel": "FILMBOX+ Hits Czechia",
-          "stream_url": "http://88.212.15.50/live/test_film_boxpremium_hd_hevc/playlist.m3u8",
-          "previous_stream_url": "http://88.212.15.19/live/test_film_boxpremium_hd_hevc/playlist.m3u8",
-          "tvg_id": "FILMBOXPlusHits.pl@Czechia",
-          "previous_tvg_id": "FILMBOXPlusHits.pl@Czechia",
-          "playlist_country_code": "SK"
-        },
-        {
-          "channel": "FILMBOX+ Love & Crime",
-          "stream_url": "http://88.212.15.50/live/test_filmbox_plus_atk_1200/playlist.m3u8",
-          "previous_stream_url": "http://88.212.15.19/live/test_filmbox_plus_atk_1200/playlist.m3u8",
-          "tvg_id": "FILMBOXPlusLoveCrime.pl@Czechia",
-          "previous_tvg_id": "FILMBOXPlusLoveCrime.pl@Czechia",
-          "playlist_country_code": "SK"
-        },
-        {
-          "channel": "Film+ (Czech Republic)",
-          "stream_url": "http://88.212.15.50/live/test_film_plus_25p/playlist.m3u8",
-          "previous_stream_url": "http://88.212.15.19/live/test_film_plus_25p/playlist.m3u8",
-          "tvg_id": "FilmPlus.cz@SD",
-          "previous_tvg_id": "FilmPlus.cz@SD",
-          "playlist_country_code": "SK"
-        },
-        {
-          "channel": "Kino Barrandov",
-          "stream_url": "http://88.212.15.50/live/test_kino_barrandov_sd_hevc50/playlist.m3u8",
-          "previous_stream_url": "http://88.212.15.19/live/test_kino_barrandov_sd_hevc50/playlist.m3u8",
-          "tvg_id": "KinoBarrandov.cz@SD",
-          "previous_tvg_id": "KinoBarrandov.cz@SD",
-          "playlist_country_code": "SK"
-        },
-        {
-          "channel": "Minimax CEE",
-          "stream_url": "http://88.212.15.50/live/test_minimax/playlist.m3u8",
-          "previous_stream_url": "http://88.212.15.19/live/test_minimax/playlist.m3u8",
-          "tvg_id": "MinimaxCEE.cz@SD",
-          "previous_tvg_id": "MinimaxCEE.cz@SD",
-          "playlist_country_code": "SK"
-        },
-        {
-          "channel": "Spektrum (Czech Republic)",
-          "stream_url": "http://88.212.15.50/live/test_spektrum/playlist.m3u8",
-          "previous_stream_url": "http://88.212.15.19/live/test_spektrum/playlist.m3u8",
-          "tvg_id": "Spektrum.cz@SD",
-          "previous_tvg_id": "Spektrum.cz@SD",
-          "playlist_country_code": "SK"
-        },
-        {
-          "channel": "Spektrum Home (Czech Republic)",
-          "stream_url": "http://88.212.15.50/live/test_home_hevc/playlist.m3u8",
-          "previous_stream_url": "http://88.212.15.19/live/test_home_hevc/playlist.m3u8",
-          "tvg_id": "SpektrumHome.cz@SD",
-          "previous_tvg_id": "SpektrumHome.cz@SD",
-          "playlist_country_code": "SK"
-        },
-        {
-          "channel": "Sport1 (Czech Republic)",
-          "stream_url": "http://88.212.15.50/live/test_sport1_25p/playlist.m3u8",
-          "previous_stream_url": "http://88.212.15.19/live/test_sport1_25p/playlist.m3u8",
-          "tvg_id": "Sport1.cz@SD",
-          "previous_tvg_id": "Sport1.cz@SD",
-          "playlist_country_code": "SK"
-        },
-        {
-          "channel": "Sport2",
-          "stream_url": "http://88.212.15.50/live/test_sport_2/playlist.m3u8",
-          "previous_stream_url": "http://88.212.15.19/live/test_sport_2/playlist.m3u8",
-          "tvg_id": "Sport2.cz@SD",
-          "previous_tvg_id": "Sport2.cz@SD",
-          "playlist_country_code": "SK"
-        },
-        {
-          "channel": "Viasat Explore (Czech Republic)",
-          "stream_url": "http://88.212.15.50/live/test_viasat_explore_atk_tv/playlist.m3u8",
-          "previous_stream_url": "http://88.212.15.29/live/test_viasat_explore_atk_tv/playlist.m3u8",
-          "tvg_id": "ViasatExplore.cz@SD",
-          "previous_tvg_id": "ViasatExplore.cz@SD",
-          "playlist_country_code": "SK"
-        },
-        {
-          "channel": "Viasat Nature (Czech Republic)",
-          "stream_url": "http://88.212.15.50/live/test_viasat_nature_atk_tv/playlist.m3u8",
-          "previous_stream_url": "http://88.212.15.29/live/test_viasat_nature_atk_tv/playlist.m3u8",
-          "tvg_id": "ViasatNature.cz@SD",
-          "previous_tvg_id": "ViasatNature.cz@SD",
-          "playlist_country_code": "SK"
         }
       ]
     },
