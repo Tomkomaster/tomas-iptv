@@ -1339,14 +1339,15 @@
         "hun"
       ],
       "vlc": "works",
-      "samsung": "works",
+      "samsung": "generic_error",
       "vlc_note": "ok",
-      "samsung_note": "ok",
-      "tested_on": "2026-08-09",
-      "notes": "Passed both manual playback tests.",
+      "samsung_note": "Owner TV retest 2026-12-16 (HU batch): not working; exact failure mode not specified.",
+      "tested_on": "2026-12-16",
+      "notes": "Passed both manual playback tests. Owner Samsung TV test 2026-12-16 (HU batch): playback not working, without specific failure detail. VLC and spoken-language identity were not newly verified.",
       "provenance": "IPTV-org source (manual playback review)",
       "discovery": "Current IPTV-org Hungary playlist/manual test",
-      "exclude_from_playlist": false
+      "exclude_from_playlist": false,
+      "reason": "Samsung-only retest failed on 2026-12-16. Historical VLC result retained; VLC not retested."
     },
     {
       "channel": "SIXO TV",
@@ -2210,14 +2211,15 @@
         "hun"
       ],
       "vlc": "works",
-      "samsung": "works",
+      "samsung": "generic_error",
       "vlc_note": "VLC OK.",
-      "samsung_note": "Samsung OK.",
-      "tested_on": "2026-08-09",
-      "notes": "Working alternate. Keep.",
+      "samsung_note": "Owner TV retest 2026-12-16 (HU batch): not working; exact failure mode not specified.",
+      "tested_on": "2026-12-16",
+      "notes": "Working alternate. Keep. Owner Samsung TV test 2026-12-16 (HU batch): playback not working, without specific failure detail. VLC and spoken-language identity were not newly verified.",
       "provenance": "IPTV-org Hungary/raw stream",
       "discovery": "IPTV-org Hungary feed; manually tested",
-      "exclude_from_playlist": false
+      "exclude_from_playlist": false,
+      "reason": "Samsung-only retest failed on 2026-12-16. Historical VLC result retained; VLC not retested."
     },
     {
       "channel": "Hegyvidek TV",
@@ -4917,12 +4919,12 @@
         "hun"
       ],
       "vlc": "works",
-      "samsung": "works",
+      "samsung": "generic_error",
       "vlc_note": "ok",
-      "samsung_note": "ok",
-      "tested_on": "2026-08-10",
-      "reason": "Working on both VLC and Samsung in the 2026-08-10 manual test.",
-      "notes": "Passed both manual playback tests.",
+      "samsung_note": "Owner TV retest 2026-12-16 (HU batch): not working; exact failure mode not specified.",
+      "tested_on": "2026-12-16",
+      "reason": "Samsung-only retest failed on 2026-12-16. Historical VLC result retained; VLC not retested.",
+      "notes": "Passed both manual playback tests. Owner Samsung TV test 2026-12-16 (HU batch): playback not working, without specific failure detail. VLC and spoken-language identity were not newly verified.",
       "provenance": "Curated extras/hu.m3u candidate (manual playback review)",
       "discovery": "extras/hu.m3u manual candidate test",
       "exclude_from_playlist": false
@@ -9662,12 +9664,12 @@
         "hun"
       ],
       "vlc": "works",
-      "samsung": "works",
+      "samsung": "generic_error",
       "vlc_note": "ok",
-      "samsung_note": "ok",
-      "tested_on": "2026-08-11",
-      "reason": "The retest passed on both VLC and Samsung with the expected Hungarian language.",
-      "notes": "Previous failure was not persistent. Feed 1 is now verified working. The stream may be intermittent, although IPTV-org does not currently mark Csurgó TV Not 24/7.",
+      "samsung_note": "Owner TV retest 2026-12-16 (HU batch): not working; exact failure mode not specified.",
+      "tested_on": "2026-12-16",
+      "reason": "Samsung-only retest failed on 2026-12-16. Historical VLC result retained; VLC not retested.",
+      "notes": "Previous failure was not persistent. Feed 1 is now verified working. The stream may be intermittent, although IPTV-org does not currently mark Csurgó TV Not 24/7. Owner Samsung TV test 2026-12-16 (HU batch): playback not working, without specific failure detail. VLC and spoken-language identity were not newly verified.",
       "provenance": "Current IPTV-org Hungary direct Csurgó TV feed; manually retested",
       "discovery": "Current IPTV-org Hungary stream; Csurgó TV Feed 1",
       "exclude_from_playlist": false
@@ -20898,6 +20900,780 @@
       "notes": "Owner Samsung TV test 2026-12-16, batch 4: playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed.",
       "provenance": "IPTV-org source (manual playback review)",
       "discovery": "IPTV-org Czechia",
+      "exclude_from_playlist": false
+    },
+    {
+      "channel": "AMC Europe Hungary",
+      "stream_url": "http://88.212.7.14/live/amc_hun/index.m3u8",
+      "tvg_id": "AMCEurope.uk@Hungary",
+      "playlist_country_code": "HU",
+      "output_country_code": "HU",
+      "expected_language_codes": [
+        "hun"
+      ],
+      "samsung": "works",
+      "samsung_note": "Owner TV retest 2026-12-16 (HU batch): working.",
+      "tested_on": "2026-12-16",
+      "reason": "Samsung-only retest passed on 2026-12-16. VLC not tested.",
+      "notes": "Owner Samsung TV test 2026-12-16 (HU batch): playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed.",
+      "provenance": "IPTV-org source (manual playback review)",
+      "discovery": "IPTV-org Hungary",
+      "exclude_from_playlist": false
+    },
+    {
+      "channel": "ATV Spirit",
+      "stream_url": "http://88.212.7.14/live/test_atv_spirit/playlist.m3u8",
+      "tvg_id": "ATVSpirit.hu@SD",
+      "playlist_country_code": "HU",
+      "output_country_code": "HU",
+      "expected_language_codes": [
+        "hun"
+      ],
+      "samsung": "works",
+      "samsung_note": "Owner TV retest 2026-12-16 (HU batch): working.",
+      "tested_on": "2026-12-16",
+      "reason": "Samsung-only retest passed on 2026-12-16. VLC not tested.",
+      "notes": "Owner Samsung TV test 2026-12-16 (HU batch): playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed.",
+      "provenance": "IPTV-org source (manual playback review)",
+      "discovery": "IPTV-org Hungary raw alternatives",
+      "exclude_from_playlist": false
+    },
+    {
+      "channel": "AXN CEE",
+      "stream_url": "http://88.212.15.50/live/axn_hun/index.m3u8",
+      "tvg_id": "AXNCEE.es@Hungary",
+      "playlist_country_code": "HU",
+      "output_country_code": "HU",
+      "expected_language_codes": [
+        "hun"
+      ],
+      "samsung": "works",
+      "samsung_note": "Owner TV retest 2026-12-16 (HU batch): working.",
+      "tested_on": "2026-12-16",
+      "reason": "Samsung-only retest passed on 2026-12-16. VLC not tested.",
+      "notes": "Owner Samsung TV test 2026-12-16 (HU batch): playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed.",
+      "provenance": "IPTV-org source (manual playback review)",
+      "discovery": "IPTV-org Hungary",
+      "exclude_from_playlist": false
+    },
+    {
+      "channel": "Dikh TV",
+      "stream_url": "http://88.212.7.14/live/dikh/index.m3u8",
+      "tvg_id": "DikhTV.hu@SD",
+      "playlist_country_code": "HU",
+      "output_country_code": "HU",
+      "expected_language_codes": [
+        "hun"
+      ],
+      "samsung": "works",
+      "samsung_note": "Owner TV retest 2026-12-16 (HU batch): working.",
+      "tested_on": "2026-12-16",
+      "reason": "Samsung-only retest passed on 2026-12-16. VLC not tested.",
+      "notes": "Owner Samsung TV test 2026-12-16 (HU batch): playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed.",
+      "provenance": "IPTV-org source (manual playback review)",
+      "discovery": "IPTV-org Hungary",
+      "exclude_from_playlist": false
+    },
+    {
+      "channel": "Disney Channel (Czech Republic)",
+      "stream_url": "http://88.212.15.50/live/test_disney/playlist.m3u8",
+      "tvg_id": "DisneyChannel.cz@SD",
+      "playlist_country_code": "HU",
+      "output_country_code": "HU",
+      "expected_language_codes": [
+        "hun"
+      ],
+      "samsung": "works",
+      "samsung_note": "Owner TV retest 2026-12-16 (HU batch): working.",
+      "tested_on": "2026-12-16",
+      "reason": "Samsung-only retest passed on 2026-12-16. VLC not tested.",
+      "notes": "Owner Samsung TV test 2026-12-16 (HU batch): playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed.",
+      "provenance": "IPTV-org source (manual playback review)",
+      "discovery": "IPTV-org Hungary",
+      "exclude_from_playlist": false
+    },
+    {
+      "channel": "Disney Channel (Hungary)",
+      "stream_url": "http://88.212.7.14/live/disney_channel_hun/index.m3u8",
+      "tvg_id": "DisneyChannel.hu@SD",
+      "playlist_country_code": "HU",
+      "output_country_code": "HU",
+      "expected_language_codes": [
+        "hun"
+      ],
+      "samsung": "works",
+      "samsung_note": "Owner TV retest 2026-12-16 (HU batch): working.",
+      "tested_on": "2026-12-16",
+      "reason": "Samsung-only retest passed on 2026-12-16. VLC not tested.",
+      "notes": "Owner Samsung TV test 2026-12-16 (HU batch): playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed.",
+      "provenance": "IPTV-org source (manual playback review)",
+      "discovery": "IPTV-org Hungary",
+      "exclude_from_playlist": false
+    },
+    {
+      "channel": "Duna World",
+      "stream_url": "http://88.212.7.14/live/duna_world_hun/index.m3u8",
+      "tvg_id": "DunaWorld.hu@SD",
+      "playlist_country_code": "HU",
+      "output_country_code": "HU",
+      "expected_language_codes": [
+        "hun"
+      ],
+      "samsung": "works",
+      "samsung_note": "Owner TV retest 2026-12-16 (HU batch): working.",
+      "tested_on": "2026-12-16",
+      "reason": "Samsung-only retest passed on 2026-12-16. VLC not tested.",
+      "notes": "Owner Samsung TV test 2026-12-16 (HU batch): playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed.",
+      "provenance": "IPTV-org source (manual playback review)",
+      "discovery": "IPTV-org Hungary raw alternatives",
+      "exclude_from_playlist": false
+    },
+    {
+      "channel": "FEM3",
+      "stream_url": "http://88.212.7.14/live/test_fem3_atktv/playlist.m3u8",
+      "tvg_id": "FEM3.hu@SD",
+      "playlist_country_code": "HU",
+      "output_country_code": "HU",
+      "expected_language_codes": [
+        "hun"
+      ],
+      "samsung": "works",
+      "samsung_note": "Owner TV retest 2026-12-16 (HU batch): working.",
+      "tested_on": "2026-12-16",
+      "reason": "Samsung-only retest passed on 2026-12-16. VLC not tested.",
+      "notes": "Owner Samsung TV test 2026-12-16 (HU batch): playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed.",
+      "provenance": "IPTV-org source (manual playback review)",
+      "discovery": "IPTV-org Hungary",
+      "exclude_from_playlist": false
+    },
+    {
+      "channel": "Film Cafe",
+      "stream_url": "http://88.212.7.14/live/film_cafe/index.m3u8",
+      "tvg_id": "FilmCafe.hu@Hungary",
+      "playlist_country_code": "HU",
+      "output_country_code": "HU",
+      "expected_language_codes": [
+        "hun"
+      ],
+      "samsung": "works",
+      "samsung_note": "Owner TV retest 2026-12-16 (HU batch): working.",
+      "tested_on": "2026-12-16",
+      "reason": "Samsung-only retest passed on 2026-12-16. VLC not tested.",
+      "notes": "Owner Samsung TV test 2026-12-16 (HU batch): playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed.",
+      "provenance": "IPTV-org source (manual playback review)",
+      "discovery": "IPTV-org Hungary",
+      "exclude_from_playlist": false
+    },
+    {
+      "channel": "FILMBOX+ Emotion Hungary",
+      "stream_url": "http://88.212.15.50/live/test_filmbox_extra_hd_hun_atk_1200/playlist.m3u8",
+      "tvg_id": "FILMBOXPlusEmotion.pl@Hungary",
+      "playlist_country_code": "HU",
+      "output_country_code": "HU",
+      "expected_language_codes": [
+        "hun"
+      ],
+      "samsung": "works",
+      "samsung_note": "Owner TV retest 2026-12-16 (HU batch): working.",
+      "tested_on": "2026-12-16",
+      "reason": "Samsung-only retest passed on 2026-12-16. VLC not tested.",
+      "notes": "Owner Samsung TV test 2026-12-16 (HU batch): playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed.",
+      "provenance": "IPTV-org source (manual playback review)",
+      "discovery": "IPTV-org Hungary",
+      "exclude_from_playlist": false
+    },
+    {
+      "channel": "FILMBOX+ Hits Hungary",
+      "stream_url": "http://88.212.7.14/live/fb_premium_hungary/index.m3u8",
+      "tvg_id": "FILMBOXPlusHits.pl@Hungary",
+      "playlist_country_code": "HU",
+      "output_country_code": "HU",
+      "expected_language_codes": [
+        "hun"
+      ],
+      "samsung": "works",
+      "samsung_note": "Owner TV retest 2026-12-16 (HU batch): working.",
+      "tested_on": "2026-12-16",
+      "reason": "Samsung-only retest passed on 2026-12-16. VLC not tested.",
+      "notes": "Owner Samsung TV test 2026-12-16 (HU batch): playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed.",
+      "provenance": "IPTV-org source (manual playback review)",
+      "discovery": "IPTV-org Hungary",
+      "exclude_from_playlist": false
+    },
+    {
+      "channel": "History (Hungary)",
+      "stream_url": "http://88.212.7.14/live/history_hun/index.m3u8",
+      "tvg_id": "History.hu@SD",
+      "playlist_country_code": "HU",
+      "output_country_code": "HU",
+      "expected_language_codes": [
+        "hun"
+      ],
+      "samsung": "works",
+      "samsung_note": "Owner TV retest 2026-12-16 (HU batch): working.",
+      "tested_on": "2026-12-16",
+      "reason": "Samsung-only retest passed on 2026-12-16. VLC not tested.",
+      "notes": "Owner Samsung TV test 2026-12-16 (HU batch): playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed.",
+      "provenance": "IPTV-org source (manual playback review)",
+      "discovery": "IPTV-org Hungary",
+      "exclude_from_playlist": false
+    },
+    {
+      "channel": "Izaura TV",
+      "stream_url": "http://88.212.7.14/live/izaura/index.m3u8",
+      "tvg_id": "IzauraTV.hu@SD",
+      "playlist_country_code": "HU",
+      "output_country_code": "HU",
+      "expected_language_codes": [
+        "hun"
+      ],
+      "samsung": "works",
+      "samsung_note": "Owner TV retest 2026-12-16 (HU batch): working.",
+      "tested_on": "2026-12-16",
+      "reason": "Samsung-only retest passed on 2026-12-16. VLC not tested.",
+      "notes": "Owner Samsung TV test 2026-12-16 (HU batch): playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed.",
+      "provenance": "IPTV-org source (manual playback review)",
+      "discovery": "IPTV-org Hungary",
+      "exclude_from_playlist": false
+    },
+    {
+      "channel": "Jocky TV",
+      "stream_url": "http://88.212.7.14/live/jocky/index.m3u8",
+      "tvg_id": "JockyTV.hu@SD",
+      "playlist_country_code": "HU",
+      "output_country_code": "HU",
+      "expected_language_codes": [
+        "hun"
+      ],
+      "samsung": "works",
+      "samsung_note": "Owner TV retest 2026-12-16 (HU batch): working.",
+      "tested_on": "2026-12-16",
+      "reason": "Samsung-only retest passed on 2026-12-16. VLC not tested.",
+      "notes": "Owner Samsung TV test 2026-12-16 (HU batch): playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed.",
+      "provenance": "IPTV-org source (manual playback review)",
+      "discovery": "IPTV-org Hungary",
+      "exclude_from_playlist": false
+    },
+    {
+      "channel": "Kolyokklub",
+      "stream_url": "http://88.212.7.14/live/kolyokklub_atk/index.m3u8",
+      "tvg_id": "Kolyokklub.hu@SD",
+      "playlist_country_code": "HU",
+      "output_country_code": "HU",
+      "expected_language_codes": [
+        "hun"
+      ],
+      "samsung": "works",
+      "samsung_note": "Owner TV retest 2026-12-16 (HU batch): working.",
+      "tested_on": "2026-12-16",
+      "reason": "Samsung-only retest passed on 2026-12-16. VLC not tested.",
+      "notes": "Owner Samsung TV test 2026-12-16 (HU batch): playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed.",
+      "provenance": "IPTV-org source (manual playback review)",
+      "discovery": "IPTV-org Hungary",
+      "exclude_from_playlist": false
+    },
+    {
+      "channel": "Life TV (Hungary)",
+      "stream_url": "http://88.212.7.14/live/lifetv/index.m3u8",
+      "tvg_id": "LifeTV.hu@SD",
+      "playlist_country_code": "HU",
+      "output_country_code": "HU",
+      "expected_language_codes": [
+        "hun"
+      ],
+      "samsung": "works",
+      "samsung_note": "Owner TV retest 2026-12-16 (HU batch): working.",
+      "tested_on": "2026-12-16",
+      "reason": "Samsung-only retest passed on 2026-12-16. VLC not tested.",
+      "notes": "Owner Samsung TV test 2026-12-16 (HU batch): playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed.",
+      "provenance": "IPTV-org source (manual playback review)",
+      "discovery": "IPTV-org Hungary",
+      "exclude_from_playlist": false
+    },
+    {
+      "channel": "M5",
+      "stream_url": "http://88.212.7.14/live/test_m_5_hun_atk_1200/playlist.m3u8",
+      "tvg_id": "M5.hu@SD",
+      "playlist_country_code": "HU",
+      "output_country_code": "HU",
+      "expected_language_codes": [
+        "hun"
+      ],
+      "samsung": "works",
+      "samsung_note": "Owner TV retest 2026-12-16 (HU batch): working.",
+      "tested_on": "2026-12-16",
+      "reason": "Samsung-only retest passed on 2026-12-16. VLC not tested.",
+      "notes": "Owner Samsung TV test 2026-12-16 (HU batch): playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed.",
+      "provenance": "IPTV-org source (manual playback review)",
+      "discovery": "IPTV-org Hungary",
+      "exclude_from_playlist": false
+    },
+    {
+      "channel": "Magyar Mozi TV",
+      "stream_url": "http://88.212.7.14/live/mozi/index.m3u8",
+      "tvg_id": "MagyarMoziTV.hu@SD",
+      "playlist_country_code": "HU",
+      "output_country_code": "HU",
+      "expected_language_codes": [
+        "hun"
+      ],
+      "samsung": "works",
+      "samsung_note": "Owner TV retest 2026-12-16 (HU batch): working.",
+      "tested_on": "2026-12-16",
+      "reason": "Samsung-only retest passed on 2026-12-16. VLC not tested.",
+      "notes": "Owner Samsung TV test 2026-12-16 (HU batch): playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed.",
+      "provenance": "IPTV-org source (manual playback review)",
+      "discovery": "IPTV-org Hungary",
+      "exclude_from_playlist": false
+    },
+    {
+      "channel": "Minimax (Hungary)",
+      "stream_url": "http://88.212.7.14/live/minimax_hun/index.m3u8",
+      "tvg_id": "Minimax.hu@SD",
+      "playlist_country_code": "HU",
+      "output_country_code": "HU",
+      "expected_language_codes": [
+        "hun"
+      ],
+      "samsung": "works",
+      "samsung_note": "Owner TV retest 2026-12-16 (HU batch): working.",
+      "tested_on": "2026-12-16",
+      "reason": "Samsung-only retest passed on 2026-12-16. VLC not tested.",
+      "notes": "Owner Samsung TV test 2026-12-16 (HU batch): playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed.",
+      "provenance": "IPTV-org source (manual playback review)",
+      "discovery": "IPTV-org Hungary",
+      "exclude_from_playlist": false
+    },
+    {
+      "channel": "Mozi+",
+      "stream_url": "http://88.212.7.14/live/mozi_plusz/index.m3u8",
+      "tvg_id": "MoziPlus.hu@SD",
+      "playlist_country_code": "HU",
+      "output_country_code": "HU",
+      "expected_language_codes": [
+        "hun"
+      ],
+      "samsung": "works",
+      "samsung_note": "Owner TV retest 2026-12-16 (HU batch): working.",
+      "tested_on": "2026-12-16",
+      "reason": "Samsung-only retest passed on 2026-12-16. VLC not tested.",
+      "notes": "Owner Samsung TV test 2026-12-16 (HU batch): playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed.",
+      "provenance": "IPTV-org source (manual playback review)",
+      "discovery": "IPTV-org Hungary",
+      "exclude_from_playlist": false
+    },
+    {
+      "channel": "Moziklub",
+      "stream_url": "http://88.212.7.14/live/moziklub_atk/index.m3u8",
+      "tvg_id": "Moziklub.hu@SD",
+      "playlist_country_code": "HU",
+      "output_country_code": "HU",
+      "expected_language_codes": [
+        "hun"
+      ],
+      "samsung": "works",
+      "samsung_note": "Owner TV retest 2026-12-16 (HU batch): working.",
+      "tested_on": "2026-12-16",
+      "reason": "Samsung-only retest passed on 2026-12-16. VLC not tested.",
+      "notes": "Owner Samsung TV test 2026-12-16 (HU batch): playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed.",
+      "provenance": "IPTV-org source (manual playback review)",
+      "discovery": "IPTV-org Hungary",
+      "exclude_from_playlist": false
+    },
+    {
+      "channel": "Moziverzum",
+      "stream_url": "http://88.212.7.14/live/moziverzum/index.m3u8",
+      "tvg_id": "Moziverzum.hu@SD",
+      "playlist_country_code": "HU",
+      "output_country_code": "HU",
+      "expected_language_codes": [
+        "hun"
+      ],
+      "samsung": "works",
+      "samsung_note": "Owner TV retest 2026-12-16 (HU batch): working.",
+      "tested_on": "2026-12-16",
+      "reason": "Samsung-only retest passed on 2026-12-16. VLC not tested.",
+      "notes": "Owner Samsung TV test 2026-12-16 (HU batch): playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed.",
+      "provenance": "IPTV-org source (manual playback review)",
+      "discovery": "IPTV-org Hungary",
+      "exclude_from_playlist": false
+    },
+    {
+      "channel": "Muzsika TV",
+      "stream_url": "http://88.212.7.14/live/test_muzsika_hungary_1200_atk/playlist.m3u8",
+      "tvg_id": "MuzsikaTV.hu@SD",
+      "playlist_country_code": "HU",
+      "output_country_code": "HU",
+      "expected_language_codes": [
+        "hun"
+      ],
+      "samsung": "works",
+      "samsung_note": "Owner TV retest 2026-12-16 (HU batch): working.",
+      "tested_on": "2026-12-16",
+      "reason": "Samsung-only retest passed on 2026-12-16. VLC not tested.",
+      "notes": "Owner Samsung TV test 2026-12-16 (HU batch): playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed.",
+      "provenance": "IPTV-org source (manual playback review)",
+      "discovery": "IPTV-org Hungary",
+      "exclude_from_playlist": false
+    },
+    {
+      "channel": "National Geographic (Hungary)",
+      "stream_url": "http://88.212.7.14/live/ngc_hun/index.m3u8",
+      "tvg_id": "NationalGeographic.hu@SD",
+      "playlist_country_code": "HU",
+      "output_country_code": "HU",
+      "expected_language_codes": [
+        "hun"
+      ],
+      "samsung": "works",
+      "samsung_note": "Owner TV retest 2026-12-16 (HU batch): working.",
+      "tested_on": "2026-12-16",
+      "reason": "Samsung-only retest passed on 2026-12-16. VLC not tested.",
+      "notes": "Owner Samsung TV test 2026-12-16 (HU batch): playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed.",
+      "provenance": "IPTV-org source (manual playback review)",
+      "discovery": "IPTV-org Hungary",
+      "exclude_from_playlist": false
+    },
+    {
+      "channel": "National Geographic Wild (Hungary)",
+      "stream_url": "http://88.212.7.14/live/ngw_hun/index.m3u8",
+      "tvg_id": "NationalGeographicWild.hu@SD",
+      "playlist_country_code": "HU",
+      "output_country_code": "HU",
+      "expected_language_codes": [
+        "hun"
+      ],
+      "samsung": "works",
+      "samsung_note": "Owner TV retest 2026-12-16 (HU batch): working.",
+      "tested_on": "2026-12-16",
+      "reason": "Samsung-only retest passed on 2026-12-16. VLC not tested.",
+      "notes": "Owner Samsung TV test 2026-12-16 (HU batch): playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed.",
+      "provenance": "IPTV-org source (manual playback review)",
+      "discovery": "IPTV-org Hungary",
+      "exclude_from_playlist": false
+    },
+    {
+      "channel": "Nick Jr. (Hungary)",
+      "stream_url": "http://88.212.7.14/live/nick_junior_hun/index.m3u8",
+      "tvg_id": "NickJr.hu@SD",
+      "playlist_country_code": "HU",
+      "output_country_code": "HU",
+      "expected_language_codes": [
+        "hun"
+      ],
+      "samsung": "works",
+      "samsung_note": "Owner TV retest 2026-12-16 (HU batch): working.",
+      "tested_on": "2026-12-16",
+      "reason": "Samsung-only retest passed on 2026-12-16. VLC not tested.",
+      "notes": "Owner Samsung TV test 2026-12-16 (HU batch): playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed.",
+      "provenance": "IPTV-org source (manual playback review)",
+      "discovery": "IPTV-org Hungary",
+      "exclude_from_playlist": false
+    },
+    {
+      "channel": "Nickelodeon (Hungary)",
+      "stream_url": "http://88.212.7.14/live/test_nickelodeon_hu_1200_atk/playlist.m3u8",
+      "tvg_id": "Nickelodeon.hu@SD",
+      "playlist_country_code": "HU",
+      "output_country_code": "HU",
+      "expected_language_codes": [
+        "hun"
+      ],
+      "samsung": "works",
+      "samsung_note": "Owner TV retest 2026-12-16 (HU batch): working.",
+      "tested_on": "2026-12-16",
+      "reason": "Samsung-only retest passed on 2026-12-16. VLC not tested.",
+      "notes": "Owner Samsung TV test 2026-12-16 (HU batch): playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed.",
+      "provenance": "IPTV-org source (manual playback review)",
+      "discovery": "IPTV-org Hungary",
+      "exclude_from_playlist": false
+    },
+    {
+      "channel": "Nicktoons (Hungary)",
+      "stream_url": "http://88.212.7.14/live/nicktoons_hungary/index.m3u8",
+      "tvg_id": "Nicktoons.hu@SD",
+      "playlist_country_code": "HU",
+      "output_country_code": "HU",
+      "expected_language_codes": [
+        "hun"
+      ],
+      "samsung": "works",
+      "samsung_note": "Owner TV retest 2026-12-16 (HU batch): working.",
+      "tested_on": "2026-12-16",
+      "reason": "Samsung-only retest passed on 2026-12-16. VLC not tested.",
+      "notes": "Owner Samsung TV test 2026-12-16 (HU batch): playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed.",
+      "provenance": "IPTV-org source (manual playback review)",
+      "discovery": "IPTV-org Hungary",
+      "exclude_from_playlist": false
+    },
+    {
+      "channel": "Ozone TV",
+      "stream_url": "http://88.212.7.14/live/ozone/index.m3u8",
+      "tvg_id": "OzoneTV.hu@SD",
+      "playlist_country_code": "HU",
+      "output_country_code": "HU",
+      "expected_language_codes": [
+        "hun"
+      ],
+      "samsung": "works",
+      "samsung_note": "Owner TV retest 2026-12-16 (HU batch): working.",
+      "tested_on": "2026-12-16",
+      "reason": "Samsung-only retest passed on 2026-12-16. VLC not tested.",
+      "notes": "Owner Samsung TV test 2026-12-16 (HU batch): playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed.",
+      "provenance": "IPTV-org source (manual playback review)",
+      "discovery": "IPTV-org Hungary",
+      "exclude_from_playlist": false
+    },
+    {
+      "channel": "Prime (Hungary)",
+      "stream_url": "http://88.212.7.14/live/prime/index.m3u8",
+      "tvg_id": "Prime.hu@SD",
+      "playlist_country_code": "HU",
+      "output_country_code": "HU",
+      "expected_language_codes": [
+        "hun"
+      ],
+      "samsung": "works",
+      "samsung_note": "Owner TV retest 2026-12-16 (HU batch): working.",
+      "tested_on": "2026-12-16",
+      "reason": "Samsung-only retest passed on 2026-12-16. VLC not tested.",
+      "notes": "Owner Samsung TV test 2026-12-16 (HU batch): playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed.",
+      "provenance": "IPTV-org source (manual playback review)",
+      "discovery": "IPTV-org Hungary",
+      "exclude_from_playlist": false
+    },
+    {
+      "channel": "RTL Otthon",
+      "stream_url": "http://88.212.7.14/live/rtl_otthon_atk/index.m3u8",
+      "tvg_id": "RTLOtthon.hu@SD",
+      "playlist_country_code": "HU",
+      "output_country_code": "HU",
+      "expected_language_codes": [
+        "hun"
+      ],
+      "samsung": "works",
+      "samsung_note": "Owner TV retest 2026-12-16 (HU batch): working.",
+      "tested_on": "2026-12-16",
+      "reason": "Samsung-only retest passed on 2026-12-16. VLC not tested.",
+      "notes": "Owner Samsung TV test 2026-12-16 (HU batch): playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed.",
+      "provenance": "IPTV-org source (manual playback review)",
+      "discovery": "IPTV-org Hungary",
+      "exclude_from_playlist": false
+    },
+    {
+      "channel": "Slager TV",
+      "stream_url": "http://88.212.7.14/live/test_slager_tv_hungary_1200_atk/playlist.m3u8",
+      "tvg_id": "SlagerTV.hu@SD",
+      "playlist_country_code": "HU",
+      "output_country_code": "HU",
+      "expected_language_codes": [
+        "hun"
+      ],
+      "samsung": "works",
+      "samsung_note": "Owner TV retest 2026-12-16 (HU batch): working.",
+      "tested_on": "2026-12-16",
+      "reason": "Samsung-only retest passed on 2026-12-16. VLC not tested.",
+      "notes": "Owner Samsung TV test 2026-12-16 (HU batch): playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed.",
+      "provenance": "IPTV-org source (manual playback review)",
+      "discovery": "IPTV-org Hungary",
+      "exclude_from_playlist": false
+    },
+    {
+      "channel": "Sorozat+",
+      "stream_url": "http://88.212.7.14/live/test_sorozat_hungary_1200_atk/playlist.m3u8",
+      "tvg_id": "SorozatPlus.hu@SD",
+      "playlist_country_code": "HU",
+      "output_country_code": "HU",
+      "expected_language_codes": [
+        "hun"
+      ],
+      "samsung": "works",
+      "samsung_note": "Owner TV retest 2026-12-16 (HU batch): working.",
+      "tested_on": "2026-12-16",
+      "reason": "Samsung-only retest passed on 2026-12-16. VLC not tested.",
+      "notes": "Owner Samsung TV test 2026-12-16 (HU batch): playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed.",
+      "provenance": "IPTV-org source (manual playback review)",
+      "discovery": "IPTV-org Hungary",
+      "exclude_from_playlist": false
+    },
+    {
+      "channel": "Sorozatklub",
+      "stream_url": "http://88.212.7.14/live/sorozatklub_atk/index.m3u8",
+      "tvg_id": "Sorozatklub.hu@SD",
+      "playlist_country_code": "HU",
+      "output_country_code": "HU",
+      "expected_language_codes": [
+        "hun"
+      ],
+      "samsung": "works",
+      "samsung_note": "Owner TV retest 2026-12-16 (HU batch): working.",
+      "tested_on": "2026-12-16",
+      "reason": "Samsung-only retest passed on 2026-12-16. VLC not tested.",
+      "notes": "Owner Samsung TV test 2026-12-16 (HU batch): playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed.",
+      "provenance": "IPTV-org source (manual playback review)",
+      "discovery": "IPTV-org Hungary",
+      "exclude_from_playlist": false
+    },
+    {
+      "channel": "Spektrum (Hungary)",
+      "stream_url": "http://88.212.7.14/live/spektrum_hun/index.m3u8",
+      "tvg_id": "Spektrum.hu@SD",
+      "playlist_country_code": "HU",
+      "output_country_code": "HU",
+      "expected_language_codes": [
+        "hun"
+      ],
+      "samsung": "works",
+      "samsung_note": "Owner TV retest 2026-12-16 (HU batch): working.",
+      "tested_on": "2026-12-16",
+      "reason": "Samsung-only retest passed on 2026-12-16. VLC not tested.",
+      "notes": "Owner Samsung TV test 2026-12-16 (HU batch): playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed.",
+      "provenance": "IPTV-org source (manual playback review)",
+      "discovery": "IPTV-org Hungary",
+      "exclude_from_playlist": false
+    },
+    {
+      "channel": "Spektrum Home (Hungary)",
+      "stream_url": "http://88.212.7.14/live/spektrum_home_hun/index.m3u8",
+      "tvg_id": "SpektrumHome.hu@SD",
+      "playlist_country_code": "HU",
+      "output_country_code": "HU",
+      "expected_language_codes": [
+        "hun"
+      ],
+      "samsung": "works",
+      "samsung_note": "Owner TV retest 2026-12-16 (HU batch): working.",
+      "tested_on": "2026-12-16",
+      "reason": "Samsung-only retest passed on 2026-12-16. VLC not tested.",
+      "notes": "Owner Samsung TV test 2026-12-16 (HU batch): playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed.",
+      "provenance": "IPTV-org source (manual playback review)",
+      "discovery": "IPTV-org Hungary",
+      "exclude_from_playlist": false
+    },
+    {
+      "channel": "Story4",
+      "stream_url": "http://88.212.7.14/live/test_story_4_atk_1200/playlist.m3u8",
+      "tvg_id": "Story4.hu@SD",
+      "playlist_country_code": "HU",
+      "output_country_code": "HU",
+      "expected_language_codes": [
+        "hun"
+      ],
+      "samsung": "works",
+      "samsung_note": "Owner TV retest 2026-12-16 (HU batch): working.",
+      "tested_on": "2026-12-16",
+      "reason": "Samsung-only retest passed on 2026-12-16. VLC not tested.",
+      "notes": "Owner Samsung TV test 2026-12-16 (HU batch): playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed.",
+      "provenance": "IPTV-org source (manual playback review)",
+      "discovery": "IPTV-org Hungary",
+      "exclude_from_playlist": false
+    },
+    {
+      "channel": "The Fishing & Hunting Channel",
+      "stream_url": "http://88.212.7.14/live/test_fishing_hunting/playlist.m3u8",
+      "tvg_id": "TheFishingHuntingChannel.hu@SD",
+      "playlist_country_code": "HU",
+      "output_country_code": "HU",
+      "expected_language_codes": [
+        "hun"
+      ],
+      "samsung": "works",
+      "samsung_note": "Owner TV retest 2026-12-16 (HU batch): working.",
+      "tested_on": "2026-12-16",
+      "reason": "Samsung-only retest passed on 2026-12-16. VLC not tested.",
+      "notes": "Owner Samsung TV test 2026-12-16 (HU batch): playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed.",
+      "provenance": "IPTV-org source (manual playback review)",
+      "discovery": "IPTV-org Hungary",
+      "exclude_from_playlist": false
+    },
+    {
+      "channel": "TV4 (Hungary)",
+      "stream_url": "http://88.212.7.14/live/test_tv_4_hun_atk_1200/playlist.m3u8",
+      "tvg_id": "TV4.hu@SD",
+      "playlist_country_code": "HU",
+      "output_country_code": "HU",
+      "expected_language_codes": [
+        "hun"
+      ],
+      "samsung": "works",
+      "samsung_note": "Owner TV retest 2026-12-16 (HU batch): working.",
+      "tested_on": "2026-12-16",
+      "reason": "Samsung-only retest passed on 2026-12-16. VLC not tested.",
+      "notes": "Owner Samsung TV test 2026-12-16 (HU batch): playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed.",
+      "provenance": "IPTV-org source (manual playback review)",
+      "discovery": "IPTV-org Hungary",
+      "exclude_from_playlist": false
+    },
+    {
+      "channel": "Viasat 3",
+      "stream_url": "http://88.212.7.14/live/viasat3/index.m3u8",
+      "tvg_id": "Viasat3.hu@SD",
+      "playlist_country_code": "HU",
+      "output_country_code": "HU",
+      "expected_language_codes": [
+        "hun"
+      ],
+      "samsung": "works",
+      "samsung_note": "Owner TV retest 2026-12-16 (HU batch): working.",
+      "tested_on": "2026-12-16",
+      "reason": "Samsung-only retest passed on 2026-12-16. VLC not tested.",
+      "notes": "Owner Samsung TV test 2026-12-16 (HU batch): playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed.",
+      "provenance": "IPTV-org source (manual playback review)",
+      "discovery": "IPTV-org Hungary",
+      "exclude_from_playlist": false
+    },
+    {
+      "channel": "Viasat 6",
+      "stream_url": "http://88.212.7.14/live/viasat6/index.m3u8",
+      "tvg_id": "Viasat6.hu@SD",
+      "playlist_country_code": "HU",
+      "output_country_code": "HU",
+      "expected_language_codes": [
+        "hun"
+      ],
+      "samsung": "works",
+      "samsung_note": "Owner TV retest 2026-12-16 (HU batch): working.",
+      "tested_on": "2026-12-16",
+      "reason": "Samsung-only retest passed on 2026-12-16. VLC not tested.",
+      "notes": "Owner Samsung TV test 2026-12-16 (HU batch): playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed.",
+      "provenance": "IPTV-org source (manual playback review)",
+      "discovery": "IPTV-org Hungary",
+      "exclude_from_playlist": false
+    },
+    {
+      "channel": "Viasat2",
+      "stream_url": "http://88.212.7.14/live/viasat2/index.m3u8",
+      "tvg_id": "Viasat2.hu@SD",
+      "playlist_country_code": "HU",
+      "output_country_code": "HU",
+      "expected_language_codes": [
+        "hun"
+      ],
+      "samsung": "works",
+      "samsung_note": "Owner TV retest 2026-12-16 (HU batch): working.",
+      "tested_on": "2026-12-16",
+      "reason": "Samsung-only retest passed on 2026-12-16. VLC not tested.",
+      "notes": "Owner Samsung TV test 2026-12-16 (HU batch): playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed.",
+      "provenance": "IPTV-org source (manual playback review)",
+      "discovery": "IPTV-org Hungary",
+      "exclude_from_playlist": false
+    },
+    {
+      "channel": "Zenebutik",
+      "stream_url": "http://88.212.7.14/live/zenebutik/index.m3u8",
+      "tvg_id": "Zenebutik.hu@SD",
+      "playlist_country_code": "HU",
+      "output_country_code": "HU",
+      "expected_language_codes": [
+        "hun"
+      ],
+      "samsung": "works",
+      "samsung_note": "Owner TV retest 2026-12-16 (HU batch): working.",
+      "tested_on": "2026-12-16",
+      "reason": "Samsung-only retest passed on 2026-12-16. VLC not tested.",
+      "notes": "Owner Samsung TV test 2026-12-16 (HU batch): playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed.",
+      "provenance": "IPTV-org source (manual playback review)",
+      "discovery": "IPTV-org Hungary",
       "exclude_from_playlist": false
     }
   ]
