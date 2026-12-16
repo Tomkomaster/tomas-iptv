@@ -277,22 +277,6 @@
           "playlist_country_code": "HU"
         },
         {
-          "channel": "Spiler 1",
-          "stream_url": "http://88.212.7.14/live/spiler1/index.m3u8",
-          "previous_stream_url": "http://88.212.15.19/live/spiler1/index.m3u8",
-          "tvg_id": "Spiler1.hu@SD",
-          "previous_tvg_id": "Spiler1.hu@SD",
-          "playlist_country_code": "HU"
-        },
-        {
-          "channel": "Spiler 2",
-          "stream_url": "http://88.212.7.14/live/spiler2/index.m3u8",
-          "previous_stream_url": "http://88.212.15.19/live/spiler2/index.m3u8",
-          "tvg_id": "Spiler2.hu@SD",
-          "previous_tvg_id": "Spiler2.hu@SD",
-          "playlist_country_code": "HU"
-        },
-        {
           "channel": "AMC Europe Czech Republic",
           "stream_url": "http://88.212.7.14/live/test_amc_25p/playlist.m3u8",
           "previous_stream_url": "http://88.212.15.19/live/test_amc_25p/playlist.m3u8",
@@ -397,22 +381,6 @@
           "playlist_country_code": "HU"
         },
         {
-          "channel": "TV2 Comedy",
-          "stream_url": "http://88.212.7.14/live/tv2_comedy/index.m3u8",
-          "previous_stream_url": "http://88.212.15.19/live/tv2_comedy/index.m3u8",
-          "tvg_id": "TV2Comedy.hu@SD",
-          "previous_tvg_id": "TV2Comedy.hu@SD",
-          "playlist_country_code": "HU"
-        },
-        {
-          "channel": "TV2 Kids",
-          "stream_url": "http://88.212.7.14/live/tv2_kids/index.m3u8",
-          "previous_stream_url": "http://88.212.15.19/live/tv2_kids/index.m3u8",
-          "tvg_id": "TV2Kids.hu@SD",
-          "previous_tvg_id": "TV2Kids.hu@SD",
-          "playlist_country_code": "HU"
-        },
-        {
           "channel": "Viasat2",
           "stream_url": "http://88.212.7.14/live/viasat2/index.m3u8",
           "previous_stream_url": "http://88.212.15.19/live/viasat2/index.m3u8",
@@ -473,14 +441,6 @@
           "stream_url": "http://88.212.7.14/live/test_bbc_eartch_hevc/playlist.m3u8",
           "previous_stream_url": "http://88.212.15.29/live/test_bbc_eartch_hevc/playlist.m3u8",
           "tvg_id": "BBCEarth.uk@Czechia",
-          "previous_tvg_id": "",
-          "playlist_country_code": "CZ"
-        },
-        {
-          "channel": "CNN Prima News",
-          "stream_url": "http://88.212.15.50/live/test_cnn_pirma_news/playlist.m3u8",
-          "previous_stream_url": "http://88.212.15.19/live/test_cnn_pirma_news/playlist.m3u8",
-          "tvg_id": "CNNPrimaNews.cz@SD",
           "previous_tvg_id": "",
           "playlist_country_code": "CZ"
         },
@@ -554,14 +514,6 @@
           "previous_stream_url": "http://88.212.15.19/live/test_nicktoons/playlist.m3u8",
           "tvg_id": "Nicktoons.cz@SD",
           "previous_tvg_id": "Nicktoons.cz@SD",
-          "playlist_country_code": "CZ"
-        },
-        {
-          "channel": "Prima Love",
-          "stream_url": "http://88.212.15.50/live/prima_love_cz_avc/index.m3u8",
-          "previous_stream_url": "http://88.212.15.19/live/prima_love_cz_avc/index.m3u8",
-          "tvg_id": "PrimaLove.cz@SD",
-          "previous_tvg_id": "",
           "playlist_country_code": "CZ"
         },
         {
@@ -693,27 +645,11 @@
           "playlist_country_code": "SK"
         },
         {
-          "channel": "Prima Cool SK",
-          "stream_url": "http://88.212.15.50/live/prima_cool_avc_25p/playlist.m3u8",
-          "previous_stream_url": "http://88.212.15.19/live/prima_cool_avc_25p/playlist.m3u8",
-          "tvg_id": "PrimaCoolSK.sk@SD",
-          "previous_tvg_id": "PrimaCoolSK.sk@SD",
-          "playlist_country_code": "SK"
-        },
-        {
           "channel": "Prima Krimi SK",
           "stream_url": "http://88.212.15.50/live/prima_krimi_avc_25p/playlist.m3u8",
           "previous_stream_url": "http://88.212.15.19/live/prima_krimi_avc_25p/playlist.m3u8",
           "tvg_id": "PrimaKrimiSK.sk@HD",
           "previous_tvg_id": "PrimaKrimiSK.sk@HD",
-          "playlist_country_code": "SK"
-        },
-        {
-          "channel": "Prima SK",
-          "stream_url": "http://88.212.15.50/live/test_prima_plus_25p/playlist.m3u8",
-          "previous_stream_url": "http://88.212.15.19/live/test_prima_plus_25p/playlist.m3u8",
-          "tvg_id": "PrimaSK.sk@HD",
-          "previous_tvg_id": "",
           "playlist_country_code": "SK"
         },
         {

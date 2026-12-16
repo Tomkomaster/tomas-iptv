@@ -10930,12 +10930,12 @@
         "ces"
       ],
       "vlc": "works",
-      "samsung": "works",
+      "samsung": "generic_error",
       "vlc_note": "ok",
-      "samsung_note": "ok",
-      "tested_on": "2026-08-12",
-      "reason": "Working on both VLC and Samsung in the 2026-08-12 manual test.",
-      "notes": "Passed both manual playback tests.",
+      "samsung_note": "Owner TV retest 2026-12-16 (batch 3): not working; exact failure mode not specified.",
+      "tested_on": "2026-12-16",
+      "reason": "Samsung-only retest failed on 2026-12-16; VLC was not retested.",
+      "notes": "Passed both manual playback tests. Prior manual audit (2026-08-12): VLC works; Samsung works (ok). Previous reason: Working on both VLC and Samsung in the 2026-08-12 manual test. Owner Samsung-only retest 2026-12-16, batch 3: not working. Previous VLC result retained as historical evidence; no new VLC or speech-language verification claimed.",
       "provenance": "User-provided stream (manual playback review)",
       "discovery": "Manual VLC + Samsung test",
       "exclude_from_playlist": false
@@ -10974,12 +10974,12 @@
         "ces"
       ],
       "vlc": "works",
-      "samsung": "works",
+      "samsung": "generic_error",
       "vlc_note": "ok",
-      "samsung_note": "ok",
-      "tested_on": "2026-08-12",
-      "reason": "Working on both VLC and Samsung in the 2026-08-12 manual test.",
-      "notes": "Passed both manual playback tests.",
+      "samsung_note": "Owner TV retest 2026-12-16 (batch 3): not working; exact failure mode not specified.",
+      "tested_on": "2026-12-16",
+      "reason": "Samsung-only retest failed on 2026-12-16; VLC was not retested.",
+      "notes": "Passed both manual playback tests. Prior manual audit (2026-08-12): VLC works; Samsung works (ok). Previous reason: Working on both VLC and Samsung in the 2026-08-12 manual test. Owner Samsung-only retest 2026-12-16, batch 3: not working. Previous VLC result retained as historical evidence; no new VLC or speech-language verification claimed.",
       "provenance": "User-provided stream (manual playback review)",
       "discovery": "Manual VLC + Samsung test",
       "exclude_from_playlist": false
@@ -19864,15 +19864,16 @@
         "slk"
       ],
       "language_match": "yes",
-      "tested_on": "2026-08-22",
+      "tested_on": "2026-12-16",
       "provenance": "User-provided manual playback result",
       "discovery": "Manual PC + Samsung test supplied 2026-08-22",
       "vlc": "works",
-      "samsung": "works",
+      "samsung": "generic_error",
       "vlc_note": "ok",
-      "samsung_note": "ok",
-      "notes": "Passed both manual playback tests.",
-      "exclude_from_playlist": false
+      "samsung_note": "Owner TV retest 2026-12-16 (batch 3): not working; exact failure mode not specified.",
+      "notes": "Passed both manual playback tests. Prior manual audit (2026-08-22): VLC works; Samsung works (ok). Owner Samsung-only retest 2026-12-16, batch 3: not working. Previous VLC result retained as historical evidence; no new VLC or speech-language verification claimed.",
+      "exclude_from_playlist": false,
+      "reason": "Samsung-only retest failed on 2026-12-16; VLC was not retested."
     },
     {
       "channel": "JOJ Krimi",
@@ -19887,15 +19888,16 @@
         "slk"
       ],
       "language_match": "yes",
-      "tested_on": "2026-08-22",
+      "tested_on": "2026-12-16",
       "provenance": "User-provided manual playback result",
       "discovery": "Manual PC + Samsung test supplied 2026-08-22",
       "vlc": "works",
-      "samsung": "works",
+      "samsung": "generic_error",
       "vlc_note": "ok",
-      "samsung_note": "ok",
-      "notes": "Passed both manual playback tests. Playback identity manually confirmed: the channel displays JOJ KRIMI, not legacy WAU branding.",
-      "exclude_from_playlist": false
+      "samsung_note": "Owner TV retest 2026-12-16 (batch 3): not working; exact failure mode not specified.",
+      "notes": "Passed both manual playback tests. Playback identity manually confirmed: the channel displays JOJ KRIMI, not legacy WAU branding. Prior manual audit (2026-08-22): VLC works; Samsung works (ok). Owner Samsung-only retest 2026-12-16, batch 3: not working. Previous VLC result retained as historical evidence; no new VLC or speech-language verification claimed.",
+      "exclude_from_playlist": false,
+      "reason": "Samsung-only retest failed on 2026-12-16; VLC was not retested."
     },
     {
       "channel": "JOJ Šport",
@@ -20608,6 +20610,150 @@
       "notes": "Owner Samsung TV test 2026-12-16, batch 2: playback not working, without specific failure detail. VLC and spoken-language identity were not newly verified. Exact test-playlist entry: [HU ?] M4 Sport Feed 2.",
       "provenance": "IPTV-org source (manual playback review)",
       "discovery": "IPTV-org Hungary raw alternatives",
+      "exclude_from_playlist": false
+    },
+    {
+      "channel": "TV2 Comedy",
+      "stream_url": "http://88.212.7.14/live/tv2_comedy/index.m3u8",
+      "tvg_id": "TV2Comedy.hu@SD",
+      "playlist_country_code": "HU",
+      "output_country_code": "HU",
+      "expected_language_codes": [
+        "hun"
+      ],
+      "samsung": "works",
+      "samsung_note": "Owner TV retest 2026-12-16 (batch 3): working.",
+      "tested_on": "2026-12-16",
+      "reason": "Samsung-only retest passed on 2026-12-16. VLC not tested.",
+      "notes": "Owner Samsung TV test 2026-12-16, batch 3: playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed.",
+      "provenance": "IPTV-org source (manual playback review)",
+      "discovery": "IPTV-org Hungary",
+      "exclude_from_playlist": false
+    },
+    {
+      "channel": "TV2 Kids",
+      "stream_url": "http://88.212.7.14/live/tv2_kids/index.m3u8",
+      "tvg_id": "TV2Kids.hu@SD",
+      "playlist_country_code": "HU",
+      "output_country_code": "HU",
+      "expected_language_codes": [
+        "hun"
+      ],
+      "samsung": "works",
+      "samsung_note": "Owner TV retest 2026-12-16 (batch 3): working.",
+      "tested_on": "2026-12-16",
+      "reason": "Samsung-only retest passed on 2026-12-16. VLC not tested.",
+      "notes": "Owner Samsung TV test 2026-12-16, batch 3: playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed.",
+      "provenance": "IPTV-org source (manual playback review)",
+      "discovery": "IPTV-org Hungary",
+      "exclude_from_playlist": false
+    },
+    {
+      "channel": "Spiler 1",
+      "stream_url": "http://88.212.7.14/live/spiler1/index.m3u8",
+      "tvg_id": "Spiler1.hu@SD",
+      "playlist_country_code": "HU",
+      "output_country_code": "HU",
+      "expected_language_codes": [
+        "hun"
+      ],
+      "samsung": "works",
+      "samsung_note": "Owner TV retest 2026-12-16 (batch 3): working.",
+      "tested_on": "2026-12-16",
+      "reason": "Samsung-only retest passed on 2026-12-16. VLC not tested.",
+      "notes": "Owner Samsung TV test 2026-12-16, batch 3: playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed.",
+      "provenance": "IPTV-org source (manual playback review)",
+      "discovery": "IPTV-org Hungary",
+      "exclude_from_playlist": false
+    },
+    {
+      "channel": "Spiler 2",
+      "stream_url": "http://88.212.7.14/live/spiler2/index.m3u8",
+      "tvg_id": "Spiler2.hu@SD",
+      "playlist_country_code": "HU",
+      "output_country_code": "HU",
+      "expected_language_codes": [
+        "hun"
+      ],
+      "samsung": "works",
+      "samsung_note": "Owner TV retest 2026-12-16 (batch 3): working.",
+      "tested_on": "2026-12-16",
+      "reason": "Samsung-only retest passed on 2026-12-16. VLC not tested.",
+      "notes": "Owner Samsung TV test 2026-12-16, batch 3: playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed.",
+      "provenance": "IPTV-org source (manual playback review)",
+      "discovery": "IPTV-org Hungary",
+      "exclude_from_playlist": false
+    },
+    {
+      "channel": "Prima SK",
+      "stream_url": "http://88.212.15.50/live/test_prima_plus_25p/playlist.m3u8",
+      "tvg_id": "PrimaSK.sk@HD",
+      "playlist_country_code": "SK",
+      "output_country_code": "SK",
+      "expected_language_codes": [
+        "slk"
+      ],
+      "samsung": "works",
+      "samsung_note": "Owner TV retest 2026-12-16 (batch 3): working.",
+      "tested_on": "2026-12-16",
+      "reason": "Samsung-only retest passed on 2026-12-16. VLC not tested.",
+      "notes": "Owner Samsung TV test 2026-12-16, batch 3: playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed.",
+      "provenance": "IPTV-org source (manual playback review)",
+      "discovery": "IPTV-org Slovakia",
+      "exclude_from_playlist": false
+    },
+    {
+      "channel": "Prima Cool SK",
+      "stream_url": "http://88.212.15.50/live/prima_cool_avc_25p/playlist.m3u8",
+      "tvg_id": "PrimaCoolSK.sk@SD",
+      "playlist_country_code": "SK",
+      "output_country_code": "SK",
+      "expected_language_codes": [
+        "slk"
+      ],
+      "samsung": "works",
+      "samsung_note": "Owner TV retest 2026-12-16 (batch 3): working.",
+      "tested_on": "2026-12-16",
+      "reason": "Samsung-only retest passed on 2026-12-16. VLC not tested.",
+      "notes": "Owner Samsung TV test 2026-12-16, batch 3: playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed.",
+      "provenance": "IPTV-org source (manual playback review)",
+      "discovery": "IPTV-org Slovakia",
+      "exclude_from_playlist": false
+    },
+    {
+      "channel": "Prima Love",
+      "stream_url": "http://88.212.15.50/live/prima_love_cz_avc/index.m3u8",
+      "tvg_id": "PrimaLove.cz@SD",
+      "playlist_country_code": "CZ",
+      "output_country_code": "CZ",
+      "expected_language_codes": [
+        "ces"
+      ],
+      "samsung": "works",
+      "samsung_note": "Owner TV retest 2026-12-16 (batch 3): working.",
+      "tested_on": "2026-12-16",
+      "reason": "Samsung-only retest passed on 2026-12-16. VLC not tested.",
+      "notes": "Owner Samsung TV test 2026-12-16, batch 3: playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed.",
+      "provenance": "IPTV-org source (manual playback review)",
+      "discovery": "IPTV-org Czechia",
+      "exclude_from_playlist": false
+    },
+    {
+      "channel": "CNN Prima News",
+      "stream_url": "http://88.212.15.50/live/test_cnn_pirma_news/playlist.m3u8",
+      "tvg_id": "CNNPrimaNews.cz@SD",
+      "playlist_country_code": "CZ",
+      "output_country_code": "CZ",
+      "expected_language_codes": [
+        "ces"
+      ],
+      "samsung": "works",
+      "samsung_note": "Owner TV retest 2026-12-16 (batch 3): working.",
+      "tested_on": "2026-12-16",
+      "reason": "Samsung-only retest passed on 2026-12-16. VLC not tested.",
+      "notes": "Owner Samsung TV test 2026-12-16, batch 3: playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed.",
+      "provenance": "IPTV-org source (manual playback review)",
+      "discovery": "IPTV-org Czechia",
       "exclude_from_playlist": false
     }
   ]
