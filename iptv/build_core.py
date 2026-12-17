@@ -20,6 +20,7 @@ from iptv.publication import (
     prepare_published_entries,
 )
 from iptv.stable_selection import stable_block_reason
+from iptv.tv_trials import select_main_playlist_tv_trials
 from iptv.stable_selection import select_stable_playlist_candidates as _select_stable_playlist_candidates
 from iptv.feed_selection import (
     select_playlist_candidates,
@@ -564,13 +565,24 @@ def main(strict: bool = False) -> None:
         encoding="utf-8",
     )
 
-    # Main stable family playlist.
+    # Owner-approved temporary TV testing is main-playlist-only; stable
+    # reporting, best-feed selection and country/language playlists stay intact.
+    tv_trials, tv_trial_report = select_main_playlist_tv_trials(
+        test_entries, published_entries, cfg,
+    )
+    (public_dir / "tv-testing.json").write_text(
+        json.dumps(tv_trial_report, indent=2, ensure_ascii=False) + "\n",
+        encoding="utf-8",
+    )
+    print(f"Main playlist TV tests: {len(tv_trials)} temporary feeds.")
+
+    # Main stable family playlist, followed by clearly labeled TV trials.
     write_m3u_playlist(
         out_path,
         cfg,
-        published_entries,
+        published_entries + tv_trials,
         generated,
-        "Stable family playlist",
+        "Stable family playlist" + (" + temporary TV testing" if tv_trials else ""),
         name_style="country",
     )
 

@@ -114,6 +114,151 @@
         "direct joj cdn",
         "joj cdn"
       ]
+    },
+    "main_playlist_tv_trials": {
+      "approved_on": "2026-12-17",
+      "feeds": [
+        {
+          "channel": "Fehérvár TV",
+          "stream_url": "https://cloudfront44.lexanetwork.com:1344/relay44_1/HDE046.sdp/playlist.m3u8",
+          "tvg_id": "FehervarTV.hu@SD",
+          "playlist_country_code": "HU",
+          "label": "Fehérvár TV Feed 3"
+        },
+        {
+          "channel": "Praha TV",
+          "stream_url": "https://1977134029.rsc.cdn77.org/1977134029/index.m3u8",
+          "tvg_id": "PrahaTV.cz",
+          "playlist_country_code": "CZ",
+          "label": "Praha TV Feed 2"
+        },
+        {
+          "channel": "oe24.TV",
+          "stream_url": "https://oe24.mdn.ors.at/live/eds/oe24tv_hd/hls_nodrm/oe24tv_hd-nodrm.m3u8",
+          "tvg_id": "oe24TV.at",
+          "playlist_country_code": "AT",
+          "label": "oe24.TV Feed 2"
+        },
+        {
+          "channel": "Liceum TV",
+          "stream_url": "https://stream.uni-eszterhazy.hu/live.m3u8",
+          "tvg_id": "LiceumTV.hu@SD",
+          "playlist_country_code": "HU",
+          "label": "Liceum TV Feed 2"
+        },
+        {
+          "channel": "EWTN/Bonum TV",
+          "stream_url": "https://hls.iptvservice.eu/hls/ewtn-hd.m3u8",
+          "tvg_id": "EWTNBonumTV.hu@SD",
+          "playlist_country_code": "HU",
+          "label": "EWTN/Bonum TV Feed 2"
+        },
+        {
+          "channel": "Prima love SK",
+          "stream_url": "http://88.212.15.50/live/prima_love_avc_25p/playlist.m3u8",
+          "tvg_id": "PrimaloveSK.sk@SD",
+          "playlist_country_code": "SK",
+          "label": "Prima love SK"
+        },
+        {
+          "channel": "TV Eger",
+          "stream_url": "https://stream.tveger.hu:8012/live.m3u8",
+          "tvg_id": "TVEger.hu@SD",
+          "playlist_country_code": "HU",
+          "label": "TV Eger Feed 2"
+        },
+        {
+          "channel": "Prima Sport Czechia",
+          "stream_url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/prima_sport/live_mq?offsetSeconds=0",
+          "tvg_id": "PrimaSportCzechia.cz@SD",
+          "playlist_country_code": "CZ",
+          "label": "Prima Sport Czechia"
+        },
+        {
+          "channel": "krone.tv",
+          "stream_url": "https://kronetv.mdn.ors.at/live/eds/kronetv_hd/hls3_nodrm/kronetv_hd-nodrm.m3u8",
+          "tvg_id": "kronetv.at",
+          "playlist_country_code": "AT",
+          "label": "krone.tv Feed 2"
+        },
+        {
+          "channel": "Kanal D",
+          "stream_url": "https://stream1.kanald.ro/iphone/knd-live_low/index.m3u8",
+          "tvg_id": "KanalD.ro@SD",
+          "playlist_country_code": "RO",
+          "label": "Kanal D Feed 2"
+        },
+        {
+          "channel": "Kanal D2",
+          "stream_url": "https://stream2.kanald.ro/iphone/knd2-live_low/index.m3u8",
+          "tvg_id": "KanalD2.ro@SD",
+          "playlist_country_code": "RO",
+          "label": "Kanal D2 (1080i) Feed 2"
+        },
+        {
+          "channel": "Banat TV",
+          "stream_url": "https://www.btv.ro/hls/banat-tv.m3u8",
+          "tvg_id": "BanatTV.ro@SD",
+          "playlist_country_code": "RO",
+          "label": "Banat TV"
+        },
+        {
+          "channel": "TV Hronka",
+          "stream_url": "https://cdnsk003.panaccess.com/local/Hronka/index.m3u8",
+          "tvg_id": "",
+          "playlist_country_code": "SK",
+          "label": "TV Hronka Feed 2"
+        },
+        {
+          "channel": "Novosadska TV",
+          "stream_url": "https://live.novosadska.tv/hls/mystream.m3u8",
+          "tvg_id": "NovosadskaTV.rs@SD",
+          "playlist_country_code": "RS",
+          "label": "Novosadska TV (1080p)"
+        },
+        {
+          "channel": "TV Jefimija",
+          "stream_url": "https://live.jefimija.eu/hls/stream.m3u8",
+          "tvg_id": "TVJefimija.rs@SD",
+          "playlist_country_code": "RS",
+          "label": "TV Jefimija (576p)"
+        },
+        {
+          "channel": "Intermedia TV",
+          "stream_url": "https://live.intermediatv.ro/ram/playlist.m3u8",
+          "tvg_id": "IntermediaTV.ro@SD",
+          "playlist_country_code": "RO",
+          "label": "Intermedia TV (576p)"
+        },
+        {
+          "channel": "Tele7music",
+          "stream_url": "https://live.tele7music.ro/hls/stream/index.m3u8",
+          "tvg_id": "Tele7music.ro@SD",
+          "playlist_country_code": "RO",
+          "label": "Tele7music (576i)"
+        },
+        {
+          "channel": "Impact TV 2",
+          "stream_url": "https://online.tvimpact.live/hls/impact_tv2.m3u8",
+          "tvg_id": "ImpactTV2.ro@HD",
+          "playlist_country_code": "RO",
+          "label": "Impact TV 2 (1080p)"
+        },
+        {
+          "channel": "KTV Kežmarská televízia",
+          "stream_url": "https://live.kukni.sk:8181/memfs/014dddc5-fe47-4b65-b106-947696cce305.m3u8",
+          "tvg_id": "",
+          "playlist_country_code": "SK",
+          "label": "KTV Kežmarská televízia Feed 2"
+        },
+        {
+          "channel": "Ľubovnianska televízia",
+          "stream_url": "https://live.kukni.sk:8181/memfs/e65c8f8a-2eed-4219-99d7-46a6bc915e3c.m3u8",
+          "tvg_id": "LubovnianskaTV.sk",
+          "playlist_country_code": "SK",
+          "label": "Ľubovnianska televízia Feed 3"
+        }
+      ]
     }
   },
   "previous_report_url": "https://tomkomaster.github.io/tomas-iptv/report.json",

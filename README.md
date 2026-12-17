@@ -844,6 +844,8 @@ public/
 
 Shared stable family/friends playlist containing HU, SK, CZ, RO, AT and RS channels. Stable names use country prefixes such as `[HU]`, `[SK]`, `[CZ]`, `[RO]`, `[AT]` and `[RS]`.
 
+For TVs that cannot load `test.m3u`, `stable_playlist.main_playlist_tv_trials` in `config.json` can explicitly allow exact PC-passed, TV-untested feeds to appear in the main playlist's `TV Testing` group, labeled `[TV TEST]`. The existing stable feeds, country/language playlists, and stable inventory/dashboard totals remain unchanged. `tv-testing.json` separately reports the active trial feeds and skipped reasons. A trial disappears automatically when a TV result is recorded, or if its source/audit identity or PC result no longer qualifies; successful feeds enter the normal stable selection policy.
+
 ```text
 https://tomkomaster.github.io/tomas-iptv/tv.m3u
 ```
