@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "researched_on": "2026-12-17",
+  "candidates": [
+    {
+      "country": "HU",
+      "channel": "Fehérvár TV",
+      "id": "FehervarTV.hu@SD",
+      "url": "https://cloudfront44.lexanetwork.com:1344/relay44_1/HDE046.sdp/playlist.m3u8",
+      "kind": "replacement",
+      "source": "https://github.com/Free-TV/IPTV/blob/master/lists/hungary.md",
+      "official": "https://www.fehervartv.hu/elo_adas"
+    },
+    {
+      "country": "CZ",
+      "channel": "Praha TV",
+      "id": "PrahaTV.cz",
+      "url": "https://1977134029.rsc.cdn77.org/1977134029/index.m3u8",
+      "kind": "replacement",
+      "source": "https://github.com/Free-TV/IPTV/blob/master/lists/czech_republic.md",
+      "official": "https://prahatv.eu/"
+    },
+    {
+      "country": "AT",
+      "channel": "oe24.TV",
+      "id": "oe24TV.at",
+      "url": "https://oe24.mdn.ors.at/live/eds/oe24tv_hd/hls_nodrm/oe24tv_hd-nodrm.m3u8",
+      "kind": "replacement",
+      "source": "https://github.com/Free-TV/IPTV/blob/master/lists/austria.md",
+      "official": "https://www.oe24.at/"
+    },
+    {
+      "country": "HU",
+      "channel": "Liceum TV",
+      "id": "LiceumTV.hu@SD",
+      "url": "https://stream.uni-eszterhazy.hu/live.m3u8",
+      "kind": "backup",
+      "source": "https://onlinestat.hu/liceum-tv/online/1855-1",
+      "official": "https://uni-eszterhazy.hu/"
+    },
+    {
+      "country": "HU",
+      "channel": "EWTN/Bonum TV",
+      "id": "EWTNBonumTV.hu@SD",
+      "url": "https://hls.iptvservice.eu/hls/ewtn-hd.m3u8",
+      "kind": "backup",
+      "source": "https://onlinestat.hu/katolikus-ewtn-tv/online/1981-1",
+      "official": "https://katolikus.tv/"
+    },
+    {
+      "country": "SK",
+      "channel": "Prima love SK",
+      "id": "PrimaloveSK.sk@SD",
+      "url": "http://88.212.15.50/live/prima_love_avc_25p/playlist.m3u8",
+      "kind": "existing replacement",
+      "source": "Existing test inventory; exact not-tested alternative from release 624"
+    }
+  ]
+}

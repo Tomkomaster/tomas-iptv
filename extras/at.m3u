@@ -85,3 +85,10 @@ https://d1pz8zear993v8.cloudfront.net/hlsme/kathtv.m3u8
 # TEST STATUS: not yet manually verified on VLC + Samsung.
 #EXTINF:-1 tvg-name="RTS Regional TV Salzburg" group-title="Regional",RTS Regional TV Salzburg
 https://58b42f6c8c9bf.streamlock.net:8080/live/RTS2015/playlist.m3u8
+
+# RECOVERY RESEARCH 2026-12-17 — untested, do not promote without owner TV verification.
+
+# replacement: https://github.com/Free-TV/IPTV/blob/master/lists/austria.md
+# Broadcaster information: https://www.oe24.at/
+#EXTINF:-1 tvg-id="oe24TV.at" tvg-name="oe24.TV" group-title="News",oe24.TV
+https://oe24.mdn.ors.at/live/eds/oe24tv_hd/hls_nodrm/oe24tv_hd-nodrm.m3u8

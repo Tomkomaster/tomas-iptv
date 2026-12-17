@@ -243,3 +243,10 @@ https://ythls.onrender.com/video/Wr2lfcqVI9U.m3u8
 # EXPERIMENTAL — test whether channel resolver finds current linear broadcast
 #EXTINF:-1 tvg-name="TV Morava" group-title="Regional",TV Morava
 https://ythls-v2.onrender.com/channel/UCW33LPZQ1SA7ByUW6GeKRGw.m3u8
+
+# RECOVERY RESEARCH 2026-12-17 — untested, do not promote without owner TV verification.
+
+# replacement: https://github.com/Free-TV/IPTV/blob/master/lists/czech_republic.md
+# Broadcaster information: https://prahatv.eu/
+#EXTINF:-1 tvg-id="PrahaTV.cz" tvg-name="Praha TV" group-title="Regional",Praha TV
+https://1977134029.rsc.cdn77.org/1977134029/index.m3u8

@@ -69,6 +69,14 @@ jobs:
 
           python3 -m tools.healthcheck --health-policy data/health_policy.json
 
+      - name: Preflight researched test-only candidates
+        continue-on-error: true
+        timeout-minutes: 3
+        run: |
+          if python3 -c 'import json; from pathlib import Path; raise SystemExit(0 if (json.loads(Path("config.json").read_text()).get("health") or {}).get("enabled", True) else 1)'; then
+            python3 -m tools.candidate_preflight
+          fi
+
       - name: Generate stream recovery and manual retest reports
         run: |
           if python3 -c 'import json; from pathlib import Path; raise SystemExit(0 if (json.loads(Path("config.json").read_text()).get("health") or {}).get("enabled", True) else 1)'; then

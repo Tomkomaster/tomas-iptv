@@ -836,3 +836,19 @@ http://152.66.115.226:33391/bysid/103
 #EXTINF:-1 tvg-name="Auto Motor Sport",Auto Motor Sport [TEST] [78.130.250.2]
 http://78.130.250.2:8023/play/a018/index.m3u8
 
+# RECOVERY RESEARCH 2026-12-17 — untested, do not promote without owner TV verification.
+
+# replacement: https://github.com/Free-TV/IPTV/blob/master/lists/hungary.md
+# Broadcaster information: https://www.fehervartv.hu/elo_adas
+#EXTINF:-1 tvg-id="FehervarTV.hu@SD" tvg-name="Fehérvár TV" group-title="Regional",Fehérvár TV
+https://cloudfront44.lexanetwork.com:1344/relay44_1/HDE046.sdp/playlist.m3u8
+
+# backup: https://onlinestat.hu/liceum-tv/online/1855-1
+# Broadcaster information: https://uni-eszterhazy.hu/
+#EXTINF:-1 tvg-id="LiceumTV.hu@SD" tvg-name="Liceum TV" group-title="Regional",Liceum TV
+https://stream.uni-eszterhazy.hu/live.m3u8
+
+# backup: https://onlinestat.hu/katolikus-ewtn-tv/online/1981-1
+# Broadcaster information: https://katolikus.tv/
+#EXTINF:-1 tvg-id="EWTNBonumTV.hu@SD" tvg-name="EWTN/Bonum TV" group-title="Religious",EWTN/Bonum TV
+https://hls.iptvservice.eu/hls/ewtn-hd.m3u8
