@@ -107,6 +107,60 @@
       "url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/prima_sport/live_mq?offsetSeconds=0",
       "kind": "existing successor",
       "source": "Existing test inventory, distinct successor to Sporty TV"
+    },
+    {
+      "country": "AT",
+      "channel": "Melodie TV",
+      "id": "MelodieTV.at@SD",
+      "url": "https://live20.bozztv.com/akamaissh101/ssh101/melodietvlive/chunks.m3u8",
+      "kind": "new linear channel",
+      "source": "https://github.com/jnk22/kodinerds-iptv/blob/master/iptv/kodi/kodi_tv_atch.m3u",
+      "official": "https://www.melodie.tv/livestream.html"
+    },
+    {
+      "country": "AT",
+      "channel": "krone.tv",
+      "id": "kronetv.at",
+      "url": "https://kronetv.mdn.ors.at/live/eds/kronetv_hd/hls3_nodrm/kronetv_hd-nodrm.m3u8",
+      "kind": "replacement",
+      "source": "https://github.com/iptv-org/iptv/issues/20460",
+      "official": "https://www.krone.at/2146640"
+    },
+    {
+      "country": "RO",
+      "channel": "Kanal D",
+      "id": "KanalD.ro@SD",
+      "url": "https://stream1.kanald.ro/iphone/knd-live_low/index.m3u8",
+      "kind": "lower-quality replacement",
+      "source": "https://github.com/hmlendea/iptv-playlist/blob/master/ro.m3u",
+      "official": "https://www.kanald.ro/live.html"
+    },
+    {
+      "country": "RO",
+      "channel": "Kanal D2",
+      "id": "KanalD2.ro@SD",
+      "url": "https://stream2.kanald.ro/iphone/knd2-live_low/index.m3u8",
+      "kind": "lower-quality replacement",
+      "source": "https://github.com/DanyAlma/romania-tv/blob/main/romania.m3u",
+      "official": "https://kanald2.ro/live/"
+    },
+    {
+      "country": "RS",
+      "channel": "Kurir TV",
+      "id": "KurirTV.rs@SD",
+      "url": "https://kurir-tv.haste-cdn.net/providus/live2805_lq/index.m3u8",
+      "kind": "replacement",
+      "source": "https://database.freetuxtv.net/WebStream/10047",
+      "official": "https://www.kurir.rs/tv"
+    },
+    {
+      "country": "RO",
+      "channel": "Banat TV",
+      "id": "BanatTV.ro@SD",
+      "url": "https://www.btv.ro/hls/banat-tv.m3u8",
+      "kind": "existing candidate",
+      "source": "https://database.freetuxtv.net/webStream/index?WebStreamSearchForm%5BLanguage%5D=ro&WebStreamSearchForm%5BStatus%5D=2",
+      "official": "https://www.btv.ro/"
     }
   ]
 }

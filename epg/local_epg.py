@@ -538,16 +538,23 @@ def parse_lifetv(lines: list[str], reference_date: date) -> list[Programme]:
             continue
         end = headings[index + 1][0] if index + 1 < len(headings) else len(lines)
         matching.append(lines[start + 1:end])
-    if len(matching) != 1:
+    # Elementor emits desktop date tabs followed by mobile date headings
+    # and their actual schedule panels. Ignore a heading-only tab label,
+    # while still refusing multiple populated sections for the same date.
+    populated = []
+    for section in matching:
+        entries = []
+        for line in section:
+            if folded(line).startswith("medzi jednotlivymi programami"):
+                break
+            parsed = time_parts(line)
+            if parsed and parsed[3]:
+                entries.append(line)
+        if entries:
+            populated.append(entries)
+    if len(populated) != 1:
         return []
-    entries = []
-    for line in matching[0]:
-        if folded(line).startswith("medzi jednotlivymi programami"):
-            break
-        parsed = time_parts(line)
-        if parsed and parsed[3]:
-            entries.append(line)
-    programmes = parse_entries(entries, reference_date, max_entries=80)
+    programmes = parse_entries(populated[0], reference_date, max_entries=80)
     if len({item.start for item in programmes}) != len(programmes):
         return []
     return programmes

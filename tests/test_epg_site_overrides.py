@@ -139,6 +139,10 @@ class EpgSiteOverrideTests(unittest.TestCase):
                 '<channel site="port.hu" site_id="196" lang="hu" xmltv_id="">Kecskeméti Televízió</channel>'
                 '<channel site="port.hu" site_id="278" lang="hu" xmltv_id="">Gyöngyösi TV</channel>'
                 '<channel site="port.hu" site_id="297" lang="hu" xmltv_id="">Balaton Televízió</channel>'
+                '<channel site="port.hu" site_id="14" lang="hu" xmltv_id="">National Geographic</channel>'
+                '<channel site="port.hu" site_id="35" lang="hu" xmltv_id="">Disney Channel</channel>'
+                '<channel site="port.hu" site_id="141" lang="hu" xmltv_id="">National Geographic Wild</channel>'
+                '<channel site="port.hu" site_id="236" lang="hu" xmltv_id="">Nick Jr.</channel>'
                 '<channel site="port.hu" site_id="999" lang="hu" xmltv_id="">Other</channel>'
                 '<channel site="port.hu" site_id="998" lang="hu" xmltv_id="Explicit.hu">Explicit</channel>'
                 '</channels>', encoding="utf-8")
@@ -172,6 +176,44 @@ class EpgSiteOverrideTests(unittest.TestCase):
                     playlist_path=playlist, epg_root=root / "epg",
                     sites=["reviewed:port.hu"], output_path=root / "channels.xml",
                     report_path=root / "coverage.json", site_override_root=root / "overrides")
+
+    def test_round3_exact_reviewed_hungarian_mappings(self):
+        cases = {
+            "port.hu": [
+                ("196", "Kecskeméti Televízió", "KecskemetiTV.hu@SD"),
+                ("278", "Gyöngyösi TV", "GyongyosiTV.hu@SD"),
+                ("297", "Balaton Televízió", "BalatonTV.hu@SD"),
+                ("14", "National Geographic", "NationalGeographic.hu@SD"),
+                ("35", "Disney Channel", "DisneyChannel.hu@SD"),
+                ("141", "National Geographic Wild", "NationalGeographicWild.hu@SD"),
+                ("236", "Nick Jr.", "NickJr.hu@SD"),
+            ],
+        }
+        for provider, rows in cases.items():
+            with self.subTest(provider=provider), tempfile.TemporaryDirectory() as tmp:
+                root = Path(tmp)
+                language = "hu"
+                site = root / "epg" / "sites" / provider
+                site.mkdir(parents=True)
+                (site / f"{provider}.channels.xml").write_text(
+                    "<channels>" + "".join(
+                        f'<channel site="{provider}" site_id="{site_id}" lang="{language}" xmltv_id="">{name}</channel>'
+                        for site_id, name, _ in rows
+                    ) + "</channels>", encoding="utf-8")
+                playlist = root / "playlist.m3u"
+                playlist.write_text("#EXTM3U\n" + "".join(
+                    f'#EXTINF:-1 tvg-id="{tvg_id}",{name}\nhttps://example.test/{index}\n'
+                    for index, (_, name, tvg_id) in enumerate(rows)
+                ), encoding="utf-8")
+                report = prepare_epg_channels(
+                    playlist_path=playlist, epg_root=root / "epg",
+                    sites=[f"reviewed:{provider}"], output_path=root / "channels.xml",
+                    report_path=root / "coverage.json",
+                    site_override_root=Path(__file__).resolve().parents[1] / "data" / "epg_site_overrides")
+                self.assertEqual(report["match_types"], {"exact": len(rows)})
+                self.assertEqual({row.get("xmltv_id"): row.get("site_id")
+                                  for row in ET.parse(root / "channels.xml").getroot()},
+                                 {tvg_id: site_id for site_id, _, tvg_id in rows})
 
     def test_pinned_upstream_exact_mapping_keeps_priority(self):
         with tempfile.TemporaryDirectory() as tmp:

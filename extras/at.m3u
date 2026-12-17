@@ -92,3 +92,15 @@ https://58b42f6c8c9bf.streamlock.net:8080/live/RTS2015/playlist.m3u8
 # Broadcaster information: https://www.oe24.at/
 #EXTINF:-1 tvg-id="oe24TV.at" tvg-name="oe24.TV" group-title="News",oe24.TV
 https://oe24.mdn.ors.at/live/eds/oe24tv_hd/hls_nodrm/oe24tv_hd-nodrm.m3u8
+
+# RECOVERY RESEARCH 2026-12-17 ROUND 3 — separate untested feeds. TV verification required.
+
+# new linear channel: https://github.com/jnk22/kodinerds-iptv/blob/master/iptv/kodi/kodi_tv_atch.m3u
+# Broadcaster: https://www.melodie.tv/livestream.html
+#EXTINF:-1 tvg-id="MelodieTV.at@SD" tvg-name="Melodie TV" group-title="Music",Melodie TV
+https://live20.bozztv.com/akamaissh101/ssh101/melodietvlive/chunks.m3u8
+
+# replacement: https://github.com/iptv-org/iptv/issues/20460
+# Broadcaster: https://www.krone.at/2146640
+#EXTINF:-1 tvg-id="kronetv.at" tvg-name="krone.tv" group-title="News",krone.tv
+https://kronetv.mdn.ors.at/live/eds/kronetv_hd/hls3_nodrm/kronetv_hd-nodrm.m3u8

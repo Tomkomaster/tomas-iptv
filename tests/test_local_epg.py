@@ -7,6 +7,7 @@ from pathlib import Path
 
 from local_epg import (
     Programme,
+    html_lines,
     overlay_local_epg,
     parse_cegled,
     parse_eger,
@@ -39,6 +40,30 @@ class LocalEpgTests(unittest.TestCase):
                                       "Štvrtok 17.12.2026", "09:00 Second"], day), [])
         self.assertEqual(parse_lifetv(["Štvrtok 17.12.2026", "08:00 First",
                                       "08:00 Conflict"], day), [])
+
+    def test_lifetv_elementor_desktop_labels_and_mobile_schedule_panels(self):
+        raw = """
+        <div class="elementor-tabs-wrapper">
+          <div id="elementor-tab-title-1"><a href="">Streda 16.12.2026</a></div>
+          <div id="elementor-tab-title-2"><a href="">Štvrtok 17.12.2026</a></div>
+          <div id="elementor-tab-title-3"><a href="">Piatok 18.12.2026</a></div>
+        </div>
+        <div class="elementor-tabs-content-wrapper">
+          <div class="elementor-tab-mobile-title">Streda 16.12.2026</div>
+          <div id="elementor-tab-content-1"><p><b>08:00</b> Previous day</p></div>
+          <div class="elementor-tab-mobile-title">Štvrtok 17.12.2026</div>
+          <div id="elementor-tab-content-2">
+            <p><b>05:10</b> Morning programme<span>&nbsp;</span></p>
+            <p><b>18:20</b> Evening programme</p>
+            <p>Medzi jednotlivými programami si môžete pozrieť videoklipy!</p>
+          </div>
+          <div class="elementor-tab-mobile-title">Piatok 18.12.2026</div>
+          <div id="elementor-tab-content-3"><p><b>06:00</b> Next day</p></div>
+        </div>"""
+        lines = html_lines(raw)
+        result = parse_lifetv(lines, date(2026, 12, 17))
+        self.assertEqual([p.title for p in result], ["Morning programme", "Evening programme"])
+        self.assertEqual([p.title for p in parse_lifetv(lines, date(2026, 12, 18))], ["Next day"])
 
     def test_lifetv_overlay_multiday_slovak_and_no_missing_day_bridge(self):
         with tempfile.TemporaryDirectory() as tmp:

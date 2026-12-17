@@ -41,3 +41,15 @@ http://novapress.ro:1935/live/nova/playlist.m3u8
 # Broadcaster: https://www.radiotimisoara.ro/video-studio
 #EXTINF:-1 tvg-id="RadioRomaniaTimisoaraVideo.ro" tvg-name="Radio România Timișoara – Video Studio" group-title="Music",Radio România Timișoara – Video Studio [Not 24/7]
 http://89.238.207.219:1935/live/radio-timisoara/playlist.m3u8
+
+# RECOVERY RESEARCH 2026-12-17 ROUND 3 — separate untested feeds. TV verification required.
+
+# lower-quality replacement: https://github.com/hmlendea/iptv-playlist/blob/master/ro.m3u
+# Broadcaster: https://www.kanald.ro/live.html
+#EXTINF:-1 tvg-id="KanalD.ro@SD" tvg-name="Kanal D" group-title="General",Kanal D
+https://stream1.kanald.ro/iphone/knd-live_low/index.m3u8
+
+# lower-quality replacement: https://github.com/DanyAlma/romania-tv/blob/main/romania.m3u
+# Broadcaster: https://kanald2.ro/live/
+#EXTINF:-1 tvg-id="KanalD2.ro@SD" tvg-name="Kanal D2" group-title="General",Kanal D2
+https://stream2.kanald.ro/iphone/knd2-live_low/index.m3u8

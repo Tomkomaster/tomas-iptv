@@ -89,3 +89,10 @@ http://82.165.71.58:8081/TopTV/live/playlist.m3u8
 # Not 24/7; test VLC + Samsung.
 #EXTINF:-1 tvg-id="TVMarsh.rs" tvg-name="Marsh TV" tvg-country="RS" tvg-language="Serbian" group-title="General",Marsh TV
 http://cdn.dovecher.tv:8081/live/marsh/playlist.m3u8
+
+# RECOVERY RESEARCH 2026-12-17 ROUND 3 — separate untested feeds. TV verification required.
+
+# replacement: https://database.freetuxtv.net/WebStream/10047
+# Broadcaster: https://www.kurir.rs/tv
+#EXTINF:-1 tvg-id="KurirTV.rs@SD" tvg-name="Kurir TV" group-title="News",Kurir TV
+https://kurir-tv.haste-cdn.net/providus/live2805_lq/index.m3u8
