@@ -85,6 +85,7 @@ HU_MONTHS_SHORT = {
 class Programme:
     start: datetime
     title: str
+    stop: datetime | None = None
 
 
 @dataclass(frozen=True)
@@ -124,6 +125,60 @@ def html_lines(raw: str) -> list[str]:
     return [line for line in lines if line]
 
 
+def tvsk_lines(raw: str) -> list[str]:
+    """Extract only the dated schedule anchors, not promotional page text."""
+    heading = re.search(r"(?is)<h1\b[^>]*>(.*?)</h1>", raw)
+    if not heading:
+        return []
+    lines = ["TVSK H1: " + clean_title(re.sub(r"(?s)<[^>]+>", " ", heading[1]))]
+    for anchor in re.finditer(r"(?is)<a\b[^>]*>(.*?)</a>", raw):
+        row = anchor[1]
+        start = re.search(r'(?is)<time\b[^>]*\bdatetime="([^"]+)"', row)
+        stop = re.search(r"(?is)>\s*do\s+(\d{2}:\d{2})\s*</span>", row)
+        title = re.search(
+            r'(?is)<span\b[^>]*\bclass="[^"]*\btext-lead\s+font-medium\b[^"]*">\s*([^<]+?)\s*</span>',
+            row,
+        )
+        if start and stop and title:
+            lines.append("\t".join((start[1], stop[1], clean_title(title[1]))))
+    return lines
+
+
+def parse_tvsk_cool(lines: list[str], reference_date: date) -> list[Programme]:
+    weekdays = ("pondelok", "utorok", "streda", "stvrtok", "piatok", "sobota", "nedela")
+    months = ("januara", "februara", "marca", "aprila", "maja", "juna",
+              "jula", "augusta", "septembra", "oktobra", "novembra", "decembra")
+    expected = f"{weekdays[reference_date.weekday()]} {reference_date.day}. {months[reference_date.month-1]} {reference_date.year}"
+    if not lines or not folded(lines[0]).startswith("tvsk h1: prima cool sk tv program"):
+        return []
+    if not folded(lines[0]).endswith(expected):
+        return []
+    programmes = []
+    for line in lines[1:]:
+        fields = line.split("\t")
+        if len(fields) != 3:
+            continue
+        try:
+            start = datetime.fromisoformat(fields[0])
+            if start.tzinfo is None or start.astimezone(TZ).date() != reference_date:
+                continue
+            if start.utcoffset() != start.astimezone(TZ).utcoffset():
+                return []
+            start = start.astimezone(TZ)
+            clock = time.fromisoformat(fields[1])
+            stop_date = reference_date + timedelta(days=clock <= start.time())
+            stop = datetime.combine(stop_date, clock, TZ)
+        except ValueError:
+            return []
+        if not fields[2] or not timedelta(0) < stop - start <= timedelta(hours=12):
+            return []
+        programmes.append(Programme(start, fields[2], stop))
+    programmes.sort(key=lambda programme: programme.start)
+    if any(a.stop > b.start for a, b in zip(programmes, programmes[1:])):
+        return []
+    return programmes
+
+
 def fetch_lines(url: str, timeout: float = 15.0) -> list[str]:
     request = Request(
         url,
@@ -139,7 +194,10 @@ def fetch_lines(url: str, timeout: float = 15.0) -> list[str]:
             with urlopen(request, timeout=timeout) as response:
                 raw = response.read(750_000)
                 charset = response.headers.get_content_charset() or "utf-8"
-            return html_lines(raw.decode(charset, errors="replace"))
+            decoded = raw.decode(charset, errors="replace")
+            if url.startswith("https://tv.sk/tv/prima-cool-sk/"):
+                return tvsk_lines(decoded)
+            return html_lines(decoded)
         except (URLError, TimeoutError, OSError) as exc:
             last_error = exc
             if attempt == 0:
@@ -562,6 +620,7 @@ def parse_lifetv(lines: list[str], reference_date: date) -> list[Programme]:
 
 PARSERS = {
     "lifetv": parse_lifetv,
+    "tvsk_cool": parse_tvsk_cool,
     "kapos": parse_kapos,
     "jaszsag": parse_jaszsag,
     "nytv": parse_nytv,
@@ -583,11 +642,15 @@ def sources_for(reference_date: date) -> list[Source]:
     day_text = reference_date.isoformat()
     return [
         Source(
+            "PrimaCoolSK.sk@SD", "Prima Cool SK", "tv.sk", "tvsk_cool",
+            f"https://tv.sk/tv/prima-cool-sk/{day_text}", 8, language="sk",
+        ),
+        Source(
             "LifeTv.sk@SD", "Life TV Slovakia", "lifetv.sk", "lifetv",
             "https://www.lifetv.sk/program/", 8, language="sk", multi_day=True,
         ),
         Source(
-            "KaposTV.hu@SD", "Kapos TV", "kapos.hu", "kapos",
+            "KaposTV.hu", "Kapos TV", "kapos.hu", "kapos",
             "https://kapos.hu/kapostv/tv-musor.html", 5,
         ),
         Source(
@@ -647,7 +710,7 @@ def sources_for(reference_date: date) -> list[Source]:
             8,
         ),
         Source(
-            "OzdiVarosiTV.hu@SD",
+            "OzdiVarosiTV.hu",
             "Ózdi Városi TV",
             "ovtv.eu",
             "ozd",
@@ -746,13 +809,15 @@ def append_channel_programmes(
     root.append(channel)
 
     for index, programme in enumerate(programmes):
-        if index + 1 < len(programmes):
+        if programme.stop is not None:
+            stop = programme.stop
+        elif index + 1 < len(programmes):
             stop = programmes[index + 1].start
         else:
             stop = programme.start + timedelta(hours=1)
         # A dated multi-day schedule does not prove the final programme lasts
         # all night or across a missing date. Keep the existing one-hour tail.
-        if source.multi_day and stop.date() != programme.start.date():
+        if programme.stop is None and source.multi_day and stop.date() != programme.start.date():
             stop = min(stop, programme.start + timedelta(hours=1))
         if stop <= programme.start:
             stop = programme.start + timedelta(minutes=30)

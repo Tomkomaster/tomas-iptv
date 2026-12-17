@@ -161,6 +161,76 @@
       "kind": "existing candidate",
       "source": "https://database.freetuxtv.net/webStream/index?WebStreamSearchForm%5BLanguage%5D=ro&WebStreamSearchForm%5BStatus%5D=2",
       "official": "https://www.btv.ro/"
+    },
+    {
+      "country": "SK",
+      "channel": "TV Hronka",
+      "id": "",
+      "url": "https://cdnsk003.panaccess.com/local/Hronka/index.m3u8",
+      "kind": "broadcaster-published backup",
+      "source": "https://www.tvhronka.sk/live/",
+      "official": "https://www.tvhronka.sk/live/"
+    },
+    {
+      "country": "RS",
+      "channel": "Novosadska TV",
+      "id": "NovosadskaTV.rs@SD",
+      "url": "https://live.novosadska.tv/hls/mystream.m3u8",
+      "kind": "existing candidate",
+      "source": "https://broadcastatlas.com/channels/novosadska-tv-70537247",
+      "official": "https://www.novosadska.tv/"
+    },
+    {
+      "country": "RS",
+      "channel": "TV Jefimija",
+      "id": "TVJefimija.rs@SD",
+      "url": "https://live.jefimija.eu/hls/stream.m3u8",
+      "kind": "existing candidate",
+      "source": "https://broadcastatlas.com/channels/tv-jefimija-0f6aa632"
+    },
+    {
+      "country": "RO",
+      "channel": "Intermedia TV",
+      "id": "IntermediaTV.ro@SD",
+      "url": "https://live.intermediatv.ro/ram/playlist.m3u8",
+      "kind": "existing candidate",
+      "source": "https://github.com/iptv-org/iptv/issues/54648",
+      "official": "https://intermediatv.ro/live/"
+    },
+    {
+      "country": "RO",
+      "channel": "Tele7music",
+      "id": "Tele7music.ro@SD",
+      "url": "https://live.tele7music.ro/hls/stream/index.m3u8",
+      "kind": "existing candidate",
+      "source": "https://broadcastatlas.com/channels/tele7music-c8bbcd7b"
+    },
+    {
+      "country": "RO",
+      "channel": "Impact TV 2",
+      "id": "ImpactTV2.ro@HD",
+      "url": "https://online.tvimpact.live/hls/impact_tv2.m3u8",
+      "kind": "existing candidate",
+      "source": "https://autom3u.com/channels/impact-tv-2-1080p",
+      "official": "https://tvimpact.live/impact_tv2.html"
+    },
+    {
+      "country": "SK",
+      "channel": "KTV Kežmarská televízia",
+      "id": "",
+      "url": "https://live.kukni.sk:8181/memfs/014dddc5-fe47-4b65-b106-947696cce305.m3u8",
+      "kind": "replacement",
+      "source": "https://www.kukni.sk/index.php?id=kezmarska-televizia&page=player",
+      "official": "https://www.kukni.sk/index.php?id=kezmarska-televizia&page=player"
+    },
+    {
+      "country": "SK",
+      "channel": "Ľubovnianska televízia",
+      "id": "LubovnianskaTV.sk",
+      "url": "https://live.kukni.sk:8181/memfs/e65c8f8a-2eed-4219-99d7-46a6bc915e3c.m3u8",
+      "kind": "replacement",
+      "source": "https://www.kukni.sk/index.php?id=lubovnianska-televizia&page=player",
+      "official": "https://www.lms.sk/zive-vysielanie"
     }
   ]
 }

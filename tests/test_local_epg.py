@@ -8,6 +8,9 @@ from pathlib import Path
 from local_epg import (
     Programme,
     html_lines,
+    tvsk_lines,
+    parse_tvsk_cool,
+    sources_for,
     overlay_local_epg,
     parse_cegled,
     parse_eger,
@@ -22,6 +25,68 @@ from local_epg import (
 
 
 class LocalEpgTests(unittest.TestCase):
+    def test_tvsk_cool_only_exact_channel_date_and_timed_rows(self):
+        def row(start, stop, title):
+            return f'<li><a href="/program/test"><span><time datetime="{start}">start</time><span>do {stop}</span></span><span class="text-lead font-medium leading-snug">{title}</span><span>Unrelated description</span></a></li>'
+        raw = '<h1><span>Prima COOL SK</span><span>TV program dnes <span>·</span> štvrtok 17. decembra 2026</span></h1>'
+        raw += row("2026-12-16T23:10:00+01:00", "00:10", "Yesterday")
+        raw += row("2026-12-17T08:00:00+01:00", "09:00", "Morning")
+        raw += row("2026-12-17T11:00:00+01:00", "12:00", "Magazine")
+        raw += row("2026-12-17T23:10:00+01:00", "00:15", "Late")
+        raw += '<a href="/program/promo">21:00 Unrelated promo</a>'
+        lines = tvsk_lines(raw)
+        day = date(2026, 12, 17)
+        programmes = parse_tvsk_cool(lines, day)
+        self.assertEqual([p.title for p in programmes], ["Morning", "Magazine", "Late"])
+        self.assertEqual(programmes[0].stop.hour, 9)
+        self.assertEqual(programmes[-1].stop.date(), date(2026, 12, 18))
+        self.assertEqual(programmes[-1].stop.minute, 15)
+        self.assertEqual(parse_tvsk_cool(lines, date(2026, 12, 18)), [])
+        self.assertEqual(parse_tvsk_cool(tvsk_lines(raw.replace("Prima COOL SK", "Prima COOL")), day), [])
+        self.assertEqual(parse_tvsk_cool(tvsk_lines(raw.replace("štvrtok", "piatok")), day), [])
+        conflict = raw + row("2026-12-17T08:30:00+01:00", "09:30", "Overlap")
+        self.assertEqual(parse_tvsk_cool(tvsk_lines(conflict), day), [])
+
+    def test_tvsk_fallback_only_fills_exact_uncovered_playlist_channel(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            playlist, guide, coverage, report = [root / name for name in
+                ("tv.m3u", "guide.xml", "coverage.json", "report.json")]
+            playlist.write_text('#EXTM3U\n#EXTINF:-1 tvg-id="PrimaCoolSK.sk@SD",Prima Cool SK\nhttps://example.test/live.m3u8\n')
+            ET.ElementTree(ET.Element("tv")).write(guide, encoding="utf-8")
+            coverage.write_text(json.dumps({"matched": [], "tvg_id_countries": {"PrimaCoolSK.sk@SD": "SK"},
+                                            "countries": {"SK": {}}}))
+            lines = ["TVSK H1: Prima COOL SK TV program · štvrtok 17. decembra 2026"]
+            lines += [f"2026-12-17T{hour:02}:00:00+01:00\t{hour:02}:30\tProgramme {hour}"
+                      for hour in range(7, 15)]
+            called = []
+            def fetcher(url, timeout):
+                called.append(url)
+                return lines
+            args = dict(playlist_path=playlist, guide_path=guide, coverage_path=coverage,
+                        report_path=report, reference_date=date(2026, 12, 17),
+                        future_days=7, timeout=1, fetcher=fetcher)
+            output = overlay_local_epg(**args)
+            self.assertEqual(output["summary"]["filled_channels"], 1)
+            self.assertEqual(called, ["https://tv.sk/tv/prima-cool-sk/2026-12-17"])
+            nodes = ET.parse(guide).getroot().findall("programme")
+            self.assertEqual(len(nodes), 8)
+            self.assertEqual(nodes[0].get("stop"), "20261217073000 +0100")
+            self.assertTrue(all(n.get("channel") == "PrimaCoolSK.sk@SD" for n in nodes))
+            self.assertEqual(overlay_local_epg(**args)["summary"]["filled_channels"], 0)
+            self.assertEqual(len(called), 1)
+
+    def test_explicit_tvsk_stop_times_survive_xmltv(self):
+        from local_epg import Source, append_channel_programmes
+        day = date(2026, 12, 17)
+        lines = ["TVSK H1: Prima COOL SK TV program · štvrtok 17. decembra 2026",
+                 "2026-12-17T23:10:00+01:00\t00:15\tLate"]
+        root = ET.Element("tv")
+        append_channel_programmes(root, Source("PrimaCoolSK.sk@SD", "Prima Cool SK", "tv.sk",
+                                  "tvsk_cool", "https://example.test", language="sk"),
+                                  parse_tvsk_cool(lines, day))
+        self.assertEqual(root.find("programme").get("stop"), "20261218001500 +0100")
+
     def test_lifetv_requires_explicit_date_correct_weekday_and_inline_titles(self):
         lines = [
             "Streda 16.12.2026", "08:00 Earlier programme",
@@ -95,6 +160,11 @@ class LocalEpgTests(unittest.TestCase):
             data = json.loads(coverage.read_text())
             self.assertEqual(data["matched"][0]["provider"], "lifetv.sk")
             self.assertEqual(data["countries"]["SK"]["matched_tvg_ids"], 1)
+
+    def test_regional_sources_match_stable_playlist_ids(self):
+        sources = {x.kind: x.tvg_id for x in sources_for(date(2026, 12, 17))}
+        self.assertEqual(sources["kapos"], "KaposTV.hu")
+        self.assertEqual(sources["ozd"], "OzdiVarosiTV.hu")
 
     def test_kapos_exact_date_and_split_table_cells(self):
         lines = [

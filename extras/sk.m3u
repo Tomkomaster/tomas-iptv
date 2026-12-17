@@ -647,3 +647,18 @@ http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport/live_fullhd?of
 http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport2/live_fullhd?offsetSeconds=0
 #EXTINF:-1 tvg-id="CanalPlusSport3SK.sk" tvg-name="CANAL+ SPORT 3 SK" group-title="Sports",CANAL+ SPORT 3 SK [TEST] [CRA HbbTV]
 http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport3/live_fullhd?offsetSeconds=0
+
+# 2026-12-17 recovery research — new untested official backup, preserve current verified Rebit feed.
+# Official direct link: https://www.tvhronka.sk/live/
+#EXTINF:-1 tvg-name="TV Hronka" group-title="Regional",TV Hronka [TEST] [Panaccess]
+https://cdnsk003.panaccess.com/local/Hronka/index.m3u8
+
+# Current source element from public player: https://www.kukni.sk/index.php?id=kezmarska-televizia&page=player
+# Untested replacement; retain past rejection of exact legacy URLs.
+#EXTINF:-1 tvg-name="KTV Kežmarská televízia" group-title="Regional",KTV Kežmarská televízia [TEST] [Kukni]
+https://live.kukni.sk:8181/memfs/014dddc5-fe47-4b65-b106-947696cce305.m3u8
+
+# Current source element from public player: https://www.kukni.sk/index.php?id=lubovnianska-televizia&page=player
+# Untested replacement; retain past rejection of exact legacy URLs.
+#EXTINF:-1 tvg-id="LubovnianskaTV.sk" tvg-name="Ľubovnianska televízia" group-title="Regional",Ľubovnianska televízia [TEST] [Kukni]
+https://live.kukni.sk:8181/memfs/e65c8f8a-2eed-4219-99d7-46a6bc915e3c.m3u8

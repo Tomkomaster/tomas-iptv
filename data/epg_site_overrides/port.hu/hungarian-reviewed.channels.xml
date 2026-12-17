@@ -8,4 +8,6 @@
   <channel site="port.hu" site_id="35" lang="hu" xmltv_id="DisneyChannel.hu@SD">Disney Channel</channel>
   <channel site="port.hu" site_id="141" lang="hu" xmltv_id="NationalGeographicWild.hu@SD">National Geographic Wild</channel>
   <channel site="port.hu" site_id="236" lang="hu" xmltv_id="NickJr.hu@SD">Nick Jr.</channel>
+  <!-- ATV Spirit was renamed ATV Extra on 2025-05-01. Retain the existing playlist identity. -->
+  <channel site="port.hu" site_id="363" lang="hu" xmltv_id="ATVSpirit.hu@SD">ATV Extra</channel>
 </channels>

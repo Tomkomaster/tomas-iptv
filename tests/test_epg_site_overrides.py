@@ -143,6 +143,7 @@ class EpgSiteOverrideTests(unittest.TestCase):
                 '<channel site="port.hu" site_id="35" lang="hu" xmltv_id="">Disney Channel</channel>'
                 '<channel site="port.hu" site_id="141" lang="hu" xmltv_id="">National Geographic Wild</channel>'
                 '<channel site="port.hu" site_id="236" lang="hu" xmltv_id="">Nick Jr.</channel>'
+                '<channel site="port.hu" site_id="363" lang="hu" xmltv_id="">ATV Extra</channel>'
                 '<channel site="port.hu" site_id="999" lang="hu" xmltv_id="">Other</channel>'
                 '<channel site="port.hu" site_id="998" lang="hu" xmltv_id="Explicit.hu">Explicit</channel>'
                 '</channels>', encoding="utf-8")
@@ -177,7 +178,7 @@ class EpgSiteOverrideTests(unittest.TestCase):
                     sites=["reviewed:port.hu"], output_path=root / "channels.xml",
                     report_path=root / "coverage.json", site_override_root=root / "overrides")
 
-    def test_round3_exact_reviewed_hungarian_mappings(self):
+    def test_exact_reviewed_hungarian_mappings(self):
         cases = {
             "port.hu": [
                 ("196", "Kecskeméti Televízió", "KecskemetiTV.hu@SD"),
@@ -187,6 +188,7 @@ class EpgSiteOverrideTests(unittest.TestCase):
                 ("35", "Disney Channel", "DisneyChannel.hu@SD"),
                 ("141", "National Geographic Wild", "NationalGeographicWild.hu@SD"),
                 ("236", "Nick Jr.", "NickJr.hu@SD"),
+                ("363", "ATV Extra", "ATVSpirit.hu@SD"),
             ],
         }
         for provider, rows in cases.items():
