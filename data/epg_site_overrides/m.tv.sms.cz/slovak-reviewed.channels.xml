@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<channels>
+  <!-- Pinned IPTV-org EPG revision 15965406e3d950433788a085a15ab256a8e0035d. Only these two reviewed Slovak station identities are enabled. Provider uses cs; keep language and original source names unchanged. Availability still requires a successful live EPG grab. -->
+  <channel site="m.tv.sms.cz" site_id="TV+Bratislava" lang="cs" xmltv_id="TVBratislava.sk">TV Bratislava</channel>
+  <channel site="m.tv.sms.cz" site_id="TV+Pova%9Eie" lang="cs" xmltv_id="TVPovazie.sk@SD">TV Povaie</channel>
+</channels>

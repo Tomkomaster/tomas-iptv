@@ -54,6 +54,59 @@
       "url": "http://88.212.15.50/live/prima_love_avc_25p/playlist.m3u8",
       "kind": "existing replacement",
       "source": "Existing test inventory; exact not-tested alternative from release 624"
+    },
+    {
+      "country": "RO",
+      "channel": "Euronews Romania",
+      "id": "EuronewsRomania.ro@SD",
+      "url": "https://euronews.ro/playlist.m3u8",
+      "kind": "replacement",
+      "source": "https://github.com/iptv-org/iptv/issues/7912",
+      "official": "https://www.euronews.ro/live"
+    },
+    {
+      "country": "RO",
+      "channel": "Nova TV Brasov",
+      "id": "NovaTVBrasov.ro@SD",
+      "url": "http://novapress.ro:1935/live/nova/playlist.m3u8",
+      "kind": "replacement",
+      "source": "https://github.com/lincolnkomen/bycountry/blob/master/RO01_ROMANIA.m3u",
+      "official": "https://www.novapress.ro/live/?l=h"
+    },
+    {
+      "country": "HU",
+      "channel": "TV Eger",
+      "id": "TVEger.hu@SD",
+      "url": "https://stream.tveger.hu:8012/live.m3u8",
+      "kind": "backup",
+      "source": "https://onlinestat.hu/tv-eger/online/2521-1",
+      "official": "https://www.tveger.hu/"
+    },
+    {
+      "country": "HU",
+      "channel": "City TV",
+      "id": "CityTV.hu@SD",
+      "url": "https://citytv.hu:443/media/live/stream.m3u8",
+      "kind": "backup",
+      "source": "https://onlinestat.hu/city-tv/online/1972-1",
+      "official": "https://citytv.hu/"
+    },
+    {
+      "country": "RO",
+      "channel": "Radio România Timișoara – Video Studio",
+      "id": "RadioRomaniaTimisoaraVideo.ro",
+      "url": "http://89.238.207.219:1935/live/radio-timisoara/playlist.m3u8",
+      "kind": "new video radio",
+      "source": "https://www.radiotimisoara.ro/video-studio",
+      "official": "https://www.radiotimisoara.ro/video-studio"
+    },
+    {
+      "country": "CZ",
+      "channel": "Prima Sport Czechia",
+      "id": "PrimaSportCzechia.cz@SD",
+      "url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/prima_sport/live_mq?offsetSeconds=0",
+      "kind": "existing successor",
+      "source": "Existing test inventory, distinct successor to Sporty TV"
     }
   ]
 }

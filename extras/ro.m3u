@@ -24,3 +24,20 @@ https://cmero-ott-live.ssl.cdn.cra.cz/channels/cme-roprotv/playlist/rum/live_ful
 # Independently probed in 2026 as 1280x720 H.264 HLS; test VLC + Samsung.
 #EXTINF:-1 tvg-id="IneditTV.ro" tvg-name="Inedit TV" tvg-country="RO" tvg-language="Romanian" group-title="General",Inedit TV
 http://edge8.imcr.ro:1359/live/myStream/playlist.m3u8
+
+# RECOVERY RESEARCH 2026-12-17 ROUND 2 — untested; owner verification required.
+
+# replacement: https://github.com/iptv-org/iptv/issues/7912
+# Broadcaster: https://www.euronews.ro/live
+#EXTINF:-1 tvg-id="EuronewsRomania.ro@SD" tvg-name="Euronews Romania" group-title="News",Euronews Romania
+https://euronews.ro/playlist.m3u8
+
+# replacement: https://github.com/lincolnkomen/bycountry/blob/master/RO01_ROMANIA.m3u
+# Broadcaster: https://www.novapress.ro/live/?l=h
+#EXTINF:-1 tvg-id="NovaTVBrasov.ro@SD" tvg-name="Nova TV Brasov" group-title="Regional",Nova TV Brasov [Not 24/7]
+http://novapress.ro:1935/live/nova/playlist.m3u8
+
+# new video radio: https://www.radiotimisoara.ro/video-studio
+# Broadcaster: https://www.radiotimisoara.ro/video-studio
+#EXTINF:-1 tvg-id="RadioRomaniaTimisoaraVideo.ro" tvg-name="Radio România Timișoara – Video Studio" group-title="Music",Radio România Timișoara – Video Studio [Not 24/7]
+http://89.238.207.219:1935/live/radio-timisoara/playlist.m3u8

@@ -852,3 +852,15 @@ https://stream.uni-eszterhazy.hu/live.m3u8
 # Broadcaster information: https://katolikus.tv/
 #EXTINF:-1 tvg-id="EWTNBonumTV.hu@SD" tvg-name="EWTN/Bonum TV" group-title="Religious",EWTN/Bonum TV
 https://hls.iptvservice.eu/hls/ewtn-hd.m3u8
+
+# RECOVERY RESEARCH 2026-12-17 ROUND 2 — untested; owner verification required.
+
+# backup: https://onlinestat.hu/tv-eger/online/2521-1
+# Broadcaster: https://www.tveger.hu/
+#EXTINF:-1 tvg-id="TVEger.hu@SD" tvg-name="TV Eger" group-title="Regional",TV Eger
+https://stream.tveger.hu:8012/live.m3u8
+
+# backup: https://onlinestat.hu/city-tv/online/1972-1
+# Broadcaster: https://citytv.hu/
+#EXTINF:-1 tvg-id="CityTV.hu@SD" tvg-name="City TV" group-title="Regional",City TV
+https://citytv.hu:443/media/live/stream.m3u8

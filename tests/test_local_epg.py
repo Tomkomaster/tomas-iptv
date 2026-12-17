@@ -14,12 +14,63 @@ from local_epg import (
     parse_mako,
     parse_kapos,
     parse_jaszsag,
+    parse_lifetv,
     parse_ozd,
     parse_tvmustra,
 )
 
 
 class LocalEpgTests(unittest.TestCase):
+    def test_lifetv_requires_explicit_date_correct_weekday_and_inline_titles(self):
+        lines = [
+            "Streda 16.12.2026", "08:00 Earlier programme",
+            "Štvrtok 17.12.2026", "05:10 Morning", "Premiérový blok",
+            "17:30 Magazine", "23:00 Night programme",
+            "Medzi jednotlivými programami si môžete pozrieť videoklipy!",
+            "23:30 Unrelated footer",
+            "Piatok 18.12.2026", "05:00 Next day",
+        ]
+        day = date(2026, 12, 17)
+        result = parse_lifetv(lines, day)
+        self.assertEqual([p.title for p in result], ["Morning", "Magazine", "Night programme"])
+        self.assertEqual(parse_lifetv(lines, date(2027, 12, 17)), [])
+        self.assertEqual(parse_lifetv(["Piatok 17.12.2026", "08:00 Wrong day"], day), [])
+        self.assertEqual(parse_lifetv(["Štvrtok 17.12.2026", "08:00 First",
+                                      "Štvrtok 17.12.2026", "09:00 Second"], day), [])
+        self.assertEqual(parse_lifetv(["Štvrtok 17.12.2026", "08:00 First",
+                                      "08:00 Conflict"], day), [])
+
+    def test_lifetv_overlay_multiday_slovak_and_no_missing_day_bridge(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            playlist, guide, coverage, report = [root / name for name in
+                ("tv.m3u", "guide.xml", "coverage.json", "report.json")]
+            playlist.write_text('#EXTM3U\n#EXTINF:-1 tvg-id="LifeTv.sk@SD",Life TV\nhttps://example.test/live.m3u8\n')
+            ET.ElementTree(ET.Element("tv")).write(guide, encoding="utf-8")
+            coverage.write_text(json.dumps({"matched": [], "tvg_id_countries": {"LifeTv.sk@SD": "SK"},
+                                            "countries": {"SK": {}}}))
+            schedule = []
+            for heading in ("Štvrtok 17.12.2026", "Piatok 18.12.2026", "Nedeľa 20.12.2026"):
+                schedule += [heading] + [f"{h:02}:00 Programme {h}" for h in range(5, 12)] + ["23:00 Late programme"]
+            calls = []
+            def fetcher(url, timeout):
+                calls.append(url)
+                return schedule
+            result = overlay_local_epg(
+                playlist_path=playlist, guide_path=guide, coverage_path=coverage,
+                report_path=report, reference_date=date(2026, 12, 17),
+                future_days=7, timeout=1, fetcher=fetcher)
+            self.assertEqual(calls, ["https://www.lifetv.sk/program/"])
+            self.assertEqual(result["summary"]["filled_channels"], 1)
+            nodes = ET.parse(guide).getroot().findall("programme")
+            self.assertEqual(len(nodes), 16)
+            self.assertTrue(all(n.find("title").get("lang") == "sk" for n in nodes))
+            self.assertEqual(nodes[7].get("stop"), "20261218000000 +0100")
+            self.assertFalse(any(n.get("start").startswith("20261220") for n in nodes))
+            data = json.loads(coverage.read_text())
+            self.assertEqual(data["matched"][0]["provider"], "lifetv.sk")
+            self.assertEqual(data["countries"]["SK"]["matched_tvg_ids"], 1)
+
     def test_kapos_exact_date_and_split_table_cells(self):
         lines = [
             "2026. December 08. - Kedd", "08.00", "Previous day",

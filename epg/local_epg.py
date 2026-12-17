@@ -95,6 +95,8 @@ class Source:
     kind: str
     url: str
     minimum_programmes: int = 3
+    language: str = "hu"
+    multi_day: bool = False
 
 
 def folded(value: str) -> str:
@@ -515,7 +517,44 @@ def parse_jaszsag(lines: list[str], reference_date: date) -> list[Programme]:
     return parse_dated_regional(lines, reference_date, kind="jaszsag")
 
 
+def parse_lifetv(lines: list[str], reference_date: date) -> list[Programme]:
+    """Life TV publishes explicit Slovak weekday and DD.MM.YYYY headings.
+
+    Do not reuse a weekly template, attach dates from surrounding content,
+    or infer programme titles from unrelated page text.
+    """
+    weekdays = ["pondelok", "utorok", "streda", "stvrtok", "piatok", "sobota", "nedela"]
+    pattern = re.compile(r"^(" + "|".join(weekdays) + r")\s+(\d{1,2})\.\s*(\d{1,2})\.\s*(\d{4})\.?$")
+    headings = [(i, pattern.fullmatch(folded(line))) for i, line in enumerate(lines)]
+    headings = [(i, match) for i, match in headings if match]
+    matching = []
+    for index, (start, match) in enumerate(headings):
+        weekday, day, month, year = match.groups()
+        try:
+            actual = date(int(year), int(month), int(day))
+        except ValueError:
+            continue
+        if actual != reference_date or weekday != weekdays[actual.weekday()]:
+            continue
+        end = headings[index + 1][0] if index + 1 < len(headings) else len(lines)
+        matching.append(lines[start + 1:end])
+    if len(matching) != 1:
+        return []
+    entries = []
+    for line in matching[0]:
+        if folded(line).startswith("medzi jednotlivymi programami"):
+            break
+        parsed = time_parts(line)
+        if parsed and parsed[3]:
+            entries.append(line)
+    programmes = parse_entries(entries, reference_date, max_entries=80)
+    if len({item.start for item in programmes}) != len(programmes):
+        return []
+    return programmes
+
+
 PARSERS = {
+    "lifetv": parse_lifetv,
     "kapos": parse_kapos,
     "jaszsag": parse_jaszsag,
     "nytv": parse_nytv,
@@ -536,6 +575,10 @@ def sources_for(reference_date: date) -> list[Source]:
     weekday_slug = PANNON_SLUGS[reference_date.weekday()]
     day_text = reference_date.isoformat()
     return [
+        Source(
+            "LifeTv.sk@SD", "Life TV Slovakia", "lifetv.sk", "lifetv",
+            "https://www.lifetv.sk/program/", 8, language="sk", multi_day=True,
+        ),
         Source(
             "KaposTV.hu@SD", "Kapos TV", "kapos.hu", "kapos",
             "https://kapos.hu/kapostv/tv-musor.html", 5,
@@ -700,6 +743,10 @@ def append_channel_programmes(
             stop = programmes[index + 1].start
         else:
             stop = programme.start + timedelta(hours=1)
+        # A dated multi-day schedule does not prove the final programme lasts
+        # all night or across a missing date. Keep the existing one-hour tail.
+        if source.multi_day and stop.date() != programme.start.date():
+            stop = min(stop, programme.start + timedelta(hours=1))
         if stop <= programme.start:
             stop = programme.start + timedelta(minutes=30)
 
@@ -711,7 +758,7 @@ def append_channel_programmes(
                 "channel": source.tvg_id,
             },
         )
-        title = ET.SubElement(node, "title", {"lang": "hu"})
+        title = ET.SubElement(node, "title", {"lang": source.language})
         title.text = programme.title
         root.append(node)
 
@@ -836,6 +883,16 @@ def overlay_local_epg(
                 raise RuntimeError(
                     f"parsed only {len(programmes)} programmes; expected at least {source.minimum_programmes}"
                 )
+
+            if source.multi_day:
+                # Fetch once, and accept only contiguous, individually validated
+                # dated schedules. Never extend an old day's programme list.
+                for offset in range(1, max(0, future_days) + 1):
+                    day = reference_date + timedelta(days=offset)
+                    extra = PARSERS[source.kind](lines, day)
+                    if len(extra) < source.minimum_programmes:
+                        break
+                    programmes.extend(extra)
 
             remove_channel(root, source.tvg_id)
             append_channel_programmes(root, source, programmes)

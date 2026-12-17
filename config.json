@@ -149,7 +149,8 @@
       "SK": {
         "sites": [
           "horizon.tv",
-          "mujtvprogram.cz"
+          "mujtvprogram.cz",
+          "reviewed:m.tv.sms.cz"
         ],
         "external": {
           "provider": "epgshare01.online",
