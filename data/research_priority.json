@@ -34,6 +34,66 @@
       "reason": "Major mainstream general-entertainment channel for Slovakia."
     },
     {
+      "country": "SK",
+      "tvg_id": "Markiza.sk",
+      "priority": "P1",
+      "reason": "Major Slovak national general-entertainment channel; restore a TV-compatible feed before regional services."
+    },
+    {
+      "country": "SK",
+      "tvg_id": "MarkizaDajto.sk",
+      "priority": "P2",
+      "reason": "Major Slovak thematic entertainment channel; recovery priority after the owner TV retest."
+    },
+    {
+      "country": "SK",
+      "tvg_id": "MarkizaDoma.sk",
+      "priority": "P2",
+      "reason": "Major Slovak drama and entertainment channel; recovery priority after the owner TV retest."
+    },
+    {
+      "country": "SK",
+      "tvg_id": "JOJSvet.sk",
+      "priority": "P2",
+      "reason": "Major Slovak documentary channel; recovery priority after the owner TV retest."
+    },
+    {
+      "country": "SK",
+      "tvg_id": "ArenaSport1.sk",
+      "priority": "P2",
+      "reason": "Major sports channel; seek a TV-compatible replacement for the failed feed."
+    },
+    {
+      "country": "SK",
+      "tvg_id": "ArenaSport2.sk",
+      "priority": "P2",
+      "reason": "Major sports channel; seek a TV-compatible replacement for the failed feed."
+    },
+    {
+      "country": "SK",
+      "tvg_id": "PrimaLoveSK.sk",
+      "priority": "P2",
+      "reason": "Major thematic entertainment channel for Slovakia; test the existing unverified alternate."
+    },
+    {
+      "country": "SK",
+      "channel": "National Geographic",
+      "priority": "P2",
+      "reason": "Major documentary channel; recovery priority after the owner TV retest."
+    },
+    {
+      "country": "RO",
+      "tvg_id": "KanalD.ro",
+      "priority": "P1",
+      "reason": "Major Romanian national general-entertainment channel; prioritize TV-safe recovery."
+    },
+    {
+      "country": "RO",
+      "tvg_id": "KanalD2.ro",
+      "priority": "P2",
+      "reason": "Major Romanian thematic entertainment channel; prioritize TV-safe recovery."
+    },
+    {
       "country": "CZ",
       "channel": "ČT 1",
       "priority": "P1",
