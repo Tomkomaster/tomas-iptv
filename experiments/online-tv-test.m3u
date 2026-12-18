@@ -1,0 +1,7 @@
+#EXTM3U
+# Source: https://www.24hrkpop.com/how-to-watch-1
+# Watch page: https://live.24hrkpop.com/
+# Owncast documented HLS endpoint: https://owncast.online/docs/watching-streams/
+# Experimental only; device playback and availability in Slovakia pending.
+#EXTINF:-1 tvg-name="24hr KPOP-TV" group-title="Online TV Test",24hr KPOP-TV (Online Test)
+https://live.24hrkpop.com/hls/stream.m3u8
