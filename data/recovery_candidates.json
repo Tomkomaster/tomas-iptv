@@ -556,6 +556,15 @@
       "kind": "new regional candidate",
       "source": "https://github.com/Free-TV/IPTV/blob/master/playlists/playlist_serbia.m3u8",
       "official": "https://blictv.blic.rs/gde-gledati"
+    },
+    {
+      "country": "CZ",
+      "channel": "Šlágr Premium",
+      "id": "SlagerPremium.cz@SD",
+      "url": "https://stream-17.mazana.tv/slagrpremium.m3u8s",
+      "kind": "replacement",
+      "source": "https://slagrtv.cz/",
+      "official": "https://slagrtv.cz/"
     }
   ]
 }
