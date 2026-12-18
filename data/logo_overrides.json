@@ -639,6 +639,15 @@
       "logo": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Atv_logo_2018.png",
       "source": "Free-TV archive pointed to this broadcaster-sourced Commons logo; https://commons.wikimedia.org/wiki/File:Atv_logo_2018.png credits ATV and www.atv.hu",
       "note": "Exact ATV Hungary identity; original PNG opened and visually checked 2026-12-18; fills missing stable logo."
+    },
+    {
+      "match": {
+        "country_code": "HU",
+        "tvg_id": "ATVSpirit.hu@SD"
+      },
+      "logo": "https://atmedia.hu/upload/channel/logo/546fbf708348f34cd3650fd1fee716d4be28f398.png",
+      "source": "Atmedia ATV Extra official channel portfolio https://atmedia.hu/portfolio/atv-spirit/145",
+      "note": "Current ATV Extra logo from the official media sales partner; replaces missing legacy ATV Spirit logo, reviewed 2026-12-18."
     }
   ]
 }
