@@ -96,3 +96,23 @@ http://cdn.dovecher.tv:8081/live/marsh/playlist.m3u8
 # Broadcaster: https://www.kurir.rs/tv
 #EXTINF:-1 tvg-id="KurirTV.rs@SD" tvg-name="Kurir TV" group-title="News",Kurir TV
 https://kurir-tv.haste-cdn.net/providus/live2805_lq/index.m3u8
+
+# RECOVERY RESEARCH 2026-12-18 — historical third-party references, unverified; test only.
+
+# Historical listing (2023): https://sultanovic.info/forum/25-2339-222
+# Broadcaster identity: https://rtvbor.rs/o-nama/
+# Playback and current public distribution unverified. Do not promote without confirmation.
+#EXTINF:-1 tvg-id="TVBor.rs@SD" tvg-name="TV Bor" tvg-country="RS" tvg-language="Serbian" group-title="Regional",TV Bor
+https://vod1.laki.eu/rtvbor/video.m3u8
+
+# Historical listing (2023): https://sultanovic.info/forum/25-2339-222
+# Broadcaster identity: https://yueco.rs/yu-eco-slavi-33-rodjendan/
+# Playback and current public distribution unverified. Do not promote without confirmation.
+#EXTINF:-1 tvg-id="TVYUEco.rs@SD" tvg-name="TV YU Eco" tvg-country="RS" tvg-language="Serbian" group-title="Regional",TV YU Eco
+https://vod1.laki.eu/yueco/video.m3u8
+
+# Historical listing (2023): https://sultanovic.info/forum/25-2339-222
+# Broadcaster identity: https://www.sattelevizija.com/
+# Playback and current public distribution unverified. Do not promote without confirmation.
+#EXTINF:-1 tvg-id="SATTV.rs@SD" tvg-name="SAT TV" tvg-country="RS" tvg-language="Serbian" group-title="Regional",SAT TV
+https://vod1.laki.eu/sattv/video.m3u8

@@ -404,7 +404,8 @@
       "id": "TVAS.rs@SD",
       "url": "https://stream.toobimedia.org/public/assabac.m3u8",
       "kind": "new upstream candidate",
-      "source": "https://github.com/iptv-org/iptv/blob/master/streams/rs.m3u"
+      "source": "https://github.com/iptv-org/iptv/blob/master/streams/rs.m3u",
+      "official": "https://rtvas.rs/program-rtv-as-dostupan-putem-sbb-a-mts-a-i-onlajn"
     },
     {
       "country": "RO",
@@ -483,6 +484,33 @@
       "kind": "replacement",
       "source": "https://github.com/iptv-org/iptv/blob/master/streams/sk_antik.m3u",
       "official": "https://www.tvlocall.eu/"
+    },
+    {
+      "country": "RS",
+      "channel": "TV Bor",
+      "id": "TVBor.rs@SD",
+      "url": "https://vod1.laki.eu/rtvbor/video.m3u8",
+      "kind": "new historical candidate",
+      "source": "https://sultanovic.info/forum/25-2339-222",
+      "official": "https://rtvbor.rs/o-nama/"
+    },
+    {
+      "country": "RS",
+      "channel": "TV YU Eco",
+      "id": "TVYUEco.rs@SD",
+      "url": "https://vod1.laki.eu/yueco/video.m3u8",
+      "kind": "new historical candidate",
+      "source": "https://sultanovic.info/forum/25-2339-222",
+      "official": "https://yueco.rs/yu-eco-slavi-33-rodjendan/"
+    },
+    {
+      "country": "RS",
+      "channel": "SAT TV",
+      "id": "SATTV.rs@SD",
+      "url": "https://vod1.laki.eu/sattv/video.m3u8",
+      "kind": "new historical candidate",
+      "source": "https://sultanovic.info/forum/25-2339-222",
+      "official": "https://www.sattelevizija.com/"
     }
   ]
 }

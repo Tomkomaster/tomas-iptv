@@ -13,11 +13,11 @@ CZ,ABC TV,ABCTV.cz,P3,existing_wanted,https://abctv.cz/,shop,needs_public_stream
 CZ,Šláger Premium,SlagerPremium.cz,P3,existing_wanted,https://slagrtv.cz/,music,needs_public_stream_research,Catalog website only; free/live availability not assumed.,
 CZ,LTV Plus,LTVPlus.cz,P3,existing_wanted,https://www.ltv-plus.cz/jak-nas-naladit/,general,official_site_reviewed,Official terrestrial reception details; no verified public live stream.,https://www.ltv-plus.cz/jak-nas-naladit/
 CZ,Hobby TV,HobbyTV.cz,P3,existing_wanted,https://tvhobby.cz/,lifestyle,needs_public_stream_research,Catalog website only; free/live availability not assumed.,
-CZ,Mňam TV,MnamTV.cz,P3,existing_wanted,https://imnam.cz/,cooking,needs_public_stream_research,Catalog website only; free/live availability not assumed.,
-CZ,Lounge TV,LoungeTV.cz,P3,existing_wanted,https://www.loungetv.cz/,music,needs_public_stream_research,Catalog website only; free/live availability not assumed.,
-CZ,Info TV Brno a Jižní Morava,InfoTVBrnoaJizniMorava.cz,P3,existing_wanted,https://infotvbrno.cz/,news,needs_public_stream_research,Catalog website only; free/live availability not assumed.,
+CZ,Mňam TV,MnamTV.cz,P3,existing_wanted,https://imnam.cz/,cooking,official_site_reviewed,Official network site and programme clips; no direct continuous public TV stream verified.,https://www.spbroadcasting.cz/
+CZ,Lounge TV,LoungeTV.cz,P3,existing_wanted,https://www.loungetv.cz/,music,needs_license_review,Regulatory decision describes a license/service change; review current operator before selecting a feed.,https://rrtv.gov.cz/files/Pokuty/b11f0ff4-7eee-486d-8d0e-98b7279f9c5d.pdf
+CZ,Info TV Brno a Jižní Morava,InfoTVBrnoaJizniMorava.cz,P3,existing_wanted,https://infotvbrno.cz/,news,hold_identity_or_service_change,Reported distribution cessation in 2023. Existing TV Brno 1 is a separate identity; do not merge or duplicate it.,https://www.mediaguru.work/skupina-pohoda-utlumila-dalsi-ze-svych-tv-kanalu
 CZ,TV Beskyd,TVBeskyd.cz,P3,existing_wanted,https://www.tvbeskyd.cz/,general,official_site_reviewed,Official reception page lists terrestrial and operator packages; no open public direct feed identified.,https://www.tvbeskyd.cz/jak-naladit/
-CZ,V.O.X. TV,VOXTV.cz,P3,existing_wanted,https://www.voxtv.cz/,news,needs_public_stream_research,Catalog website only; free/live availability not assumed.,
+CZ,V.O.X. TV,VOXTV.cz,P3,existing_wanted,https://www.voxtv.cz/,news,hold_vod_only_evidence,Audiovisual Observatory record describes VOD; no continuous public television stream verified.,https://mavise.obs.coe.int/advanced-search?provider=3797
 RO,Prima Sport 5,PrimaSport5.ro,P2,existing_wanted,http://primasport.ro/,sports,needs_public_stream_research,Catalog website only; free/live availability not assumed.,
 RO,Voyo Sport 1,VoyoSport1.ro,P2,existing_wanted,https://voyo.protv.ro/live/183-voyo-sport-1,sports,needs_public_stream_research,Catalog website only; free/live availability not assumed.,
 RO,Discovery Channel,DiscoveryChannel.ro,P2,existing_wanted,http://www.discovery.ro/,entertainment,needs_public_stream_research,Catalog website only; free/live availability not assumed.,
@@ -29,26 +29,26 @@ RO,Viasat Nature,ViasatNature.ro,P2,existing_wanted,https://viasatnature.ro,docu
 RO,Prima Sport PPV 1,PrimaSportPPV1.ro,P3,existing_wanted,https://www.primaplay.ro/live/ppv1,sports,needs_public_stream_research,Catalog website only; free/live availability not assumed.,
 RO,Prima Sport PPV 2,PrimaSportPPV2.ro,P3,existing_wanted,https://www.primaplay.ro/live/ppv2,sports,needs_public_stream_research,Catalog website only; free/live availability not assumed.,
 RO,Prima World,PrimaWorldTravel.ro,P3,existing_wanted,https://www.primaworld.ro/,cooking;lifestyle,needs_public_stream_research,Catalog website only; free/live availability not assumed.,
-RO,Maria TV,MariaTV.ro,P3,existing_wanted,https://www.radiomaria.ro/,religious,needs_public_stream_research,Catalog website only; free/live availability not assumed.,
+RO,Maria TV,MariaTV.ro,P3,existing_wanted,https://www.radiomaria.ro/,religious,official_site_reviewed,Official license holder describes online availability; exact continuous manifest not verified.,https://www.radiomaria.ro/despre-noi/
 RO,Bollywood Film,BollywoodFilm.ro,P3,existing_wanted,http://www.bollywoodtv.ro/,movies;classic,needs_public_stream_research,Catalog website only; free/live availability not assumed.,
 RO,Orange Info,OrangeInfo.ro,P3,existing_wanted,https://www.orange.ro/,shop,needs_public_stream_research,Catalog website only; free/live availability not assumed.,
 RO,Duck TV,DuckTV.ro,P3,existing_wanted,https://www.ducktv.tv/,kids,needs_public_stream_research,Catalog website only; free/live availability not assumed.,
 RO,Erdély TV,ErdelyTV.ro,P3,existing_wanted,http://www.erdely.tv,general,official_site_reviewed,"Official site and video channels active, but no continuous public direct feed verified; a third-party monitor reported the old stream offline.",https://erdely.tv/impresszum/
 RS,B92,B92.rs,,existing_wanted,https://b92.tv/,music,needs_public_stream_research,Catalog website only; free/live availability not assumed.,
-RS,SAT TV,SATTV.rs,,existing_wanted,https://www.sattelevizija.com/,,needs_public_stream_research,Catalog website only; free/live availability not assumed.,
-RS,TV Bor,TVBor.rs,,existing_wanted,https://www.rtvbor.rs/,,needs_public_stream_research,Catalog website only; free/live availability not assumed.,
+RS,SAT TV,SATTV.rs,,existing_wanted,https://www.sattelevizija.com/,,candidate_queued,"Current regional station publishes programme announcements; historical third-party HLS listing (2023), playback and distribution unverified. Test only.",https://sultanovic.info/forum/25-2339-222
+RS,TV Bor,TVBor.rs,,existing_wanted,https://www.rtvbor.rs/,,candidate_queued,"Current station confirmed by regulator and official website; historical third-party HLS listing (2023), current playback and distribution unverified. Test only.",https://sultanovic.info/forum/25-2339-222
 RS,TV K23,TVK23.rs,,existing_wanted,https://www.k23tv.com/,,needs_public_stream_research,Catalog website only; free/live availability not assumed.,
 RS,TV Kikinda,TVKikinda.rs,,existing_wanted,https://tvkikinda.rs/program/,,official_site_reviewed,Official live programme page exists; October 2026 announcement described online live as coming soon. No direct stream verified.,https://tvkikinda.rs/tv-kikinda-u-novom-digitalnom-ruhu-pratite-nas-gde-god-da-ste/
 RS,TV Kraljevo,TVKraljevo.rs,,existing_wanted,https://www.rtvkraljevo.com/,,needs_license_review,"Registry has multiple entries, including a revocation decision. Current exact service and distribution must be confirmed.",https://rem.rs/sr-lat/registar-pruzalaca-medijskih-usluga/1307
 RS,TV Kruševac,TVKrusevac.rs,,existing_wanted,https://www.rtk.rs/,,needs_public_stream_research,Catalog website only; free/live availability not assumed.,
-RS,TV Leskovac,TVLeskovac.rs,,existing_wanted,https://www.tvl.rs/,,needs_public_stream_research,Catalog website only; free/live availability not assumed.,
+RS,TV Leskovac,TVLeskovac.rs,,existing_wanted,https://www.tvl.rs/,,official_live_unavailable,Official live page exists but reported unavailable when reviewed; no alternative public manifest verified.,https://www.tvl.rs/uzivo/
 RS,TV Lav plus,TVLavPlus.rs,,existing_wanted,https://www.tvlav.rs/,,needs_public_stream_research,Catalog website only; free/live availability not assumed.,
-RS,TV Most,TVMost.rs,,existing_wanted,https://tvmost.info/,,needs_public_stream_research,Catalog website only; free/live availability not assumed.,
-RS,TV Podrinje,TVPodrinje.rs,,existing_wanted,https://www.rtvpodrinje.rs/,,needs_public_stream_research,Catalog website only; free/live availability not assumed.,
+RS,TV Most,TVMost.rs,,existing_wanted,https://tvmost.info/,,official_site_reviewed,Satellite listing provides distribution evidence; old third-party stream links not verified.,https://www.lyngsat.com/tvchannels/rs/TV-Most.html
+RS,TV Podrinje,TVPodrinje.rs,,existing_wanted,https://www.rtvpodrinje.rs/,,needs_identity_review,Regulator confirms Serbian station; historical third-party stream name could refer to a different cross-border service. Do not add without confirmation.,https://rem.rs/en/media-service-providers-register/1367
 RS,TV Santos,TVSantos.rs,,existing_wanted,https://www.rtvsantos.com/,,needs_public_stream_research,Catalog website only; free/live availability not assumed.,
-RS,Sremska TV,SremskaTV.rs,,existing_wanted,https://www.sremska.tv/,,needs_public_stream_research,Catalog website only; free/live availability not assumed.,
+RS,Sremska TV,SremskaTV.rs,,existing_wanted,https://www.sremska.tv/,,official_site_reviewed,Official live page exists; direct portable manifest remains unverified.,https://sremska.tv/uzivo/
 RS,TV Vranje,TVVranje.rs,,existing_wanted,https://www.rtv-vranje.rs/,,needs_public_stream_research,Catalog website only; free/live availability not assumed.,
-RS,TV YU Eco,TVYUEco.rs,,existing_wanted,https://www.yueco.rs/,,needs_public_stream_research,Catalog website only; free/live availability not assumed.,
+RS,TV YU Eco,TVYUEco.rs,,existing_wanted,https://www.yueco.rs/,,candidate_queued,"Current television service confirmed by official June 2026 anniversary article; historical third-party HLS listing (2023), playback and distribution unverified. Test only.",https://sultanovic.info/forum/25-2339-222
 RS,TV Jasenica,TVJasenica.rs,,existing_wanted,https://www.tvjasenica.rs/,,needs_public_stream_research,Catalog website only; free/live availability not assumed.,
 AT,ATV2,ATV2.at,P1,existing_wanted,https://www.atv2.at/,general,needs_public_stream_research,Catalog website only; free/live availability not assumed.,
 AT,PULS 4,Puls4.at,P1,existing_wanted,https://www.puls4.com/,,needs_public_stream_research,Catalog website only; free/live availability not assumed.,
@@ -67,42 +67,42 @@ AT,Sky Sport Austria 5,SkySportAustria5.at,P2,existing_wanted,https://www.skyspo
 AT,Sky Sport Austria 6,SkySportAustria6.at,P2,existing_wanted,https://www.skysportaustria.at/,sports,needs_public_stream_research,Catalog website only; free/live availability not assumed.,
 AT,Sky Sport Austria 7,SkySportAustria7.at,P2,existing_wanted,https://www.skysportaustria.at/,sports,needs_public_stream_research,Catalog website only; free/live availability not assumed.,
 AT,Sky Sport Austria 8,SkySportAustria8.at,P2,existing_wanted,http://sky.de/,,needs_public_stream_research,Catalog website only; free/live availability not assumed.,
-AT,LT1,LT1.at,P3,existing_wanted,https://www.lt1.at/,general,needs_public_stream_research,Catalog website only; free/live availability not assumed.,
-AT,ATV Aichfeld,ATVAichfeld.at,P3,existing_wanted,https://www.aitv.at/,general,needs_public_stream_research,Catalog website only; free/live availability not assumed.,
-AT,WNTV,WNTV.at,P3,existing_wanted,https://www.wntv.at/,,needs_public_stream_research,Catalog website only; free/live availability not assumed.,
-AT,KT1,KT1.at,P3,existing_wanted,https://www.kt1.at/,,needs_public_stream_research,Catalog website only; free/live availability not assumed.,
+AT,LT1,LT1.at,P3,existing_wanted,https://www.lt1.at/,general,official_site_reviewed,Official reception information; no direct continuous public stream verified.,https://www.lt1.at/empfang_mediadaten/
+AT,ATV Aichfeld,ATVAichfeld.at,P3,existing_wanted,https://www.aitv.at/,general,official_site_reviewed,Broadcaster site provides local programming and social media information; no direct continuous public stream verified.,https://www.aitv.at/
+AT,WNTV,WNTV.at,P3,existing_wanted,https://www.wntv.at/,,official_site_reviewed,Official TV reception page; no direct public stream verified.,https://www.wntv.at/tv-empfang/
+AT,KT1,KT1.at,P3,existing_wanted,https://www.kt1.at/,,official_site_reviewed,Official live page exists; prioritize direct player source research; no direct manifest verified.,https://www.kt1.at/live/
 AT,BTV Kärnten,BTVKarnten.at,P3,existing_wanted,https://www.btvon.at/,general,official_site_reviewed,Austrian regulator lists a live service at btvon.at. Direct stream not verified.,https://www.rtr.at/medien/service/verzeichnisse/veranstalter/Veranstalteruebersicht.de.html
-AT,Ennstal TV,EnnstalTV.at,P3,existing_wanted,https://ennstal.tv/,general,needs_public_stream_research,Catalog website only; free/live availability not assumed.,
-AT,Mühlviertel.TV,MuhlviertelTV.at,P3,existing_wanted,https://www.muehlviertel.tv/,general,needs_public_stream_research,Catalog website only; free/live availability not assumed.,
-AT,Landeck TV,LandeckTV.at,P4,existing_wanted,https://www.landeck.tv/,general,needs_public_stream_research,Catalog website only; free/live availability not assumed.,
-AT,QUFSTEIN.TV,QufsteinTV.at,P4,existing_wanted,https://www.qufstein.tv/,general,needs_public_stream_research,Catalog website only; free/live availability not assumed.,
+AT,Ennstal TV,EnnstalTV.at,P3,existing_wanted,https://ennstal.tv/,general,official_site_reviewed,Official programme video channel; continuous live TV manifest not verified.,https://www.youtube.com/channel/UCdl14C2OzaLVpMmCkCseBCQ
+AT,Mühlviertel.TV,MuhlviertelTV.at,P3,existing_wanted,https://www.muehlviertel.tv/,general,official_site_reviewed,Official reception page describes distribution including LT1; no independent continuous public stream verified.,https://www.muehlviertel.tv/empfang/
+AT,Landeck TV,LandeckTV.at,P4,existing_wanted,https://www.landeck.tv/,general,official_site_reviewed,Official publisher information; continuous public manifest not verified.,https://www.landeck.tv/impressum
+AT,QUFSTEIN.TV,QufsteinTV.at,P4,existing_wanted,https://www.qufstein.tv/,general,official_site_reviewed,Tyrol government local cable programme directory; no direct public stream verified.,https://www.tirol.gv.at/presse/medienverzeichnis/lokale-kabelprogramme/
 HU,Kolcsey TV,KolcseyTV.hu,P3,additional_regional,https://kolcseytv.hu/,general,hold_linear_service_ceased,Reported cessation of linear broadcasting in July 2025; archive is stale. Do not search old links as if active.,https://media1.hu/2025/07/18/kolcsey-televizio-megszunes/
 HU,KolorTV,KolorTV.hu,P3,additional_regional,https://kolorline.hu/kolortv,general,official_site_reviewed,Current broadcaster information and official YouTube channel; no continuous direct feed confirmed.,https://kolorline.hu/oldal/impresszum
 HU,Ladany TV,LadanyTV.hu,P3,additional_regional,https://www.ladanytv.hu/,general,official_site_reviewed,Official website advertises occasional online live broadcasts; not 24/7.,https://www.ladanytv.hu/
 HU,RemenyTV,RemenyTV.hu,P3,additional_regional,https://remenytv.hu/,religious,needs_public_stream_research,Regional/public lead; live availability not assumed.,
 SK,GutaTV,GutaTV.sk,P3,additional_regional,http://www.gutatv.sk,general,needs_public_stream_research,Regional/public lead; live availability not assumed.,
-SK,Kysucka televizia,Kysuckatelevizia.sk,P3,additional_regional,https://www.kysuckatelevizia.sk/,general,needs_public_stream_research,Regional/public lead; live availability not assumed.,
-SK,Levicka televizia,Levickatelevizia.sk,P3,additional_regional,https://www.levickatelevizia.sk/,general,needs_public_stream_research,Regional/public lead; live availability not assumed.,
-SK,Sobranska Televizia,SobranskaTelevizia.sk,P3,additional_regional,https://sobrance.tv/,general,needs_public_stream_research,Regional/public lead; live availability not assumed.,
-SK,TV Komjatice,TVKomjatice.sk,P3,additional_regional,https://komjatice.sk/obec/institucie/kablova-televizia-komjatice-s-r-o/,general,needs_public_stream_research,Regional/public lead; live availability not assumed.,
-SK,TV Levoca,TVLevoca.sk,P3,additional_regional,http://tvlevoca.sk/,general,needs_public_stream_research,Regional/public lead; live availability not assumed.,
-SK,TV Moldava,TVMoldava.sk,P3,additional_regional,https://tvmoldava.sk/,general,needs_public_stream_research,Regional/public lead; live availability not assumed.,
+SK,Kysucka televizia,Kysuckatelevizia.sk,P3,additional_regional,https://www.kysuckatelevizia.sk/,general,official_site_reviewed,Official local television site describes 24-hour distribution; direct live manifest not verified.,https://www.kysuckatelevizia.sk/
+SK,Levicka televizia,Levickatelevizia.sk,P3,additional_regional,https://www.levickatelevizia.sk/,general,official_site_reviewed,Municipal 2024 report provides historical service information; current public live availability remains unverified.,https://www.levice.sk/download_file_f.php?id=2221898
+SK,Sobranska Televizia,SobranskaTelevizia.sk,P3,additional_regional,https://sobrance.tv/,general,hold_event_only_evidence,Official live page describes church service broadcasts; not evidence of the continuous station feed.,https://sobrance.tv/nazivo
+SK,TV Komjatice,TVKomjatice.sk,P3,additional_regional,https://komjatice.sk/obec/institucie/kablova-televizia-komjatice-s-r-o/,general,needs_identity_review,2026 regulator list includes Info kanál Komjatice; reconcile service identity before adding a feed.,https://rpms.sk/sites/default/files/2026-10/Autorizacie_vysielania-TV.pdf
+SK,TV Levoca,TVLevoca.sk,P3,additional_regional,http://tvlevoca.sk/,general,official_site_reviewed,Official site offers event broadcasts through social platforms; no continuous station manifest verified.,https://www.tvlevoca.sk/frames/hlavny.html
+SK,TV Moldava,TVMoldava.sk,P3,additional_regional,https://tvmoldava.sk/,general,official_site_reviewed,Official page confirms regional station and Antik distribution; no public direct feed verified.,https://tvmoldava.sk/o-tv/
 SK,TV Oravia,TVOravia.sk,P3,additional_regional,https://tvoravia.sk/,general,hold_live_broadcast_ended,Official site states live broadcasts ended; programme videos remain.,https://tvoravia.sk/relacie/
-SK,TV Vychod,TVVychod.sk,P3,additional_regional,https://www.tvvychod.sk/,,needs_public_stream_research,Regional/public lead; live availability not assumed.,
-CZ,DATEL,DATEL.cz,P3,additional_regional,https://www.dacice.cz/aplikace-media/dacicka-televize/,general,needs_public_stream_research,Regional/public lead; live availability not assumed.,
+SK,TV Vychod,TVVychod.sk,P3,additional_regional,https://www.tvvychod.sk/,,official_site_reviewed,Official video channel has live and recorded content; no continuous station source verified.,https://www.youtube.com/channel/UCNLPS_WSp44laYFqh7wC5zA
+CZ,DATEL,DATEL.cz,P3,additional_regional,https://www.dacice.cz/aplikace-media/dacicka-televize/,general,official_site_reviewed,Municipal Dačice television page provides weekly programme videos; continuous live TV not verified.,https://www.dacice.cz/aplikace-media/dacicka-televize/
 CZ,Hope Channel Ceska,HopeChannelCeska.cz,P3,additional_regional,https://www.hopetv.cz/,religious,needs_public_stream_research,Regional/public lead; live availability not assumed.,
 CZ,JHTV,JHTV.cz,P3,additional_regional,http://www.jhtv.cz,general,needs_public_stream_research,Regional/public lead; live availability not assumed.,
-CZ,Kuryr TV,KuryrTV.cz,P3,additional_regional,https://www.kuryr.tv/,general,needs_public_stream_research,Regional/public lead; live availability not assumed.,
-RO,Atlas TV,AtlasTV.ro,P3,additional_regional,https://vranceaatlastv.ro,general,needs_public_stream_research,Regional/public lead; live availability not assumed.,
+CZ,Kuryr TV,KuryrTV.cz,P3,additional_regional,https://www.kuryr.tv/,general,hold_renamed,Reported 2025 rebrand as Gimi TV; review current Gimi TV identity (https://www.tvgimi.cz/o-nas/) before changing any mappings.,https://www.mediaguru.cz/regionalni-gimi-tv-se-vraci-stavajici-kuryr-tv-se-prejmenuje
+RO,Atlas TV,AtlasTV.ro,P3,additional_regional,https://vranceaatlastv.ro,general,official_site_reviewed,Broadcaster video channel contains news uploads; no direct continuous public stream verified.,https://www.youtube.com/channel/UCrwPibJ4qjhB1cQmqEw0IOg
 RO,Dobrogea TV,DobrogeaTV.ro,P3,additional_regional,https://www.dobrogea.tv/livestream/dobrogeatv,general,official_site_reviewed,Official livestream page; direct stream not verified.,https://www.dobrogea.tv/livestream/dobrogeatv
-RO,Focus TV,FocusTV.ro,P3,additional_regional,https://focustv.ro/,general,needs_public_stream_research,Regional/public lead; live availability not assumed.,
+RO,Focus TV,FocusTV.ro,P3,additional_regional,https://focustv.ro/,general,official_site_reviewed,2026 regulator distribution documentation; not confirmation of a public continuous stream.,https://media.cna.ro/MODIFICARI_AVIZE_DIGI_ROMANIA_9aa97a1fe4.pdf
 RS,Agro TV,AgroTV.rs,P3,additional_regional,https://www.agrotv.net/,outdoor,needs_public_stream_research,Regional/public lead; live availability not assumed.,
 RS,Balkan Trip TV,BalkanTripTV.rs,P3,additional_regional,https://balkantrip.tv/,lifestyle;culture,needs_public_stream_research,Regional/public lead; live availability not assumed.,
 RS,Blic TV,BlicTV.rs,P3,additional_regional,https://www.ringier.rs/,entertainment,needs_public_stream_research,Regional/public lead; live availability not assumed.,
 RS,Balkan TV,BalkanTV.rs,P3,additional_regional,https://www.balkantv.rs/,news,needs_public_stream_research,Regional/public lead; live availability not assumed.,
-RS,Bloomberg Adria,BloombergAdria.rs,P3,additional_regional,https://bloombergadria.com/,business,needs_public_stream_research,Regional/public lead; live availability not assumed.,
+RS,Bloomberg Adria,BloombergAdria.rs,P3,additional_regional,https://bloombergadria.com/,business,official_site_reviewed,Official regional live player and schedule; direct manifest and exact language edition not verified.,https://beta.bloombergadria.com/live-stream
 AT,Dreischwestern TV,DreischwesternTV.at,P3,additional_regional,https://www.ewerke.at/3s-tv/,general,needs_public_stream_research,Regional/public lead; live availability not assumed.,
 AT,HT 1 Innviertel,HT1Innviertel.at,P3,additional_regional,https://www.ht1.at/,general,needs_public_stream_research,Regional/public lead; live availability not assumed.,
 AT,HiWay TV,HiWayTV.at,P3,additional_regional,http://www.hiway-tv.at/,general,needs_public_stream_research,Regional/public lead; live availability not assumed.,
-AT,Kanal3,Kanal3.at,P3,additional_regional,https://www.kanal3.tv/,general,needs_public_stream_research,Regional/public lead; live availability not assumed.,
-AT,KBTV,KBTV.at,P3,additional_regional,https://www.kbtv.at/,general,needs_public_stream_research,Regional/public lead; live availability not assumed.,
+AT,Kanal3,Kanal3.at,P3,additional_regional,https://www.kanal3.tv/,general,official_site_reviewed,Official distribution page lists Joyn and R9 programming; independent continuous public manifest not verified.,https://www.kanal3.tv/index.php?TT=&cid=6
+AT,KBTV,KBTV.at,P3,additional_regional,https://www.kbtv.at/,general,official_site_reviewed,Recent programme archive on official site; direct live manifest not verified.,https://www.kbtv.at/
