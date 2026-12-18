@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "researched_on": "2026-12-17",
+  "researched_on": "2026-12-18",
   "candidates": [
     {
       "country": "HU",
@@ -231,6 +231,205 @@
       "kind": "replacement",
       "source": "https://www.kukni.sk/index.php?id=lubovnianska-televizia&page=player",
       "official": "https://www.lms.sk/zive-vysielanie"
+    },
+    {
+      "country": "HU",
+      "channel": "Hír TV",
+      "id": "HirTV.hu@SD",
+      "url": "https://video11.videa.hu/static/live/8.3754346.2530409.1.0.1.1/index.m3u8",
+      "kind": "replacement",
+      "source": "https://github.com/iptv-org/iptv/blob/master/streams/hu.m3u",
+      "official": "https://hirtv.hu/"
+    },
+    {
+      "country": "SK",
+      "channel": "Kechnec TV",
+      "id": "KechnecTV.sk@SD",
+      "url": "http://88.212.7.14/live/test_kechnec_avc_25p/playlist.m3u8",
+      "kind": "new upstream candidate",
+      "source": "https://github.com/iptv-org/iptv/blob/master/streams/sk.m3u"
+    },
+    {
+      "country": "SK",
+      "channel": "VIA TV",
+      "id": "VIATV.sk@SD",
+      "url": "http://88.212.15.50/live/via_tv/index.m3u8",
+      "kind": "new upstream candidate",
+      "source": "https://github.com/iptv-org/iptv/blob/master/streams/sk.m3u"
+    },
+    {
+      "country": "RO",
+      "channel": "Antena 3 Suceava",
+      "id": "Antena3Suceava.ro@SD",
+      "url": "https://livestream.a3sv.ro/master.m3u8",
+      "kind": "new upstream candidate",
+      "source": "https://github.com/iptv-org/iptv/blob/master/streams/ro.m3u",
+      "official": "https://antena3suceava.ro/live/"
+    },
+    {
+      "country": "RO",
+      "channel": "Antena 3 Constanta",
+      "id": "Antena3Constanta.ro@SD",
+      "url": "https://streaming.eforie.city/memfs/7223115a-4f22-4e2c-86f5-354552acab7f.m3u8",
+      "kind": "new upstream candidate",
+      "source": "https://github.com/iptv-org/iptv/blob/master/streams/ro.m3u",
+      "official": "https://antena3constanta.ro/live/"
+    },
+    {
+      "country": "RO",
+      "channel": "Arges TV",
+      "id": "ArgesTV.ro@SD",
+      "url": "https://btutzctahuf0wjoq.cdn.streamingserver.io/hls/yjvam8hlp2g3u08z02tv0yz66rq3cy.m3u8",
+      "kind": "new upstream candidate",
+      "source": "https://github.com/iptv-org/iptv/blob/master/streams/ro.m3u",
+      "official": "https://argestv.ro/arges-tv-live/"
+    },
+    {
+      "country": "RO",
+      "channel": "AS TV",
+      "id": "ASTV.ro@SD",
+      "url": "https://s2.netstreaming.eu/astv.m3u8",
+      "kind": "new upstream candidate",
+      "source": "https://github.com/iptv-org/iptv/blob/master/streams/ro.m3u",
+      "official": "https://astv.ro/live/"
+    },
+    {
+      "country": "RO",
+      "channel": "Sens TV",
+      "id": "SensTV.ro@SD",
+      "url": "https://live.senstv.ro/live/senstv_1080p/chunklist.m3u8",
+      "kind": "replacement",
+      "source": "https://github.com/iptv-org/iptv/blob/master/streams/ro.m3u",
+      "official": "https://senstv.ro/live-senstv/"
+    },
+    {
+      "country": "RO",
+      "channel": "Sangeorz TV",
+      "id": "SangeorzTV.ro@SD",
+      "url": "https://live.sangeorztv.ro:8443/live/index.m3u8?cookieCheck=1",
+      "kind": "new upstream candidate",
+      "source": "https://github.com/iptv-org/iptv/blob/master/streams/ro.m3u",
+      "official": "https://sangeorztv.ro/"
+    },
+    {
+      "country": "RO",
+      "channel": "TV Arad",
+      "id": "TVArad.ro@SD",
+      "url": "https://live.djemba.ro/memfs/1b01c281-126d-4787-9d51-9e06c96bb9f9.m3u8",
+      "kind": "new upstream candidate",
+      "source": "https://github.com/iptv-org/iptv/blob/master/streams/ro.m3u",
+      "official": "https://tvarad.ro/live"
+    },
+    {
+      "country": "RO",
+      "channel": "RepublikaNews TV",
+      "id": "RepublikaNewsTV.ro@SD",
+      "url": "https://v1.mediastreaming.ro/stream/hls/ploiestitv.m3u8",
+      "kind": "new upstream candidate",
+      "source": "https://github.com/iptv-org/iptv/blob/master/streams/ro.m3u",
+      "official": "https://rntv.ro/"
+    },
+    {
+      "country": "RO",
+      "channel": "Tequila Music TV",
+      "id": "TequilaMusicTV.ro@SD",
+      "url": "https://stream.tequilamusic.net/hls/tequila_tv.m3u8",
+      "kind": "new upstream candidate",
+      "source": "https://github.com/iptv-org/iptv/blob/master/streams/ro.m3u"
+    },
+    {
+      "country": "RO",
+      "channel": "TVR International",
+      "id": "TVRInternational.ro@SD",
+      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tvr_international/live.livx/playlist.m3u8",
+      "kind": "backup",
+      "source": "https://github.com/iptv-org/iptv/blob/master/streams/ro.m3u",
+      "official": "https://tvrplus.ro/live/tvr-international"
+    },
+    {
+      "country": "RS",
+      "channel": "Kurir TV",
+      "id": "KurirTV.rs@SD",
+      "url": "https://static.am.mediaoutcast.com/storage/nQJnjJkO/nQJnjJkO/stream/O68x4o8g/720p/720p.m3u8",
+      "kind": "replacement",
+      "source": "https://github.com/iptv-org/iptv/blob/master/streams/rs.m3u",
+      "official": "https://www.kurir.rs/tv"
+    },
+    {
+      "country": "RS",
+      "channel": "KTV",
+      "id": "KTV.rs@SD",
+      "url": "https://ktvuzivo.rs/memfs/aa5f6ceb-b0e8-46a1-becf-348613489702.m3u8",
+      "kind": "new upstream candidate",
+      "source": "https://github.com/iptv-org/iptv/blob/master/streams/rs.m3u",
+      "official": "https://ktvuzivo.rs/"
+    },
+    {
+      "country": "RS",
+      "channel": "TV Kragujevac",
+      "id": "TVKragujevac.rs@SD",
+      "url": "https://edge-rs-03.maksnet.tv/rtvkg/uzivo/playlist.m3u8",
+      "kind": "replacement",
+      "source": "https://github.com/iptv-org/iptv/blob/master/streams/rs.m3u"
+    },
+    {
+      "country": "RS",
+      "channel": "TV Pirot",
+      "id": "TVPirot.rs@SD",
+      "url": "https://edge-rs-01.maksnet.tv/tvpirot/uzivo/playlist.m3u8",
+      "kind": "replacement",
+      "source": "https://github.com/iptv-org/iptv/blob/master/streams/rs.m3u"
+    },
+    {
+      "country": "RS",
+      "channel": "SOS Kanal Plus",
+      "id": "SOSKanalPlus.rs@SD",
+      "url": "https://edge-rs-04.maksnet.tv/soskanalplus/soskanalplus.stream/playlist.m3u8",
+      "kind": "replacement",
+      "source": "https://github.com/iptv-org/iptv/blob/master/streams/rs.m3u",
+      "official": "https://soskanal.net/"
+    },
+    {
+      "country": "RS",
+      "channel": "Belle Amie",
+      "id": "BelleAmie.rs@SD",
+      "url": "http://93.86.254.37:52935/live/web/playlist.m3u8",
+      "kind": "new upstream candidate",
+      "source": "https://github.com/iptv-org/iptv/blob/master/streams/rs.m3u",
+      "official": "https://belami.rs/tv-radio-uzivo/"
+    },
+    {
+      "country": "RS",
+      "channel": "TV AS",
+      "id": "TVAS.rs@SD",
+      "url": "https://stream.toobimedia.org/public/assabac.m3u8",
+      "kind": "new upstream candidate",
+      "source": "https://github.com/iptv-org/iptv/blob/master/streams/rs.m3u"
+    },
+    {
+      "country": "RO",
+      "channel": "Magic TV",
+      "id": "MagicTV.ro@SD",
+      "url": "https://tv.broadcasting.ro/memfs/925f90db-5c88-4190-a53d-5163cdffe6f4.m3u8",
+      "kind": "replacement",
+      "source": "https://github.com/iptv-org/iptv/issues/11724"
+    },
+    {
+      "country": "RO",
+      "channel": "Rock TV",
+      "id": "RockTV.ro@SD",
+      "url": "https://tv.broadcasting.ro/memfs/85c83a80-4f71-4f2d-a8d6-43f676896bcb.m3u8",
+      "kind": "replacement",
+      "source": "https://github.com/iptv-org/iptv/issues/11123"
+    },
+    {
+      "country": "AT",
+      "channel": "KURIER TV",
+      "id": "",
+      "url": "https://schautv.mdn.ors.at/out/u/schautv-nodrm_3.m3u8",
+      "kind": "replacement",
+      "source": "https://www.vlc-forum.de/thread/2447-wiedergabeliste-f%C3%BCr-deutschsprachige-tv-streams/?postID=13602",
+      "official": "https://kurier.tv/livestream"
     }
   ]
 }
