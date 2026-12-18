@@ -5,7 +5,7 @@
 https://live1ag.antenaplay.ro/live_a1ro/live_a1ro.m3u8
 
 # Antena 3 CNN — AntenaPlay direct free HLS
-#EXTINF:-1 tvg-id="Antena3CNN.ro" tvg-name="Antena 3 CNN" group-title="News",Antena 3 CNN
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/82/Antena_3_CNN_2022_v1.png/revision/latest/scale-to-width-down/512" tvg-id="Antena3CNN.ro" tvg-name="Antena 3 CNN" group-title="News",Antena 3 CNN
 https://live3vox.antenaplay.ro/a3free/a3free.m3u8
 
 # România TV — broadcaster-domain HLS candidate
@@ -46,12 +46,12 @@ http://89.238.207.219:1935/live/radio-timisoara/playlist.m3u8
 
 # lower-quality replacement: https://github.com/hmlendea/iptv-playlist/blob/master/ro.m3u
 # Broadcaster: https://www.kanald.ro/live.html
-#EXTINF:-1 tvg-id="KanalD.ro@SD" tvg-name="Kanal D" group-title="General",Kanal D
+#EXTINF:-1 tvg-logo="https://i.imgur.com/15ILp0P.png" tvg-id="KanalD.ro@SD" tvg-name="Kanal D" group-title="General",Kanal D
 https://stream1.kanald.ro/iphone/knd-live_low/index.m3u8
 
 # lower-quality replacement: https://github.com/DanyAlma/romania-tv/blob/main/romania.m3u
 # Broadcaster: https://kanald2.ro/live/
-#EXTINF:-1 tvg-id="KanalD2.ro@SD" tvg-name="Kanal D2" group-title="General",Kanal D2
+#EXTINF:-1 tvg-logo="https://i.imgur.com/0SMSIm9.png" tvg-id="KanalD2.ro@SD" tvg-name="Kanal D2" group-title="General",Kanal D2
 https://stream2.kanald.ro/iphone/knd2-live_low/index.m3u8
 
 # RECOVERY RESEARCH 2026-12-18 — untested replacement URLs, owner verification required.

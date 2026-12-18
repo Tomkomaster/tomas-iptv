@@ -28,11 +28,11 @@ https://live.cdn.joj.sk/live/andromeda/wau-1080.m3u8
 https://live.cdn.joj.sk/live/andromeda/joj_news-1080.m3u8
 
 # TV Nitrička — Nitra local television; direct Antik HLS candidate
-#EXTINF:-1 tvg-id="TVNitricka.sk" tvg-name="TV Nitrička",TV Nitrička
+#EXTINF:-1 tvg-logo="https://i.imgur.com/iwWyG1A.png" tvg-id="TVNitricka.sk" tvg-name="TV Nitrička",TV Nitrička
 https://dash4.antik.sk/live/test_nitricka/playlist.m3u8
 
 # TV Mistral — Michalovce local television; direct Antik HLS candidate
-#EXTINF:-1 tvg-id="TVMistral.sk" tvg-name="TV Mistral",TV Mistral
+#EXTINF:-1 tvg-logo="https://i.imgur.com/IOJ6rcb.jpeg" tvg-id="TVMistral.sk" tvg-name="TV Mistral",TV Mistral
 https://dash3.antik.sk/live/test_mistral_atktv/playlist.m3u8
 
 # TV Vita — Slovak culture / regional channel; direct Antik HLS candidate
@@ -40,11 +40,11 @@ https://dash3.antik.sk/live/test_mistral_atktv/playlist.m3u8
 https://dash3.antik.sk/live/test_vita/playlist.m3u8
 
 # Západoslovenská TV (ZSTV) — regional television; direct Antik HLS candidate
-#EXTINF:-1 tvg-id="ZapadoslovenskaTV.sk" tvg-name="Západoslovenská TV",Západoslovenská TV
+#EXTINF:-1 tvg-logo="https://i.imgur.com/D72Y1IB.png" tvg-id="ZapadoslovenskaTV.sk" tvg-name="Západoslovenská TV",Západoslovenská TV
 https://dash2.antik.sk/live/test_zapadoslovenska/playlist.m3u8
 
 # TV9 — Slovak regional/news channel; experimental direct Antik HLS candidate
-#EXTINF:-1 tvg-name="TV9",TV9
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Sco4x8t.png" tvg-id="TV9.sk@SD" tvg-name="TV9",TV9
 https://dash4.antik.sk/live/test_tv9/playlist.m3u8
 
 # DSTV — Dunajskostredská mestská televízia; Slovak/Hungarian local TV; experimental direct HLS candidate from older source
@@ -60,7 +60,7 @@ http://s1.media-planet.sk:80/live/pezinok/BratuMarian.m3u8
 https://stream1.neting.sk/lms/ltv/chunklist_w827147849.m3u8
 
 # TV DOKTOR — Slovak health/information television; direct broadcaster HLS
-#EXTINF:-1 tvg-name="TV DOKTOR",TV DOKTOR
+#EXTINF:-1 tvg-logo="https://i.imgur.com/2FZkGHx.jpeg" tvg-id="TVDoktor.sk@SD" tvg-name="TV DOKTOR",TV DOKTOR
 https://live.tvdoktor.sk/high/index.m3u8
 
 # TV7 Prešov — Prešov regional television; direct Panaccess HLS candidate
@@ -68,11 +68,11 @@ https://live.tvdoktor.sk/high/index.m3u8
 https://cdnsk003.panaccess.com/local/TV7/playlist.m3u8
 
 # TV Reduta — Spišská Nová Ves local television; direct Panaccess HLS candidate
-#EXTINF:-1 tvg-name="TV Reduta",TV Reduta
+#EXTINF:-1 tvg-logo="https://i.imgur.com/smizIrT.png" tvg-id="TVReduta.sk@SD" tvg-name="TV Reduta",TV Reduta
 https://cdnsk003.panaccess.com/local/TV_SNV_REDUTA/index.m3u8
 
 # TV Hronka — Banská Bystrica / central Slovakia regional TV; current direct stream linked by broadcaster
-#EXTINF:-1 tvg-name="TV Hronka",TV Hronka
+#EXTINF:-1 tvg-logo="https://i.imgur.com/L9ODaLp.png" tvg-id="TVHronka.sk@SD" tvg-name="TV Hronka",TV Hronka
 https://public.live.rebit.tv/live/a2ae9668-d37e-442d-ae98-070cb5d607a7/main.m3u8
 
 # Bardejovská TV — Bardejov local television; active broadcaster; experimental legacy Media-Planet HLS
@@ -158,7 +158,7 @@ http://88.212.15.19/live/test_lala_25p/playlist.m3u8
 #EXTINF:-1 tvg-name="Folklorika TV",Folklorika TV
 http://88.212.15.19/live/test_folklorika_atktv/playlist.m3u8
 
-#EXTINF:-1 tvg-name="PARK TV",PARK TV
+#EXTINF:-1 tvg-logo="https://i.imgur.com/N6CSgzA.png" tvg-id="ParkTV.sk@SD" tvg-name="PARK TV",PARK TV
 https://dash2.antik.sk/live/test_park_tv/playlist.m3u8
 
 #EXTINF:-1 tvg-name="Fashion TV Czech & Slovak",Fashion TV Czech & Slovak
@@ -198,7 +198,7 @@ http://budapest-cache-1.antik.sk/live/test_pianko/playlist.m3u8
 
 # Bardejovská TV — Kabelko HTTPS alternative
 # Identity of former "BTV HD ALT" resolved
-#EXTINF:-1 tvg-id="BTV.sk" tvg-name="Bardejovská TV" tvg-country="SK" tvg-language="Slovak" group-title="General",Bardejovská TV
+#EXTINF:-1 tvg-logo="https://i.imgur.com/5CZ6HHn.png" tvg-id="BTV.sk" tvg-name="Bardejovská TV" tvg-country="SK" tvg-language="Slovak" group-title="General",Bardejovská TV
 https://fs3.kabelko.sk/9011/index.m3u8?token=btv
 
 # JOJ Šport 2 — Antik direct candidate
@@ -227,7 +227,7 @@ http://46.36.41.106:8888/rebit/8.m3u8
 
 # RVTV — Rožňavská televízia
 # Current regional channel; Antik HLS candidate
-#EXTINF:-1 tvg-name="RVTV" tvg-country="SK" tvg-language="Slovak" group-title="General",RVTV
+#EXTINF:-1 tvg-logo="https://i.imgur.com/r9PYEpi.png" tvg-id="RVTV.sk@SD" tvg-name="RVTV" tvg-country="SK" tvg-language="Slovak" group-title="General",RVTV
 https://dash2.antik.sk/live/test_roznava/playlist.m3u8
 
 # Miestna TV Trebišov
@@ -237,7 +237,7 @@ https://dash3.antik.sk/live/test_trebisov/playlist.m3u8
 
 # HNTV — Humenská televízia
 # Current Antik regional channel
-#EXTINF:-1 tvg-name="HNTV" tvg-country="SK" tvg-language="Slovak" group-title="General",HNTV
+#EXTINF:-1 tvg-logo="https://i.imgur.com/nh48tbD.png" tvg-id="HNTV.sk@SD" tvg-name="HNTV" tvg-country="SK" tvg-language="Slovak" group-title="General",HNTV
 https://dash3.antik.sk/live/test_hntv/playlist.m3u8
 
 # Moldava TV — Moldava nad Bodvou
@@ -247,22 +247,22 @@ https://dash2.antik.sk/live/test_moldava/playlist.m3u8
 
 # ATV Žiar — Žiar nad Hronom
 # Current regional channel; Antik HLS candidate
-#EXTINF:-1 tvg-name="ATV Žiar" tvg-country="SK" tvg-language="Slovak" group-title="General",ATV Žiar
+#EXTINF:-1 tvg-logo="https://i.imgur.com/PfYs2Ep.png" tvg-id="ATVZiar.sk@SD" tvg-name="ATV Žiar" tvg-country="SK" tvg-language="Slovak" group-title="General",ATV Žiar
 https://dash3.antik.sk/live/test_atv_ziar/playlist.m3u8
 
 # Mestská Televízia Partizánske
 # Current Antik regional channel
-#EXTINF:-1 tvg-name="Mestská Televízia Partizánske" tvg-country="SK" tvg-language="Slovak" group-title="General",Mestská Televízia Partizánske
+#EXTINF:-1 tvg-logo="https://i.imgur.com/wYxlcgl.png" tvg-id="MestskateleviziaPartizanske.sk@SD" tvg-name="Mestská Televízia Partizánske" tvg-country="SK" tvg-language="Slovak" group-title="General",Mestská Televízia Partizánske
 https://dash2.antik.sk/live/test_partizanske/playlist.m3u8
 
 # TV Bratislava — Antik HTTPS alternative
 # Current extras uses old 88.212.15.9 HTTP candidate
-#EXTINF:-1 tvg-id="TVBratislava.sk" tvg-name="TV Bratislava" tvg-country="SK" tvg-language="Slovak" group-title="General",TV Bratislava
+#EXTINF:-1 tvg-logo="https://i.imgur.com/sQvMpo6.png" tvg-id="TVBratislava.sk" tvg-name="TV Bratislava" tvg-country="SK" tvg-language="Slovak" group-title="General",TV Bratislava
 https://dash2.antik.sk/live/test_batv/playlist.m3u8
 
 # TV Reduta — Antik HTTPS alternative
 # Current extras uses Panaccess candidate
-#EXTINF:-1 tvg-name="TV Reduta" tvg-country="SK" tvg-language="Slovak" group-title="General",TV Reduta
+#EXTINF:-1 tvg-logo="https://i.imgur.com/smizIrT.png" tvg-id="TVReduta.sk@SD" tvg-name="TV Reduta" tvg-country="SK" tvg-language="Slovak" group-title="General",TV Reduta
 https://dash3.antik.sk/live/tv_reduta/playlist.m3u8
 
 # Mestská TV Košice — Antik HTTPS alternative
@@ -272,12 +272,12 @@ https://dash2.antik.sk/live/test_mtv_kosice/playlist.m3u8
 
 # TV Zemplín — Antik HTTPS alternative
 # Current extras uses old Rebit HTTP candidate
-#EXTINF:-1 tvg-name="Televízia ZEMPLÍN" tvg-country="SK" tvg-language="Slovak" group-title="General",Televízia ZEMPLÍN
+#EXTINF:-1 tvg-logo="https://i.imgur.com/pWLs7YI.png" tvg-id="TeleviziaZemplin.sk@SD" tvg-name="Televízia ZEMPLÍN" tvg-country="SK" tvg-language="Slovak" group-title="General",Televízia ZEMPLÍN
 https://dash2.antik.sk/live/test_zemplin/playlist.m3u8
 
 # Mestská televízia Trnava — Antik HTTPS alternative
 # Current extras uses old 213.81.x.x candidate
-#EXTINF:-1 tvg-name="Mestská televízia Trnava" tvg-country="SK" tvg-language="Slovak" group-title="General",Mestská televízia Trnava
+#EXTINF:-1 tvg-logo="https://i.imgur.com/FF9iBCO.png" tvg-id="MestskateleviziaTrnava.sk@SD" tvg-name="Mestská televízia Trnava" tvg-country="SK" tvg-language="Slovak" group-title="General",Mestská televízia Trnava
 https://dash3.antik.sk/live/test_trnava/playlist.m3u8
 
 # JOJ Family — JOJ Group
@@ -320,7 +320,7 @@ https://live.cdn.joj.sk/live/andromeda/nrsr/live.m3u8
 
 # TV Bratislava — Panaccess HTTPS
 # Alternative to old IP and Antik candidates
-#EXTINF:-1 tvg-id="TVBratislava.sk" tvg-name="TV Bratislava" tvg-country="SK" tvg-language="Slovak" group-title="General",TV Bratislava
+#EXTINF:-1 tvg-logo="https://i.imgur.com/sQvMpo6.png" tvg-id="TVBratislava.sk" tvg-name="TV Bratislava" tvg-country="SK" tvg-language="Slovak" group-title="General",TV Bratislava
 https://cdnsk003.panaccess.com/local/Bratislava/index.m3u8
 
 # TV Sen — Panaccess HTTPS alternative
@@ -330,7 +330,7 @@ https://cdnsk003.panaccess.com/local/TV_SEN_DC/index.m3u8
 
 # TV Turiec — Panaccess HTTPS
 # Alternative to existing Rebit feed
-#EXTINF:-1 tvg-name="Televízia Turiec" tvg-country="SK" tvg-language="Slovak" group-title="General",Televízia Turiec
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ZqyL2kE.png" tvg-id="TeleviziaTuriec.sk@SD" tvg-name="Televízia Turiec" tvg-country="SK" tvg-language="Slovak" group-title="General",Televízia Turiec
 https://cdnsk003.panaccess.com/local/Turiec/index.m3u8
 
 # Západoslovenská TV — broadcaster-domain candidate
@@ -393,7 +393,7 @@ https://videostudioris.sk/hls/tvm.m3u8
 
 # TV Nové Zámky — newer HTTPS LZNET feed
 # Alternative to IPTV-org's old Media-Planet HTTP stream
-#EXTINF:-1 tvg-id="NZTV.sk" tvg-name="TV Nové Zámky" tvg-country="SK" tvg-language="Slovak" group-title="General",TV Nové Zámky
+#EXTINF:-1 tvg-logo="https://i.imgur.com/jGZlnzT.png" tvg-id="NZTV.sk" tvg-name="TV Nové Zámky" tvg-country="SK" tvg-language="Slovak" group-title="General",TV Nové Zámky
 https://livestream.lznet.work/hls/nztv-playout/index.m3u8
 
 # TV Sen — newer HTTPS Video Studio RIS feed
@@ -444,7 +444,7 @@ https://sktv.mxnticek.eu/new/stream.php?ch=JOJ
 https://sktv.mxnticek.eu/new/stream.php?ch=JOJ%2024
 
 # TA3 — mxnticek resolver candidate
-#EXTINF:-1 tvg-id="TA3.sk" tvg-name="TA3" group-title="News",TA3
+#EXTINF:-1 tvg-logo="https://i.imgur.com/DFeWp93.png" tvg-id="TA3.sk" tvg-name="TA3" group-title="News",TA3
 https://sktv.mxnticek.eu/new/stream.php?ch=TA3
 
 # TV JOJ — direct JOJ IPTV candidate
@@ -650,15 +650,15 @@ http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport3/live_fullhd?o
 
 # 2026-12-17 recovery research — new untested official backup, preserve current verified Rebit feed.
 # Official direct link: https://www.tvhronka.sk/live/
-#EXTINF:-1 tvg-name="TV Hronka" group-title="Regional",TV Hronka [TEST] [Panaccess]
+#EXTINF:-1 tvg-logo="https://i.imgur.com/L9ODaLp.png" tvg-id="TVHronka.sk@SD" tvg-name="TV Hronka" group-title="Regional",TV Hronka [TEST] [Panaccess]
 https://cdnsk003.panaccess.com/local/Hronka/index.m3u8
 
 # Current source element from public player: https://www.kukni.sk/index.php?id=kezmarska-televizia&page=player
 # Untested replacement; retain past rejection of exact legacy URLs.
-#EXTINF:-1 tvg-name="KTV Kežmarská televízia" group-title="Regional",KTV Kežmarská televízia [TEST] [Kukni]
+#EXTINF:-1 tvg-logo="https://i.imgur.com/KKctME8.jpeg" tvg-id="Kezmarskatelevizia.sk@SD" tvg-name="KTV Kežmarská televízia" group-title="Regional",KTV Kežmarská televízia [TEST] [Kukni]
 https://live.kukni.sk:8181/memfs/014dddc5-fe47-4b65-b106-947696cce305.m3u8
 
 # Current source element from public player: https://www.kukni.sk/index.php?id=lubovnianska-televizia&page=player
 # Untested replacement; retain past rejection of exact legacy URLs.
-#EXTINF:-1 tvg-id="LubovnianskaTV.sk" tvg-name="Ľubovnianska televízia" group-title="Regional",Ľubovnianska televízia [TEST] [Kukni]
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ZgHIdGn.jpg" tvg-id="LubovnianskaTV.sk" tvg-name="Ľubovnianska televízia" group-title="Regional",Ľubovnianska televízia [TEST] [Kukni]
 https://live.kukni.sk:8181/memfs/e65c8f8a-2eed-4219-99d7-46a6bc915e3c.m3u8

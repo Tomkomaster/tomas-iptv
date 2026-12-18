@@ -1,0 +1,57 @@
+country,channel,tvg_id,url,logo,source_file
+HU,Nyíregyházi Televízió,NYTV.hu,https://nytvlive.hu:443/nytv/playlist.m3u8,https://i.imgur.com/LUKbF3N.png,extras/hu.m3u
+HU,Halom TV,HalomTV.hu,http://212.92.13.108:8080/live/livestream1.m3u8,https://i.imgur.com/x8shi7l.png,extras/hu.m3u
+HU,Lóverseny közvetítés,Loversenykozvetites.hu@SD,https://cloudfront41.lexanetwork.com:1344/xrelay/loverseny2.sdp/playlist.m3u8,https://i.imgur.com/IGajR6G.png,extras/hu.m3u
+HU,Debrecen Televízió,DTV.hu,https://cloudfront44.lexanetwork.com:1344/relay44_1/livestream002.sdp/playlist.m3u8,https://i.imgur.com/YSpqmSO.png,extras/hu.m3u
+HU,Cegléd Városi TV,CeglediVarosiTelevizio.hu,https://cloudfront44.lexanetwork.com:1344/relay01/HDE031.sdp/playlist.m3u8,https://i.imgur.com/lspAteX.png,extras/hu.m3u
+HU,TV13,TV13.hu,https://tv13.medialivecdn.hu:443/tv13/3e4c201d9e403330d294e24760e49164.sdp/playlist.m3u8,https://i.imgur.com/DxBDXYD.png,extras/hu.m3u
+HU,Ózdi Városi TV [HTTPS alternate],OzdiVarosiTV.hu,https://stream.nmih.hu:7982/live.m3u8,https://i.imgur.com/t0Aq3UD.png,extras/hu.m3u
+HU,TV Panon,TVPanon.rs,https://stream2.nmih.hu:4102/live.m3u8,https://i.imgur.com/9ZKA4Gx.png,extras/hu.m3u
+HU,TVR Targu-Mures,TVRTarguMures.ro@SD,https://tvr-tgmures.lg.mncdn.com/tvrtgmures/smil:tvrtgmures.smil/playlist.m3u8,https://i.imgur.com/9Hptdqj.png,extras/hu.m3u
+HU,TVR Cluj,TVRCluj.ro@SD,https://tvr-cluj.lg.mncdn.com/tvrcluj/smil:tvrcluj.smil/playlist.m3u8,https://i.imgur.com/RkDra93.png,extras/hu.m3u
+HU,TVR Timisoara,TVRTimisoara.ro@SD,https://tvr-timisoara.lg.mncdn.com/tvrtimisoara/smil:tvrtimisoara.smil/playlist.m3u8,https://i.imgur.com/0x6Edei.png,extras/hu.m3u
+HU,Gran TV Feed 2,GranTV.hu,https://grantv.medialivecdn.hu:443/gran/51328567842cc1ba78b4b851ee9c46b4.sdp/playlist.m3u8,https://i.ibb.co/qJN7Qh2/gran-kicsi.png,extras/hu.m3u
+HU,Mór VTV,VTVMor.hu,https://cloudfront44.lexanetwork.com:1344/relay01/HDE041.sdp/playlist.m3u8,https://i.imgur.com/x8jstsh.png,extras/hu.m3u
+HU,Jászsági Térségi TV Feed 2,JaszsagiTersegiTV.hu,https://cloudfront41.lexanetwork.com:1344/relay41_1/livestream001.sdp/playlist.m3u8,https://i.imgur.com/bsDN0lH.png,extras/hu.m3u
+HU,Kapos TV,KaposTV.hu,https://cloudfront44.lexanetwork.com:1344/relay01/broadcast004.sdp/playlist.m3u8,https://i.imgur.com/ZMrj2C5.png,extras/hu.m3u
+HU,Fehérvár TV,FehervarTV.hu@SD,https://cloudfront44.lexanetwork.com:1344/relay44_1/HDE046.sdp/playlist.m3u8,https://www.fehervartv.hu/css/img/icon-1-2.png,extras/hu.m3u
+HU,Liceum TV,LiceumTV.hu@SD,https://stream.uni-eszterhazy.hu/live.m3u8,https://i.imgur.com/Hf122ZD.png,extras/hu.m3u
+HU,EWTN/Bonum TV,EWTNBonumTV.hu@SD,https://hls.iptvservice.eu/hls/ewtn-hd.m3u8,https://i.imgur.com/LdsRz2E.png,extras/hu.m3u
+HU,TV Eger,TVEger.hu@SD,https://stream.tveger.hu:8012/live.m3u8,https://i.imgur.com/GUVW073.png,extras/hu.m3u
+SK,TV Nitricka,TVNitricka.sk,https://dash4.antik.sk/live/test_nitricka/playlist.m3u8,https://i.imgur.com/iwWyG1A.png,extras/sk.m3u
+SK,TV Mistral,TVMistral.sk,https://dash3.antik.sk/live/test_mistral_atktv/playlist.m3u8,https://i.imgur.com/IOJ6rcb.jpeg,extras/sk.m3u
+SK,Západoslovenská TV,ZapadoslovenskaTV.sk,https://dash2.antik.sk/live/test_zapadoslovenska/playlist.m3u8,https://i.imgur.com/D72Y1IB.png,extras/sk.m3u
+SK,TV9,TV9.sk@SD,https://dash4.antik.sk/live/test_tv9/playlist.m3u8,https://i.imgur.com/Sco4x8t.png,extras/sk.m3u
+SK,TV DOKTOR,TVDoktor.sk@SD,https://live.tvdoktor.sk/high/index.m3u8,https://i.imgur.com/2FZkGHx.jpeg,extras/sk.m3u
+SK,TV Reduta,TVReduta.sk@SD,https://cdnsk003.panaccess.com/local/TV_SNV_REDUTA/index.m3u8,https://i.imgur.com/smizIrT.png,extras/sk.m3u
+SK,TV Hronka,TVHronka.sk@SD,https://public.live.rebit.tv/live/a2ae9668-d37e-442d-ae98-070cb5d607a7/main.m3u8,https://i.imgur.com/L9ODaLp.png,extras/sk.m3u
+SK,PARK TV,ParkTV.sk@SD,https://dash2.antik.sk/live/test_park_tv/playlist.m3u8,https://i.imgur.com/N6CSgzA.png,extras/sk.m3u
+SK,Bardejovská TV,BTV.sk,https://fs3.kabelko.sk/9011/index.m3u8?token=btv,https://i.imgur.com/5CZ6HHn.png,extras/sk.m3u
+SK,RVTV,RVTV.sk@SD,https://dash2.antik.sk/live/test_roznava/playlist.m3u8,https://i.imgur.com/r9PYEpi.png,extras/sk.m3u
+SK,HNTV,HNTV.sk@SD,https://dash3.antik.sk/live/test_hntv/playlist.m3u8,https://i.imgur.com/nh48tbD.png,extras/sk.m3u
+SK,ATV Žiar,ATVZiar.sk@SD,https://dash3.antik.sk/live/test_atv_ziar/playlist.m3u8,https://i.imgur.com/PfYs2Ep.png,extras/sk.m3u
+SK,Mestská Televízia Partizánske,MestskateleviziaPartizanske.sk@SD,https://dash2.antik.sk/live/test_partizanske/playlist.m3u8,https://i.imgur.com/wYxlcgl.png,extras/sk.m3u
+SK,TV Bratislava,TVBratislava.sk,https://dash2.antik.sk/live/test_batv/playlist.m3u8,https://i.imgur.com/sQvMpo6.png,extras/sk.m3u
+SK,TV Reduta,TVReduta.sk@SD,https://dash3.antik.sk/live/tv_reduta/playlist.m3u8,https://i.imgur.com/smizIrT.png,extras/sk.m3u
+SK,Televízia ZEMPLÍN,TeleviziaZemplin.sk@SD,https://dash2.antik.sk/live/test_zemplin/playlist.m3u8,https://i.imgur.com/pWLs7YI.png,extras/sk.m3u
+SK,Mestská televízia Trnava,MestskateleviziaTrnava.sk@SD,https://dash3.antik.sk/live/test_trnava/playlist.m3u8,https://i.imgur.com/FF9iBCO.png,extras/sk.m3u
+SK,TV Bratislava,TVBratislava.sk,https://cdnsk003.panaccess.com/local/Bratislava/index.m3u8,https://i.imgur.com/sQvMpo6.png,extras/sk.m3u
+SK,Televízia Turiec,TeleviziaTuriec.sk@SD,https://cdnsk003.panaccess.com/local/Turiec/index.m3u8,https://i.imgur.com/ZqyL2kE.png,extras/sk.m3u
+SK,TV Nové Zámky,NZTV.sk,https://livestream.lznet.work/hls/nztv-playout/index.m3u8,https://i.imgur.com/jGZlnzT.png,extras/sk.m3u
+SK,TA3 Feed 2,TA3.sk,https://sktv.mxnticek.eu/new/stream.php?ch=TA3,https://i.imgur.com/DFeWp93.png,extras/sk.m3u
+SK,TV Hronka,TVHronka.sk@SD,https://cdnsk003.panaccess.com/local/Hronka/index.m3u8,https://i.imgur.com/L9ODaLp.png,extras/sk.m3u
+SK,KTV Kežmarská televízia,Kezmarskatelevizia.sk@SD,https://live.kukni.sk:8181/memfs/014dddc5-fe47-4b65-b106-947696cce305.m3u8,https://i.imgur.com/KKctME8.jpeg,extras/sk.m3u
+SK,Ľubovnianska televízia,LubovnianskaTV.sk,https://live.kukni.sk:8181/memfs/e65c8f8a-2eed-4219-99d7-46a6bc915e3c.m3u8,https://i.imgur.com/ZgHIdGn.jpg,extras/sk.m3u
+CZ,A11,A11.cz@SD,https://dash2.antik.sk/live/test_regionalni_tv/playlist.m3u8,https://static.wikia.nocookie.net/logopedia/images/9/9e/A11_CZ.svg/revision/latest/scale-to-width-down/512,extras/cz.m3u
+CZ,REBEL,Rebel.cz@SD,https://dash3.antik.sk/live/test_rebel/playlist.m3u8,https://i.imgur.com/KMltQ5N.png,extras/cz.m3u
+CZ,RELAX,Relax.cz@SD,https://dash2.antik.sk/live/test_relax/playlist.m3u8,https://i.imgur.com/LPLTdd9.png,extras/cz.m3u
+CZ,Krušná TV,KrusnaTV.cz@SD,https://kamery2.wolfnet.cz/krusna.m3u8,https://i.imgur.com/BNdn8C4.png,extras/cz.m3u
+CZ,Óčko,Ocko.cz,https://ocko-live.ssl.cdn.cra.cz/channels/ocko/playlist.m3u8,https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/%C3%93%C4%8Dko_logo_2012.png/960px-%C3%93%C4%8Dko_logo_2012.png,extras/cz.m3u
+CZ,Óčko Expres,OckoExpres.cz,https://ocko-live.ssl.cdn.cra.cz/channels/ocko_expres/playlist.m3u8,https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/%C3%93%C4%8Dko_Expres_logo.png/960px-%C3%93%C4%8Dko_Expres_logo.png,extras/cz.m3u
+CZ,Praha TV,PrahaTV.cz,https://1977134029.rsc.cdn77.org/1977134029/index.m3u8,https://i.imgur.com/L5ju77d.png,extras/cz.m3u
+RO,Antena 3 CNN,Antena3CNN.ro,https://live3vox.antenaplay.ro/a3free/a3free.m3u8,https://static.wikia.nocookie.net/logopedia/images/8/82/Antena_3_CNN_2022_v1.png/revision/latest/scale-to-width-down/512,extras/ro.m3u
+RO,Kanal D,KanalD.ro@SD,https://stream1.kanald.ro/iphone/knd-live_low/index.m3u8,https://i.imgur.com/15ILp0P.png,extras/ro.m3u
+RO,Kanal D2,KanalD2.ro@SD,https://stream2.kanald.ro/iphone/knd2-live_low/index.m3u8,https://i.imgur.com/0SMSIm9.png,extras/ro.m3u
+AT,TV 1 Oberösterreich,TV1Oberosterreich.at,https://streaming10.huberwebmedia.at/LiveApp/streams/238985177034727564068269_adaptive.m3u8,https://i.imgur.com/KbMkEIn.png,extras/at.m3u
+AT,oe24.TV,oe24TV.at,https://oe24.mdn.ors.at/live/eds/oe24tv_hd/hls_nodrm/oe24tv_hd-nodrm.m3u8,https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Oe24TV_Logo_2016.svg/960px-Oe24TV_Logo_2016.svg.png,extras/at.m3u
+AT,krone.tv,kronetv.at,https://kronetv.mdn.ors.at/live/eds/kronetv_hd/hls3_nodrm/kronetv_hd-nodrm.m3u8,https://i.imgur.com/3zN58uH.png,extras/at.m3u

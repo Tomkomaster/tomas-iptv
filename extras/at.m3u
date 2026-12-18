@@ -21,7 +21,7 @@ https://schautv.mdn.ors.at/out/u/schautv-nodrm.m3u8
 https://stream.openplayout.org/hls/dorf_high/index.m3u8
 
 # TV 1 Oberösterreich — Huber Web Media replacement candidate
-#EXTINF:-1 tvg-id="TV1Oberosterreich.at" tvg-name="TV 1 Oberösterreich",TV 1 Oberösterreich
+#EXTINF:-1 tvg-logo="https://i.imgur.com/KbMkEIn.png" tvg-id="TV1Oberosterreich.at" tvg-name="TV 1 Oberösterreich",TV 1 Oberösterreich
 https://streaming10.huberwebmedia.at/LiveApp/streams/238985177034727564068269_adaptive.m3u8
 
 # ORF Sport+ — direct ORS candidate; likely geo-sensitive
@@ -90,7 +90,7 @@ https://58b42f6c8c9bf.streamlock.net:8080/live/RTS2015/playlist.m3u8
 
 # replacement: https://github.com/Free-TV/IPTV/blob/master/lists/austria.md
 # Broadcaster information: https://www.oe24.at/
-#EXTINF:-1 tvg-id="oe24TV.at" tvg-name="oe24.TV" group-title="News",oe24.TV
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Oe24TV_Logo_2016.svg/960px-Oe24TV_Logo_2016.svg.png" tvg-id="oe24TV.at" tvg-name="oe24.TV" group-title="News",oe24.TV
 https://oe24.mdn.ors.at/live/eds/oe24tv_hd/hls_nodrm/oe24tv_hd-nodrm.m3u8
 
 # RECOVERY RESEARCH 2026-12-17 ROUND 3 — separate untested feeds. TV verification required.
@@ -102,7 +102,7 @@ https://live20.bozztv.com/akamaissh101/ssh101/melodietvlive/chunks.m3u8
 
 # replacement: https://github.com/iptv-org/iptv/issues/20460
 # Broadcaster: https://www.krone.at/2146640
-#EXTINF:-1 tvg-id="kronetv.at" tvg-name="krone.tv" group-title="News",krone.tv
+#EXTINF:-1 tvg-logo="https://i.imgur.com/3zN58uH.png" tvg-id="kronetv.at" tvg-name="krone.tv" group-title="News",krone.tv
 https://kronetv.mdn.ors.at/live/eds/kronetv_hd/hls3_nodrm/kronetv_hd-nodrm.m3u8
 
 # RECOVERY RESEARCH 2026-12-18 — untested replacement URLs, owner verification required.

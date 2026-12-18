@@ -41,15 +41,15 @@ https://prima-ott-live.ssl.cdn.cra.cz/channels/prima_show/playlist/cze/live_hd.m
 https://stream-35.mazana.tv/jc2.jc.m3u8
 
 # A11 - Antik candidate; visually verify channel identity
-#EXTINF:-1 tvg-id="A11.cz@SD" tvg-name="A11" group-title="General",A11
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/9/9e/A11_CZ.svg/revision/latest/scale-to-width-down/512" tvg-id="A11.cz@SD" tvg-name="A11" group-title="General",A11
 https://dash2.antik.sk/live/test_regionalni_tv/playlist.m3u8
 
 # REBEL
-#EXTINF:-1 tvg-id="Rebel.cz@SD" tvg-name="REBEL" group-title="Music",REBEL
+#EXTINF:-1 tvg-logo="https://i.imgur.com/KMltQ5N.png" tvg-id="Rebel.cz@SD" tvg-name="REBEL" group-title="Music",REBEL
 https://dash3.antik.sk/live/test_rebel/playlist.m3u8
 
 # RELAX
-#EXTINF:-1 tvg-id="Relax.cz@SD" tvg-name="RELAX" group-title="Entertainment",RELAX
+#EXTINF:-1 tvg-logo="https://i.imgur.com/LPLTdd9.png" tvg-id="Relax.cz@SD" tvg-name="RELAX" group-title="Entertainment",RELAX
 https://dash2.antik.sk/live/test_relax/playlist.m3u8
 
 # RT Ústecko - official broadcaster stream
@@ -77,7 +77,7 @@ https://pspcr-ott-live.ssl.cdn.cra.cz/channels/ps-stream4/playlist/cze.m3u8
 https://pspcr-ott-live.ssl.cdn.cra.cz/channels/ps-stream5/playlist/cze.m3u8
 
 # Krušná TV - regional Karlovy Vary/Ostrov channel
-#EXTINF:-1 tvg-name="Krušná TV" group-title="Regional",Krušná TV
+#EXTINF:-1 tvg-logo="https://i.imgur.com/BNdn8C4.png" tvg-id="KrusnaTV.cz@SD" tvg-name="Krušná TV" group-title="Regional",Krušná TV
 https://kamery2.wolfnet.cz/krusna.m3u8
 
 # Panorama TV - regional panoramic/camera television
@@ -185,11 +185,11 @@ https://sktv.mxnticek.eu/new/stream.php?ch=Nova%20TN%20Live
 https://sktv.mxnticek.eu/new/stream.php?ch=%C4%8CT%20sport%20Plus
 
 # P2 — Óčko — CRA direct CDN
-#EXTINF:-1 tvg-id="Ocko.cz" tvg-name="Óčko" group-title="Music",Óčko
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/%C3%93%C4%8Dko_logo_2012.png/960px-%C3%93%C4%8Dko_logo_2012.png" tvg-id="Ocko.cz" tvg-name="Óčko" group-title="Music",Óčko
 https://ocko-live.ssl.cdn.cra.cz/channels/ocko/playlist.m3u8
 
 # P3 — Óčko Expres — CRA direct CDN
-#EXTINF:-1 tvg-id="OckoExpres.cz" tvg-name="Óčko Expres" group-title="Music",Óčko Expres
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/%C3%93%C4%8Dko_Expres_logo.png/960px-%C3%93%C4%8Dko_Expres_logo.png" tvg-id="OckoExpres.cz" tvg-name="Óčko Expres" group-title="Music",Óčko Expres
 https://ocko-live.ssl.cdn.cra.cz/channels/ocko_expres/playlist.m3u8
 
 # P3 — Šlágr Originál — Mazana direct stream
@@ -248,5 +248,5 @@ https://ythls-v2.onrender.com/channel/UCW33LPZQ1SA7ByUW6GeKRGw.m3u8
 
 # replacement: https://github.com/Free-TV/IPTV/blob/master/lists/czech_republic.md
 # Broadcaster information: https://prahatv.eu/
-#EXTINF:-1 tvg-id="PrahaTV.cz" tvg-name="Praha TV" group-title="Regional",Praha TV
+#EXTINF:-1 tvg-logo="https://i.imgur.com/L5ju77d.png" tvg-id="PrahaTV.cz" tvg-name="Praha TV" group-title="Regional",Praha TV
 https://1977134029.rsc.cdn77.org/1977134029/index.m3u8

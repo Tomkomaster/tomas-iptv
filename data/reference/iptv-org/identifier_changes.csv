@@ -1,0 +1,17 @@
+country,channel,tvg_id,url,source_file
+SK,TV9,TV9.sk@SD,https://dash4.antik.sk/live/test_tv9/playlist.m3u8,extras/sk.m3u
+SK,TV DOKTOR,TVDoktor.sk@SD,https://live.tvdoktor.sk/high/index.m3u8,extras/sk.m3u
+SK,TV Reduta,TVReduta.sk@SD,https://cdnsk003.panaccess.com/local/TV_SNV_REDUTA/index.m3u8,extras/sk.m3u
+SK,TV Hronka,TVHronka.sk@SD,https://public.live.rebit.tv/live/a2ae9668-d37e-442d-ae98-070cb5d607a7/main.m3u8,extras/sk.m3u
+SK,PARK TV,ParkTV.sk@SD,https://dash2.antik.sk/live/test_park_tv/playlist.m3u8,extras/sk.m3u
+SK,RVTV,RVTV.sk@SD,https://dash2.antik.sk/live/test_roznava/playlist.m3u8,extras/sk.m3u
+SK,HNTV,HNTV.sk@SD,https://dash3.antik.sk/live/test_hntv/playlist.m3u8,extras/sk.m3u
+SK,ATV Žiar,ATVZiar.sk@SD,https://dash3.antik.sk/live/test_atv_ziar/playlist.m3u8,extras/sk.m3u
+SK,Mestská Televízia Partizánske,MestskateleviziaPartizanske.sk@SD,https://dash2.antik.sk/live/test_partizanske/playlist.m3u8,extras/sk.m3u
+SK,TV Reduta,TVReduta.sk@SD,https://dash3.antik.sk/live/tv_reduta/playlist.m3u8,extras/sk.m3u
+SK,Televízia ZEMPLÍN,TeleviziaZemplin.sk@SD,https://dash2.antik.sk/live/test_zemplin/playlist.m3u8,extras/sk.m3u
+SK,Mestská televízia Trnava,MestskateleviziaTrnava.sk@SD,https://dash3.antik.sk/live/test_trnava/playlist.m3u8,extras/sk.m3u
+SK,Televízia Turiec,TeleviziaTuriec.sk@SD,https://cdnsk003.panaccess.com/local/Turiec/index.m3u8,extras/sk.m3u
+SK,TV Hronka,TVHronka.sk@SD,https://cdnsk003.panaccess.com/local/Hronka/index.m3u8,extras/sk.m3u
+SK,KTV Kežmarská televízia,Kezmarskatelevizia.sk@SD,https://live.kukni.sk:8181/memfs/014dddc5-fe47-4b65-b106-947696cce305.m3u8,extras/sk.m3u
+CZ,Krušná TV,KrusnaTV.cz@SD,https://kamery2.wolfnet.cz/krusna.m3u8,extras/cz.m3u

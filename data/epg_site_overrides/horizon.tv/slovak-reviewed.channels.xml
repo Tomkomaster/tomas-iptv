@@ -2,4 +2,6 @@
 <channels>
   <!-- Verified against pinned IPTV-org EPG revision 15965406e3d950433788a085a15ab256a8e0035d. The existing Slovak provider channel Folklorika HD uses Folklorika.sk@SD upstream; our manually audited identity is FolklorikaTV.sk. -->
   <channel site="horizon.tv" site_id="10014" lang="sk" xmltv_id="FolklorikaTV.sk">Folklorika HD</channel>
+  <!-- Exact Slovak TV Doktor identity in the imported channel database; the pinned provider row 10204 has the same station name and blank xmltv_id. -->
+  <channel site="horizon.tv" site_id="10204" lang="sk" xmltv_id="TVDoktor.sk@SD">TV Doktor HD</channel>
 </channels>
