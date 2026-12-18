@@ -250,3 +250,16 @@ https://ythls-v2.onrender.com/channel/UCW33LPZQ1SA7ByUW6GeKRGw.m3u8
 # Broadcaster information: https://prahatv.eu/
 #EXTINF:-1 tvg-logo="https://i.imgur.com/L5ju77d.png" tvg-id="PrahaTV.cz" tvg-name="Praha TV" group-title="Regional",Praha TV
 https://1977134029.rsc.cdn77.org/1977134029/index.m3u8
+
+# RESEARCH 2026-12-18 — owner-supplied IPTV-org ZIP, streams/sk_antik.m3u.
+# Unverified exact URLs, test-only until owner confirms; archive SHA-256 e9e1f5050660904edc2df31d36bdad5a945ae22e8e530687bdf9c93dfc0a5374.
+
+# backup: https://github.com/iptv-org/iptv/blob/master/streams/sk_antik.m3u
+# Broadcaster: https://ct24.ceskatelevize.cz/
+#EXTINF:-1 tvg-id="CT24.cz@SD" tvg-name="CT24" group-title="News",CT24
+https://dash2.antik.sk/live/ct24_avc_25p/playlist.m3u8
+
+# backup: https://github.com/iptv-org/iptv/blob/master/streams/sk_antik.m3u
+# Broadcaster: https://polar.cz/
+#EXTINF:-1 tvg-id="PolarTV.cz@SD" tvg-name="Polar TV" group-title="Regional",Polar TV
+https://dash4.antik.sk/live/test_polar_tv_atktv/playlist.m3u8

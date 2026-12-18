@@ -662,3 +662,21 @@ https://live.kukni.sk:8181/memfs/014dddc5-fe47-4b65-b106-947696cce305.m3u8
 # Untested replacement; retain past rejection of exact legacy URLs.
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ZgHIdGn.jpg" tvg-id="LubovnianskaTV.sk" tvg-name="Ľubovnianska televízia" group-title="Regional",Ľubovnianska televízia [TEST] [Kukni]
 https://live.kukni.sk:8181/memfs/e65c8f8a-2eed-4219-99d7-46a6bc915e3c.m3u8
+
+# RESEARCH 2026-12-18 — owner-supplied IPTV-org ZIP, streams/sk_antik.m3u.
+# Unverified exact URLs, test-only until owner confirms; archive SHA-256 e9e1f5050660904edc2df31d36bdad5a945ae22e8e530687bdf9c93dfc0a5374.
+
+# backup: https://github.com/iptv-org/iptv/blob/master/streams/sk_antik.m3u
+# Broadcaster: http://tv8.sk/
+#EXTINF:-1 tvg-id="TV8.sk@SD" tvg-name="Televízia OSEM" group-title="General",Televízia OSEM
+https://dash3.antik.sk/live/test_osem/playlist.m3u8
+
+# backup: https://github.com/iptv-org/iptv/blob/master/streams/sk_antik.m3u
+# Broadcaster: http://cetv.sk/
+#EXTINF:-1 tvg-id="TVCentral.sk@SD" tvg-name="TV Central" group-title="Regional",TV Central
+https://dash4.antik.sk/live/test_central/playlist.m3u8
+
+# replacement: https://github.com/iptv-org/iptv/blob/master/streams/sk_antik.m3u
+# Broadcaster: https://www.tvlocall.eu/
+#EXTINF:-1 tvg-id="TVLocAll.sk@SD" tvg-name="TV LocAll" group-title="Regional",TV LocAll
+https://dash3.antik.sk/live/test_locall/playlist.m3u8
