@@ -263,3 +263,15 @@ https://dash2.antik.sk/live/ct24_avc_25p/playlist.m3u8
 # Broadcaster: https://polar.cz/
 #EXTINF:-1 tvg-id="PolarTV.cz@SD" tvg-name="Polar TV" group-title="Regional",Polar TV
 https://dash4.antik.sk/live/test_polar_tv_atktv/playlist.m3u8
+
+# FREE-TV snapshot 2026-12-18 — candidate feeds only, separate manual verification required.
+
+# https://github.com/Free-TV/IPTV/blob/master/playlists/playlist_czech_republic.m3u8
+# Uploaded snapshot checker 2026-12-18 06:05:49 UTC: alive; outcomes ok, ok, ok. No local playback verification.
+#EXTINF:-1 tvg-id="CTDecko.cz@SD" tvg-name="ČT :D" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/%C4%8CT-D_logo.svg/960px-%C4%8CT-D_logo.svg.png" tvg-country="CZ" tvg-language="Czech" group-title="Kids",ČT :D
+https://sktv.mxnticek.eu/new/stream.php?ch=CT_D
+
+# https://github.com/Free-TV/IPTV/blob/master/playlists/playlist_czech_republic.m3u8
+# Uploaded snapshot checker 2026-12-18 06:05:49 UTC: flaky; outcomes gone, gone, ok. No local playback verification.
+#EXTINF:-1 tvg-id="PrimaKrimi.cz@SD" tvg-name="Prima Krimi" tvg-country="CZ" tvg-language="Czech" group-title="Movies",Prima Krimi
+https://sktv.mxnticek.eu/new/stream.php?ch=PrimaKrimi

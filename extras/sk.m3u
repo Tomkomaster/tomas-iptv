@@ -680,3 +680,15 @@ https://dash4.antik.sk/live/test_central/playlist.m3u8
 # Broadcaster: https://www.tvlocall.eu/
 #EXTINF:-1 tvg-id="TVLocAll.sk@SD" tvg-name="TV LocAll" group-title="Regional",TV LocAll
 https://dash3.antik.sk/live/test_locall/playlist.m3u8
+
+# FREE-TV snapshot 2026-12-18 — candidate feeds only, separate manual verification required.
+
+# https://github.com/Free-TV/IPTV/blob/master/playlists/playlist_slovakia.m3u8
+# Uploaded snapshot checker 2026-12-18 06:05:49 UTC: alive; outcomes ok, ok, ok. No local playback verification.
+#EXTINF:-1 tvg-id="24.sk@SD" tvg-name="STVR :24" tvg-country="SK" tvg-language="Slovak" group-title="News",STVR :24
+https://sktv.mxnticek.eu/new/stream.php?ch=STVR%20%3A24
+
+# https://github.com/Free-TV/IPTV/blob/master/playlists/playlist_slovakia.m3u8
+# Uploaded snapshot checker 2026-12-18 06:05:49 UTC: alive; outcomes ok, ok, ok. No local playback verification.
+#EXTINF:-1 tvg-id="Sport.sk@SD" tvg-name="STVR Šport" tvg-country="SK" tvg-language="Slovak" group-title="Sports",STVR Šport
+https://sktv.mxnticek.eu/new/stream.php?ch=%C5%A0port

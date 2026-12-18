@@ -116,3 +116,10 @@ https://vod1.laki.eu/yueco/video.m3u8
 # Playback and current public distribution unverified. Do not promote without confirmation.
 #EXTINF:-1 tvg-id="SATTV.rs@SD" tvg-name="SAT TV" tvg-country="RS" tvg-language="Serbian" group-title="Regional",SAT TV
 https://vod1.laki.eu/sattv/video.m3u8
+
+# FREE-TV snapshot 2026-12-18 — candidate feeds only, separate manual verification required.
+
+# https://github.com/Free-TV/IPTV/blob/master/playlists/playlist_serbia.m3u8
+# Uploaded snapshot checker 2026-12-18 06:05:49 UTC: alive; outcomes ok, ok, ok. No local playback verification.
+#EXTINF:-1 tvg-id="BlicTV.rs@SD" tvg-name="Blic TV" tvg-country="RS" tvg-language="Serbian" group-title="Entertainment",Blic TV
+https://edge-rs-06.maksnet.tv/blictv-secure/smil:blictv-secure.smil/playlist.m3u8

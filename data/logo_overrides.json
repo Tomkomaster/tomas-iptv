@@ -630,6 +630,15 @@
       "logo": "https://logo-teka.com/wp-content/uploads/2025/10/red-bull-tv-sign-logo.png",
       "source": "Red Bull TV horizontal brand logo; third-party LogoTeka catalog https://logo-teka.com/en/red-bull-tv/ ; site terms https://logo-teka.com/en/privacy-policy/ permit informational/non-commercial use only; rights and trademarks remain with Red Bull; global channel branding corroborated by https://pedall.com/project/red-bull-tv-redesign ; not a programme identity alias",
       "note": "Exact country and channel ID; image and source page inspected 2026-12-09; externally linked, no local copy; latest brand revision not guaranteed."
+    },
+    {
+      "match": {
+        "country_code": "HU",
+        "tvg_id": "ATV.hu@SD"
+      },
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Atv_logo_2018.png",
+      "source": "Free-TV archive pointed to this broadcaster-sourced Commons logo; https://commons.wikimedia.org/wiki/File:Atv_logo_2018.png credits ATV and www.atv.hu",
+      "note": "Exact ATV Hungary identity; original PNG opened and visually checked 2026-12-18; fills missing stable logo."
     }
   ]
 }

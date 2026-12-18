@@ -511,6 +511,51 @@
       "kind": "new historical candidate",
       "source": "https://sultanovic.info/forum/25-2339-222",
       "official": "https://www.sattelevizija.com/"
+    },
+    {
+      "country": "SK",
+      "channel": "STVR :24",
+      "id": "24.sk@SD",
+      "url": "https://sktv.mxnticek.eu/new/stream.php?ch=STVR%20%3A24",
+      "kind": "backup",
+      "source": "https://github.com/Free-TV/IPTV/blob/master/playlists/playlist_slovakia.m3u8",
+      "official": "https://www.stvr.sk/televizia/tv"
+    },
+    {
+      "country": "SK",
+      "channel": "STVR Šport",
+      "id": "Sport.sk@SD",
+      "url": "https://sktv.mxnticek.eu/new/stream.php?ch=%C5%A0port",
+      "kind": "backup",
+      "source": "https://github.com/Free-TV/IPTV/blob/master/playlists/playlist_slovakia.m3u8",
+      "official": "https://www.stvr.sk/televizia/sport"
+    },
+    {
+      "country": "CZ",
+      "channel": "ČT :D",
+      "id": "CTDecko.cz@SD",
+      "url": "https://sktv.mxnticek.eu/new/stream.php?ch=CT_D",
+      "kind": "backup",
+      "source": "https://github.com/Free-TV/IPTV/blob/master/playlists/playlist_czech_republic.m3u8",
+      "official": "https://decko.ceskatelevize.cz/"
+    },
+    {
+      "country": "CZ",
+      "channel": "Prima Krimi",
+      "id": "PrimaKrimi.cz@SD",
+      "url": "https://sktv.mxnticek.eu/new/stream.php?ch=PrimaKrimi",
+      "kind": "replacement",
+      "source": "https://github.com/Free-TV/IPTV/blob/master/playlists/playlist_czech_republic.m3u8",
+      "official": "https://krimi.iprima.cz/"
+    },
+    {
+      "country": "RS",
+      "channel": "Blic TV",
+      "id": "BlicTV.rs@SD",
+      "url": "https://edge-rs-06.maksnet.tv/blictv-secure/smil:blictv-secure.smil/playlist.m3u8",
+      "kind": "new regional candidate",
+      "source": "https://github.com/Free-TV/IPTV/blob/master/playlists/playlist_serbia.m3u8",
+      "official": "https://blictv.blic.rs/gde-gledati"
     }
   ]
 }
