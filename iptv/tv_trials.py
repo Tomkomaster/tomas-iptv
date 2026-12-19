@@ -1,7 +1,8 @@
 """Main-playlist-only, owner-approved temporary TV playback trials.
 
 These are deliberately outside stable selection, failover and stable reporting:
-a PC pass is not TV approval, and an alternative must not displace a stable feed.
+neither pending nor passed PC playback is TV approval, and an alternative
+must not displace a stable feed.
 """
 from __future__ import annotations
 
@@ -12,7 +13,7 @@ from iptv.stable_selection import stable_block_reason
 
 
 def select_main_playlist_tv_trials(test_entries, stable_entries, cfg):
-    """Append exact PC-passed, TV-untested feeds without modifying either list."""
+    """Append exact approved TV-untested feeds with pending or passed PC tests."""
     approved = (cfg.get("stable_playlist", {}).get("main_playlist_tv_trials") or {})
     allowlist = approved.get("feeds") or []
     stable_urls = {canonical_stream_url(e["url"]) for e in stable_entries}
@@ -52,8 +53,8 @@ def select_main_playlist_tv_trials(test_entries, stable_entries, cfg):
                 reason = "Exact source/audit identity mismatch"
             elif audit_excluded(audit) or entry.get("_decision") != "Needs review":
                 reason = "Manual audit no longer permits a pending trial"
-            elif normalize_test_status(str(audit.get("vlc") or "")) not in {"works", "works_with_warning"}:
-                reason = "PC playback not successful"
+            elif normalize_test_status(str(audit.get("vlc") or "")) not in {"not_tested", "works", "works_with_warning"}:
+                reason = "PC playback failed or requires review"
             elif normalize_test_status(str(audit.get("samsung") or "")) != "not_tested":
                 reason = "TV result already recorded"
             else:

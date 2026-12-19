@@ -6,7 +6,8 @@
     "CZ": "Czechia",
     "RO": "Romania",
     "AT": "Austria",
-    "RS": "Serbia"
+    "RS": "Serbia",
+    "US": "United States"
   },
   "identity_overrides_path": "data/identity_overrides.json",
   "logo_overrides_path": "data/logo_overrides.json",
@@ -113,17 +114,6 @@
         "broadcaster cdn",
         "direct joj cdn",
         "joj cdn"
-      ]
-    },
-    "main_playlist_tv_trials": {
-      "approved_on": "2026-12-19",
-      "feeds": [
-        {
-          "stream_url": "https://live.24hrkpop.com/hls/stream.m3u8",
-          "playlist_country_code": "US",
-          "tvg_id": "",
-          "label": "24hr KPOP-TV"
-        }
       ]
     }
   },

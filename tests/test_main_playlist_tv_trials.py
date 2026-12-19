@@ -58,6 +58,17 @@ class MainPlaylistTVTrialsTests(unittest.TestCase):
         self.assertEqual(text.count("#EXTINF"), 2)
         self.assertEqual(text.count("tvg-id="), 2)
 
+    def test_both_untested_devices_can_use_one_approved_main_playlist_trial(self):
+        entry, stable, cfg = inputs()
+        entry["_audit"]["vlc"] = "not_tested"
+        before = copy.deepcopy((entry, stable, cfg))
+        trials, report = select_main_playlist_tv_trials([entry], [stable], cfg)
+        self.assertEqual(len(trials), 1)
+        self.assertEqual(trials[0]["group_title"], "TV Testing")
+        self.assertEqual(trials[0]["_decision"], "Needs review")
+        self.assertEqual(report["summary"], {"requested": 1, "active": 1, "skipped": 0})
+        self.assertEqual((entry, stable, cfg), before)
+
     def test_no_general_policy_expansion(self):
         entry, stable, cfg = inputs()
         other = {**entry, "url": "https://example.test/unapproved.m3u8"}

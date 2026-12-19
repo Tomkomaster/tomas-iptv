@@ -2,6 +2,6 @@
 # Official watch instructions: https://www.24hrkpop.com/how-to-watch-1
 # Owncast public watch page: https://live.24hrkpop.com/
 # The broadcaster explicitly supports IPTV playback; HLS endpoint documented by Owncast.
-# PC VLC passed 2026-12-19; Hisense TV test pending.
+# PC VLC and Hisense VIDAA TV both passed 2026-12-19.
 #EXTINF:-1 tvg-name="24hr KPOP-TV" country-code="US" group-title="Music",24hr KPOP-TV
 https://live.24hrkpop.com/hls/stream.m3u8

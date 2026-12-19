@@ -23185,13 +23185,13 @@
       "tvg_id": "",
       "playlist_country_code": "US",
       "vlc": "works",
-      "samsung": "not_tested",
+      "samsung": "works",
       "vlc_note": "Owner reported PC VLC playback working on 2026-12-19.",
-      "samsung_note": "Hisense VIDAA TV playback pending.",
+      "samsung_note": "Owner confirmed Hisense VIDAA TV playback working on 2026-12-19.",
       "tested_on": "2026-12-19",
       "provenance": "Official broadcaster — https://www.24hrkpop.com/how-to-watch-1",
       "discovery": "Official Owncast watch page converted to documented HLS endpoint.",
-      "notes": "Owner approved temporary main-playlist TV trial. Spoken language and EPG identity not verified.",
+      "notes": "Owner confirmed working playback in VLC on PC and on Hisense VIDAA TV on 2026-12-19. Spoken language and EPG identity not verified.",
       "exclude_from_playlist": false
     }
   ]

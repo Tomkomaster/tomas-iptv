@@ -842,9 +842,9 @@ public/
 
 ## `tv.m3u`
 
-Shared stable family/friends playlist containing HU, SK, CZ, RO, AT and RS channels. Stable names use country prefixes such as `[HU]`, `[SK]`, `[CZ]`, `[RO]`, `[AT]` and `[RS]`.
+Shared stable family/friends playlist containing HU, SK, CZ, RO, AT and RS channels, plus individually verified online TV extras (including channels from other countries). Stable names use country prefixes such as `[HU]`, `[SK]`, `[CZ]`, `[RO]`, `[AT]` and `[RS]`.
 
-For TVs that cannot load `test.m3u`, `stable_playlist.main_playlist_tv_trials` in `config.json` can explicitly allow exact PC-passed, TV-untested feeds to appear in the main playlist's `TV Testing` group, labeled `[TV TEST]`. The existing stable feeds, country/language playlists, and stable inventory/dashboard totals remain unchanged. `tv-testing.json` separately reports the active trial feeds and skipped reasons. A trial disappears automatically when a TV result is recorded, or if its source/audit identity or PC result no longer qualifies; successful feeds enter the normal stable selection policy.
+For the owner's device-testing batches, use `stable_playlist.main_playlist_tv_trials` in `config.json` to explicitly allowlist exact candidate URLs in the main playlist's `TV Testing` group, labeled `[TV TEST]`. Include each approved candidate and its exact audit identity **before** PC/TV testing, so the owner can test both devices using the same playlist refresh. Pending PC tests and passed PC tests qualify while the TV test is pending. Do not move the candidates into stable selection, country/language playlists, or stable inventory/dashboard totals. `tv-testing.json` separately reports active trial feeds and skipped reasons. A trial disappears automatically when a TV result is recorded, or if its source/audit identity or PC result no longer qualifies; successful feeds enter the normal stable selection policy.
 
 ```text
 https://tomkomaster.github.io/tomas-iptv/tv.m3u
