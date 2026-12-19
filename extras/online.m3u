@@ -173,3 +173,158 @@ https://watch.owncast.online/hls/stream.m3u8
 # Source: https://streamlive.ntrx.top/
 #EXTINF:-1 tvg-name="NOTORIEX LEGACY Streaming" country-code="ZZ" group-title="Gaming",NOTORIEX LEGACY Streaming
 https://streamlive.ntrx.top/hls/stream.m3u8
+
+# Platform-associated broadcaster streams — 2026-12-19, exact owner device trials.
+# Source: https://www.alarabiya.net/live-stream
+#EXTINF:-1 tvg-id="Alarabiya.ae@SD" tvg-logo="https://i.imgur.com/NXFkYFj.png" tvg-name="Al Arabiya" country-code="AE" group-title="News",Al Arabiya
+https://live.alarabiya.net/alarabiapublish/alarabiya.smil/playlist.m3u8
+# Source: https://www.alhadath.net/live-stream
+#EXTINF:-1 tvg-name="Al Hadath" country-code="AE" group-title="News",Al Hadath
+https://live.alarabiya.net/alarabiapublish/alhadath.smil/playlist.m3u8
+# Source: https://www.skynewsarabia.com/live
+#EXTINF:-1 tvg-id="SkyNewsArabia.ae@SD" tvg-logo="https://i.imgur.com/SvjU4h6.png" tvg-name="Sky News Arabia" country-code="AE" group-title="News",Sky News Arabia
+https://stream.skynewsarabia.com/hls/sna.m3u8
+# Source: https://www.abc.net.au/news/newschannel
+#EXTINF:-1 tvg-id="ABCNews.au@Sydney" tvg-logo="https://i.imgur.com/BrW7gk8.png" tvg-name="ABC News (Australia)" country-code="AU" group-title="News",ABC News (Australia)
+https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index.m3u8
+# Source: https://www.cgtn.com/channel/documentary
+#EXTINF:-1 tvg-id="CGTNDocumentary.cn@SD" tvg-logo="https://i.imgur.com/JHv0WxM.png" tvg-name="CGTN Documentary" country-code="CN" group-title="Documentary",CGTN Documentary
+https://english-livebkali.cgtn.com/live/doccgtn.m3u8
+# Source: https://francais.cgtn.com/
+#EXTINF:-1 tvg-id="CGTNFrench.cn@SD" tvg-logo="https://i.imgur.com/BwhledK.png" tvg-name="CGTN French" country-code="CN" group-title="News",CGTN French
+https://francais-liveali.cgtn.com/hls/LSvev95OuFZtKLc6CeKEFYXj220802LSTeV6PO0Ut9r71Uq3k5goCA220802cd/playlist.m3u8
+# Source: https://espanol.cgtn.com/
+#EXTINF:-1 tvg-id="CGTNSpanish.cn@SD" tvg-logo="https://i.imgur.com/Poz3xfi.png" tvg-name="CGTN Spanish" country-code="CN" group-title="News",CGTN Spanish
+https://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd/playlist.m3u8
+# Source: http://www.tv5monde.com/
+#EXTINF:-1 tvg-id="TV5MondeInfo.fr" tvg-logo="https://i.imgur.com/AJx5Fy2.png" tvg-name="TV5MONDE Info" country-code="FR" group-title="News",TV5MONDE Info
+https://ott.tv5monde.com/Content/HLS/Live/channel(info)/variant.m3u8
+# Source: https://www.aajtak.in/livetv
+#EXTINF:-1 tvg-id="AajTak.in@SD" tvg-logo="https://i.imgur.com/JYLmXy4.png" tvg-name="Aaj Tak" country-code="IN" group-title="News",Aaj Tak
+https://aajtaklive-amd.akamaized.net/hls/live/2014416/aajtak/aajtaklive/live_404p/chunks.m3u8
+# Source: https://pl.euronews.com/
+#EXTINF:-1 tvg-id="Euronews.pl@FAST" tvg-logo="https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork/bc84c3b7-6008-4ee3-8f6a-e4bb4365f082-width200-quality90.jpeg" tvg-name="Euronews Polski" country-code="PL" group-title="News",Euronews Polski
+https://cdn-euronews.akamaized.net/live/eds/euronews-pl/26382/index.m3u8
+# Source: https://www.bloomberg.com/originals/live
+#EXTINF:-1 tvg-id="BloombergOriginals.us@US" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Bloomberg_Originals.png" tvg-name="Bloomberg Originals" country-code="US" group-title="Documentary",Bloomberg Originals
+https://bloomberg.com/media-manifest/streams/qt.m3u8
+# Source: https://www.foxweather.com/
+#EXTINF:-1 tvg-id="FoxWeather.us@SD" tvg-logo="https://lh3.googleusercontent.com/_MLPVWviF17NG-_Wrd0M-nCTeBMBmimUp21LMqSfayg0UGbxQw8NQtk2R8pI3FAVHwdAcs67_5_hXQ" tvg-name="Fox Weather" country-code="US" group-title="Weather",Fox Weather
+https://247wlive.foxweather.com/stream/index.m3u8
+# Source: https://www.cgtn.com/tv
+#EXTINF:-1 tvg-id="CGTN.cn@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Estrella_TV_Logo_2020.png/500px-Estrella_TV_Logo_2020.png" tvg-name="CGTN" country-code="CN" group-title="News",CGTN
+https://english-livebkali.cgtn.com/live/encgtn.m3u8
+# Source: https://www.dw.com/en/live-tv/channel-english
+#EXTINF:-1 tvg-id="DW.de@English" tvg-logo="https://i.imgur.com/MNKkgfa.png" tvg-name="DW English" country-code="DE" group-title="News",DW English
+https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8
+# Source: https://www.dw.com/es/live-tv/channel-spanish
+#EXTINF:-1 tvg-id="DW.de@Espanol" tvg-logo="https://i.imgur.com/MNKkgfa.png" tvg-name="DW Español" country-code="DE" group-title="News",DW Español
+https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/master.m3u8
+# Source: https://www.dw.com/ar/live-tv/channel-arabic
+#EXTINF:-1 tvg-id="DW.de@Arabic" tvg-logo="https://i.imgur.com/MNKkgfa.png" tvg-name="DW Arabic" country-code="DE" group-title="News",DW Arabic
+https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/index.m3u8
+# Source: https://www.euronews.com/live
+#EXTINF:-1 tvg-id="EuronewsEnglish.fr@SD" tvg-logo="https://a.jsrdn.com/hls/22886/euronews/extras/1080_logo.png" tvg-name="Euronews English" country-code="FR" group-title="News",Euronews English
+https://cdn-euronews.akamaized.net/live/eds/euronews-en/25002/index.m3u8
+# Source: https://fr.euronews.com/live
+#EXTINF:-1 tvg-id="EuronewsFrench.fr@SD" tvg-logo="https://i.imgur.com/5A0Wnrv.png" tvg-name="Euronews Français" country-code="FR" group-title="News",Euronews Français
+https://cdn-euronews.akamaized.net/live/eds/euronews-fr/25026/index.m3u8
+# Source: https://de.euronews.com/live
+#EXTINF:-1 tvg-id="EuronewsGerman.fr@SD" tvg-logo="https://i.imgur.com/8t9mdg9.png" tvg-name="Euronews Deutsch" country-code="FR" group-title="News",Euronews Deutsch
+https://cdn-euronews.akamaized.net/live/eds/euronews-de/25027/index.m3u8
+# Source: https://es.euronews.com/live
+#EXTINF:-1 tvg-id="EuronewsSpanish.fr@SD" tvg-logo="https://a.jsrdn.com/hls/22886/euronews-spa/extras/1080_logo.png" tvg-name="Euronews Español" country-code="FR" group-title="News",Euronews Español
+https://cdn-euronews.akamaized.net/live/eds/euronews-es/25053/index.m3u8
+# Source: https://it.euronews.com/live
+#EXTINF:-1 tvg-id="EuronewsItalian.fr@SD" tvg-logo="https://i.imgur.com/8t9mdg9.png" tvg-name="Euronews Italiano" country-code="FR" group-title="News",Euronews Italiano
+https://cdn-euronews.akamaized.net/live/eds/euronews-it/25085/index.m3u8
+# Source: https://pt.euronews.com/live
+#EXTINF:-1 tvg-id="EuronewsPortuguese.fr@SD" tvg-logo="https://i.imgur.com/8t9mdg9.png" tvg-name="Euronews Português" country-code="FR" group-title="News",Euronews Português
+https://cdn-euronews.akamaized.net/live/eds/euronews-pt/25040/index.m3u8
+# Source: https://gr.euronews.com/live
+#EXTINF:-1 tvg-id="EuronewsGreek.fr@SD" tvg-logo="https://i.imgur.com/8t9mdg9.png" tvg-name="Euronews Ελληνικά" country-code="FR" group-title="News",Euronews Ελληνικά
+https://cdn-euronews.akamaized.net/live/eds/euronews-el/25068/index.m3u8
+# Source: https://www.africanews.com/live/
+#EXTINF:-1 tvg-id="AfricanewsEnglish.fr@SD" tvg-logo="https://a.jsrdn.com/hls/22886/africanews/extras/1080_logo.png" tvg-name="Africanews English" country-code="FR" group-title="News",Africanews English
+https://cdn-euronews.akamaized.net/live/eds/africanews-en/25049/index.m3u8
+# Source: https://fr.africanews.com/live/
+#EXTINF:-1 tvg-id="AfricanewsFrench.fr@SD" tvg-logo="https://i.imgur.com/5UxU4zc.png" tvg-name="Africanews Français" country-code="FR" group-title="News",Africanews Français
+https://cdn-euronews.akamaized.net/live/eds/africanews-fr/25050/index.m3u8
+# Source: https://www.ndtv.com/video/live/channel/ndtv24x7
+#EXTINF:-1 tvg-id="NDTV24x7.in@SD" tvg-logo="https://dtil.tmsimg.com/assets/s154895_ld_h15_aa.png?lock=720x540" tvg-name="NDTV 24x7" country-code="IN" group-title="News",NDTV 24x7
+https://ndtv24x7elemarchana.akamaized.net/hls/live/2003678/ndtv24x7/master.m3u8
+# Source: https://www.indiatoday.in/livetv
+#EXTINF:-1 tvg-id="IndiaToday.in@SD" tvg-logo="https://dtil.tmsimg.com/assets/s143197_ld_h15_aa.png?lock=720x540" tvg-name="India Today" country-code="IN" group-title="News",India Today
+https://indiatodaylive.akamaized.net/hls/live/2014320/indiatoday/indiatodaylive/playlist.m3u8
+# Source: https://www3.nhk.or.jp/nhkworld/en/live/
+#EXTINF:-1 tvg-id="NHKWorldJapan.jp@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/PBS_Kids_logo_%282022%29.svg/960px-PBS_Kids_logo_%282022%29.svg.png" tvg-name="NHK World-Japan" country-code="JP" group-title="News",NHK World-Japan
+https://media-tyo.hls.nhkworld.jp/hls/w/live/master.m3u8
+# Source: https://www.arirang.com/
+#EXTINF:-1 tvg-id="ArirangTV.kr@SD" tvg-logo="https://i.imgur.com/kk2MdNC.png" tvg-name="Arirang TV" country-code="KR" group-title="General",Arirang TV
+http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
+# Source: https://www.aljazeera.com/live
+#EXTINF:-1 tvg-id="AlJazeera.qa@English" tvg-logo="https://dtil.tmsimg.com/assets/s159135_ld_h15_aa.png?lock=720x540" tvg-name="Al Jazeera English" country-code="QA" group-title="News",Al Jazeera English
+https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
+# Source: https://www.aljazeera.net/live
+#EXTINF:-1 tvg-id="AlJazeera.qa@Arabic" tvg-logo="https://dtil.tmsimg.com/assets/s159135_ld_h15_aa.png?lock=720x540" tvg-name="Al Jazeera Arabic" country-code="QA" group-title="News",Al Jazeera Arabic
+https://live-hls-web-aja.getaj.net/AJA/index.m3u8
+# Source: https://mubasher.aljazeera.net/live
+#EXTINF:-1 tvg-id="AlJazeeraMubasher.qa@SD" tvg-logo="https://i.imgur.com/DfJI4t5.png" tvg-name="Al Jazeera Mubasher" country-code="QA" group-title="News",Al Jazeera Mubasher
+https://live-hls-web-ajm.getaj.net/AJM/index.m3u8
+# Source: https://www.trtworld.com/live
+#EXTINF:-1 tvg-id="TRTWorld.tr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/TRT_World.svg/960px-TRT_World.svg.png" tvg-name="TRT World" country-code="TR" group-title="News",TRT World
+https://tv-trtworld.medya.trt.com.tr/master.m3u8
+# Source: https://www.bloomberg.com/live
+#EXTINF:-1 tvg-id="BloombergTV.us@US" tvg-logo="https://i.imgur.com/OuogLHx.png" tvg-name="Bloomberg Television" country-code="US" group-title="Business",Bloomberg Television
+https://www.bloomberg.com/media-manifest/streams/us.m3u8
+# Source: https://www.afrolandtv.com/
+#EXTINF:-1 tvg-id="AfroLandTV.us@SD" tvg-logo="https://i.imgur.com/jvnkrEF.png" tvg-name="AfroLandTV" country-code="US" group-title="Entertainment",AfroLandTV
+https://alt-al.otteravision.com/alt/al/al.m3u8
+# Source: https://cheddar.com/
+#EXTINF:-1 tvg-id="CheddarNews.us@SD" tvg-logo="https://i.imgur.com/tuP9GW8.png" tvg-name="Cheddar News" country-code="US" group-title="News",Cheddar News
+https://hls.livecdn.io/cheddar.com/cheddar/playlist.m3u8
+# Source: https://www.channelnewsasia.com/
+#EXTINF:-1 tvg-id="CNA.sg@SD" tvg-logo="https://i.imgur.com/awIDugE.png" tvg-name="CNA" country-code="SG" group-title="News",CNA
+https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index.m3u8
+# Source: https://news.sky.com/watch-live
+#EXTINF:-1 tvg-name="Sky News" country-code="GB" group-title="News",Sky News
+https://linear901-oo-hls0-prd-gtm.delivery.skycdp.com/v1/master/6404a5d732e04991ed59ac7790b61cc065c9aabd/prod-gb-lin-skynews-hls-25-web/master.m3u8?ads.cdn=https://linear901-oo-hls0-prd-gtm.delivery.skycdp.com&ads.csid=sitesection:SkyNews:Web&manifest.mthost=7a38d30e7dd84cd0872ab4f691c38f58&manifest.region=mediatailor.eu-west-1.amazonaws.com
+# Source: https://www.cbsnews.com/live/
+#EXTINF:-1 tvg-id="CBSNews247.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/CBS_News_247_logo.svg/960px-CBS_News_247_logo.svg.png" tvg-name="CBS News 24/7" country-code="US" group-title="News",CBS News 24/7
+https://news20e7hhcb.airspace-cdn.cbsivideo.com/index.m3u8
+# Source: https://www.bloomberg.com/live/europe
+#EXTINF:-1 tvg-id="BloombergTV.us@Europe" tvg-logo="https://i.imgur.com/OuogLHx.png" tvg-name="Bloomberg TV Europe" country-code="US" group-title="Business",Bloomberg TV Europe
+https://bloomberg.com/media-manifest/streams/eu.m3u8
+# Source: https://www.cbsnews.com/detroit/live/
+#EXTINF:-1 tvg-id="CBSNewsDetroit.us@SD" tvg-logo="https://i.imgur.com/cMels2Y.png" tvg-name="CBS News Detroit" country-code="US" group-title="News",CBS News Detroit
+https://detro3a34841.airspace-cdn.cbsivideo.com/live/manifest.m3u8
+# Source: https://www.cbsnews.com/sanfrancisco/live/
+#EXTINF:-1 tvg-id="CBSNewsBayArea.us@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/1a/Logo-cbsn-bayarea-1920x1080.jpg/revision/latest/scale-to-width-down/512" tvg-name="CBS News Bay Area" country-code="US" group-title="News",CBS News Bay Area
+https://baya0f96heg.airspace-cdn.cbsivideo.com/live/manifest.m3u8
+# Source: https://www.cbsnews.com/boston/live/
+#EXTINF:-1 tvg-id="CBSNewsBoston.us@SD" tvg-logo="https://i.imgur.com/9un7R3N.png" tvg-name="CBS News Boston" country-code="US" group-title="News",CBS News Boston
+https://bostoahhb12d.airspace-cdn.cbsivideo.com/live/manifest.m3u8
+# Source: https://www.cbsnews.com/chicago/live/
+#EXTINF:-1 tvg-id="CBSNewsChicago.us@SD" tvg-logo="https://i.imgur.com/qGbVQir.png" tvg-name="CBS News Chicago" country-code="US" group-title="News",CBS News Chicago
+https://chicad94bd07.airspace-cdn.cbsivideo.com/live/manifest.m3u8
+# Source: https://www.cbsnews.com/colorado/live/
+#EXTINF:-1 tvg-id="CBSNewsColorado.us@SD" tvg-logo="https://i.imgur.com/2oyYwBw.png" tvg-name="CBS News Colorado" country-code="US" group-title="News",CBS News Colorado
+https://colorf2fd001.airspace-cdn.cbsivideo.com/index.m3u8
+# Source: https://www.cbsnews.com/losangeles/live/
+#EXTINF:-1 tvg-id="CBSNewsLosAngeles.us@SD" tvg-logo="https://i.imgur.com/klULxMV.png" tvg-name="CBS News Los Angeles" country-code="US" group-title="News",CBS News Los Angeles
+https://losandd87138.airspace-cdn.cbsivideo.com/live/manifest.m3u8
+# Source: https://www.cbsnews.com/minnesota/live/
+#EXTINF:-1 tvg-id="CBSNewsMinnesota.us@SD" tvg-logo="https://i.imgur.com/ubxwfMY.png" tvg-name="CBS News Minnesota" country-code="US" group-title="News",CBS News Minnesota
+https://minne3h5cdh7.airspace-cdn.cbsivideo.com/live/manifest.m3u8
+# Source: https://www.cbsnews.com/newyork/live/
+#EXTINF:-1 tvg-id="CBSNewsNewYork.us@SD" tvg-logo="https://i.imgur.com/bpc4v0u.png" tvg-name="CBS News New York" country-code="US" group-title="News",CBS News New York
+https://newyo9h67ea3.airspace-cdn.cbsivideo.com/live/manifest.m3u8
+# Source: https://www.cbsnews.com/philadelphia/live/
+#EXTINF:-1 tvg-id="CBSNewsPhilly.us@SD" tvg-logo="https://i.imgur.com/FmtTbNY.png" tvg-name="CBS News Philly" country-code="US" group-title="News",CBS News Philly
+https://phila5bcfb03.airspace-cdn.cbsivideo.com/live/manifest.m3u8
+# Source: https://www.cbsnews.com/pittsburgh/live/
+#EXTINF:-1 tvg-id="CBSNewsPittsburgh.us@SD" tvg-logo="https://i.imgur.com/Un9IrUh.png" tvg-name="CBS News Pittsburgh" country-code="US" group-title="News",CBS News Pittsburgh
+https://pittsda654d7.airspace-cdn.cbsivideo.com/live/manifest.m3u8
+# Source: https://docplus.com/live-channels
+#EXTINF:-1 tvg-id="DocumentaryPlus.us@US" tvg-logo="https://i.imgur.com/x57klfS.png" tvg-name="Documentary+" country-code="US" group-title="Documentary",Documentary+
+https://ef79b15c8c7c46c7a9de9d33001dbd07.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-859-DOCUMENTARYPLUS-DOCUMENTARYPLUS/mt/documentaryplus/859/hls/master/playlist.m3u8
