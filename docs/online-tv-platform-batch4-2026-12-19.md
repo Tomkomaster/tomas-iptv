@@ -1,6 +1,6 @@
 # Online television platform-associated batch 4 — 2026-12-19
 
-Owner-approved single test batch, appended to the main playlist only as the `TV Testing` group, pending VLC and Hisense VIDAA verification. 505 existing stable streams are unchanged; 51 new trial entries, 556 total main-playlist entries in the local deterministic build. No new manual playback pass recorded.
+Owner-approved single test batch originally appended to the main playlist as the `TV Testing` group. On 2026-12-19, the owner confirmed all 51 channels worked after the requested PC VLC and Hisense VIDAA test. All 51 exact audit entries are now marked working on both devices and the temporary trial allowlist is removed. Expected stable inventory: 556 streams (505 previous + 51 newly verified). No separate language/EPG or long-term uptime verification was performed.
 
 ## Scope and method
 
