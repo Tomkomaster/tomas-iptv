@@ -46,3 +46,12 @@ Other attempts not promoted:
 - Owncast TV: No successful full audio/video decode in preflight.
 
 Recheck results on both devices, then accept only exact feeds confirmed working; do not infer availability or spoken language from the source location.
+
+## Owner playback review — 2026-12-19
+
+Both PC and Hisense VIDAA TV were tested. Thirteen feeds passed without issues; their exact audit records are now verified, so they are eligible for normal stable publication. The two remaining results are recorded as needs_review on both devices and retained for research only:
+
+- **88x31 TV:** Audio with female narration, but no visible picture. A direct HLS frame sample independently reproduced the black picture at review time. Owncast lists the channel as gaming/public-domain/TV rather than explicitly as radio; whether audio-only programming is intentional is unknown.
+- **Media Zoetermeer TV:** Music audible, yet an Internal Server Error (500) screen was visible. A direct HLS frame sample independently reproduced the exact error screen; it is encoded in the upstream video, not an IPTV playlist or TV decoder error. The operator describes the channel as visual radio and live television.
+
+The completed main-playlist trial allowlist is cleared. Both unresolved feeds remain in research sources and test.m3u, not in tv.m3u. The 13 accepted channels move to their normal country/content groups. Future preflight should assess actual sampled pictures for black/error/placeholder frames, rather than only testing whether video and audio decode.
