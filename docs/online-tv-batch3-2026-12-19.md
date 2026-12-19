@@ -65,3 +65,7 @@ Regional replacement research yielded only three qualifying local URLs (two Czec
 Revisited YouTube Live, Plex Live TV, Pluto TV and Rakuten TV. No supported publicly published direct, reusable external-IPTV endpoint was established for these platform services in this batch. Direct broadcaster-owned feeds and explicit operator-published external streams are preferred. No claim of platform integration. Owncast provides opt-in IPTV directory https://owncast.directory/api/iptv and external player instructions https://owncast.online/docs/watching-streams/.
 
 After owner playback review, remove the trial allowlist and promote only exact feeds confirmed working on the owner's devices. All untested streams remain pending, independent of automatic observations.
+
+## Owner acceptance — 2026-12-19
+
+Owner confirmed all 40 exact test feeds work in both PC VLC and Hisense VIDAA TV. In particular, 88x31 TV now has both sound and visible video, resolving its earlier audio-only review result. Its previous failure remains documented in the audit history. All 40 are now manually verified and eligible for normal stable publication. The temporary TV Testing allowlist is cleared. Media Zoetermeer TV remains needs_review and excluded from the stable playlist; no new result was supplied for it. No language or EPG result is inferred from playback acceptance.
