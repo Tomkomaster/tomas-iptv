@@ -114,6 +114,207 @@
         "direct joj cdn",
         "joj cdn"
       ]
+    },
+    "main_playlist_tv_trials": {
+      "approved_on": "2026-12-19",
+      "feeds": [
+        {
+          "channel": "Antena 3 Constanta",
+          "stream_url": "https://streaming.eforie.city/memfs/7223115a-4f22-4e2c-86f5-354552acab7f.m3u8",
+          "tvg_id": "Antena3Constanta.ro@SD",
+          "playlist_country_code": "RO",
+          "label": "Antena 3 Constanta (576p)"
+        },
+        {
+          "channel": "Antena 3 Suceava",
+          "stream_url": "https://livestream.a3sv.ro/master.m3u8",
+          "tvg_id": "Antena3Suceava.ro@SD",
+          "playlist_country_code": "RO",
+          "label": "Antena 3 Suceava (576i)"
+        },
+        {
+          "channel": "Arges TV",
+          "stream_url": "https://btutzctahuf0wjoq.cdn.streamingserver.io/hls/yjvam8hlp2g3u08z02tv0yz66rq3cy.m3u8",
+          "tvg_id": "ArgesTV.ro@SD",
+          "playlist_country_code": "RO",
+          "label": "Arges TV (720p)"
+        },
+        {
+          "channel": "AS TV",
+          "stream_url": "https://s2.netstreaming.eu/astv.m3u8",
+          "tvg_id": "ASTV.ro@SD",
+          "playlist_country_code": "RO",
+          "label": "AS TV (Romania) (576p)"
+        },
+        {
+          "channel": "Blic TV",
+          "stream_url": "https://edge-rs-06.maksnet.tv/blictv-secure/smil:blictv-secure.smil/playlist.m3u8",
+          "tvg_id": "BlicTV.rs@SD",
+          "playlist_country_code": "RS",
+          "label": "Blic TV"
+        },
+        {
+          "channel": "CT24",
+          "stream_url": "https://dash2.antik.sk/live/ct24_avc_25p/playlist.m3u8",
+          "tvg_id": "CT24.cz@SD",
+          "playlist_country_code": "CZ",
+          "label": "CT24 Feed 2"
+        },
+        {
+          "channel": "Hír TV",
+          "stream_url": "https://video11.videa.hu/static/live/8.3754346.2530409.1.0.1.1/index.m3u8",
+          "tvg_id": "HirTV.hu@SD",
+          "playlist_country_code": "HU",
+          "label": "Hir TV"
+        },
+        {
+          "channel": "Kechnec TV",
+          "stream_url": "http://88.212.7.14/live/test_kechnec_avc_25p/playlist.m3u8",
+          "tvg_id": "KechnecTV.sk@SD",
+          "playlist_country_code": "SK",
+          "label": "Kechnec TV"
+        },
+        {
+          "channel": "KTV",
+          "stream_url": "https://ktvuzivo.rs/memfs/aa5f6ceb-b0e8-46a1-becf-348613489702.m3u8",
+          "tvg_id": "KTV.rs@SD",
+          "playlist_country_code": "RS",
+          "label": "KTV (Serbia) (1080p)"
+        },
+        {
+          "channel": "Kurir TV",
+          "stream_url": "https://static.am.mediaoutcast.com/storage/nQJnjJkO/nQJnjJkO/stream/O68x4o8g/720p/720p.m3u8",
+          "tvg_id": "KurirTV.rs@SD",
+          "playlist_country_code": "RS",
+          "label": "Kurir TV"
+        },
+        {
+          "channel": "Polar TV",
+          "stream_url": "https://dash4.antik.sk/live/test_polar_tv_atktv/playlist.m3u8",
+          "tvg_id": "PolarTV.cz@SD",
+          "playlist_country_code": "CZ",
+          "label": "Polar TV Feed 2"
+        },
+        {
+          "channel": "RepublikaNews TV",
+          "stream_url": "https://v1.mediastreaming.ro/stream/hls/ploiestitv.m3u8",
+          "tvg_id": "RepublikaNewsTV.ro@SD",
+          "playlist_country_code": "RO",
+          "label": "RepublikaNews TV"
+        },
+        {
+          "channel": "Régió TV",
+          "stream_url": "https://dash2.antik.sk/live/test_regio_tv/playlist.m3u8",
+          "tvg_id": "RegioTV.sk@SD",
+          "playlist_country_code": "HU",
+          "label": "Régió TV (406p) Feed 2"
+        },
+        {
+          "channel": "Sangeorz TV",
+          "stream_url": "https://live.sangeorztv.ro:8443/live/index.m3u8?cookieCheck=1",
+          "tvg_id": "SangeorzTV.ro@SD",
+          "playlist_country_code": "RO",
+          "label": "Sangeorz TV (576p)"
+        },
+        {
+          "channel": "Sens TV",
+          "stream_url": "https://live.senstv.ro/live/senstv_1080p/chunklist.m3u8",
+          "tvg_id": "SensTV.ro@SD",
+          "playlist_country_code": "RO",
+          "label": "Sens TV (576i)"
+        },
+        {
+          "channel": "SOS Kanal Plus",
+          "stream_url": "https://edge-rs-04.maksnet.tv/soskanalplus/soskanalplus.stream/playlist.m3u8",
+          "tvg_id": "SOSKanalPlus.rs@SD",
+          "playlist_country_code": "RS",
+          "label": "SOS Kanal Plus"
+        },
+        {
+          "channel": "STVR :24",
+          "stream_url": "https://sktv.mxnticek.eu/new/stream.php?ch=STVR%20%3A24",
+          "tvg_id": "24.sk@SD",
+          "playlist_country_code": "SK",
+          "label": ":24 Feed 2"
+        },
+        {
+          "channel": "Televízia OSEM",
+          "stream_url": "https://dash3.antik.sk/live/test_osem/playlist.m3u8",
+          "tvg_id": "TV8.sk@SD",
+          "playlist_country_code": "SK",
+          "label": "Televízia OSEM Feed 3"
+        },
+        {
+          "channel": "Tequila Music TV",
+          "stream_url": "https://stream.tequilamusic.net/hls/tequila_tv.m3u8",
+          "tvg_id": "TequilaMusicTV.ro@SD",
+          "playlist_country_code": "RO",
+          "label": "Tequila Music TV"
+        },
+        {
+          "channel": "TV Arad",
+          "stream_url": "https://live.djemba.ro/memfs/1b01c281-126d-4787-9d51-9e06c96bb9f9.m3u8",
+          "tvg_id": "TVArad.ro@SD",
+          "playlist_country_code": "RO",
+          "label": "TV Arad (576i)"
+        },
+        {
+          "channel": "TV AS",
+          "stream_url": "https://stream.toobimedia.org/public/assabac.m3u8",
+          "tvg_id": "TVAS.rs@SD",
+          "playlist_country_code": "RS",
+          "label": "TV AS (Serbia) (576p)"
+        },
+        {
+          "channel": "TV Central",
+          "stream_url": "https://dash4.antik.sk/live/test_central/playlist.m3u8",
+          "tvg_id": "TVCentral.sk@SD",
+          "playlist_country_code": "SK",
+          "label": "TV Central Feed 2"
+        },
+        {
+          "channel": "TV Kragujevac",
+          "stream_url": "https://edge-rs-03.maksnet.tv/rtvkg/uzivo/playlist.m3u8",
+          "tvg_id": "TVKragujevac.rs@SD",
+          "playlist_country_code": "RS",
+          "label": "TV Kragujevac (576p)"
+        },
+        {
+          "channel": "TV LocAll",
+          "stream_url": "https://dash3.antik.sk/live/test_locall/playlist.m3u8",
+          "tvg_id": "TVLocAll.sk@SD",
+          "playlist_country_code": "SK",
+          "label": "TV LocAll Feed 2"
+        },
+        {
+          "channel": "TV Pirot",
+          "stream_url": "https://edge-rs-01.maksnet.tv/tvpirot/uzivo/playlist.m3u8",
+          "tvg_id": "TVPirot.rs@SD",
+          "playlist_country_code": "RS",
+          "label": "TV Pirot"
+        },
+        {
+          "channel": "TVR International",
+          "stream_url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tvr_international/live.livx/playlist.m3u8",
+          "tvg_id": "TVRInternational.ro@SD",
+          "playlist_country_code": "RO",
+          "label": "TVR International Feed 2"
+        },
+        {
+          "channel": "VIA TV",
+          "stream_url": "http://88.212.15.50/live/via_tv/index.m3u8",
+          "tvg_id": "VIATV.sk@SD",
+          "playlist_country_code": "SK",
+          "label": "VIA TV"
+        },
+        {
+          "channel": "Šlágr Premium",
+          "stream_url": "https://stream-17.mazana.tv/slagrpremium.m3u8s",
+          "tvg_id": "SlagerPremium.cz@SD",
+          "playlist_country_code": "CZ",
+          "label": "Šlágr Premium"
+        }
+      ]
     }
   },
   "previous_report_url": "https://tomkomaster.github.io/tomas-iptv/report.json",
