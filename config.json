@@ -11,7 +11,14 @@
     "NL": "Netherlands",
     "IT": "Italy",
     "BR": "Brazil",
-    "ZZ": "International / unspecified"
+    "ZZ": "International / unspecified",
+    "FR": "France",
+    "TR": "Türkiye",
+    "CA": "Canada",
+    "DE": "Germany",
+    "ES": "Spain",
+    "KH": "Cambodia",
+    "KR": "South Korea"
   },
   "identity_overrides_path": "data/identity_overrides.json",
   "logo_overrides_path": "data/logo_overrides.json",
@@ -118,6 +125,291 @@
         "broadcaster cdn",
         "direct joj cdn",
         "joj cdn"
+      ]
+    },
+    "main_playlist_tv_trials": {
+      "approved_on": "2026-12-19",
+      "feeds": [
+        {
+          "channel": "OIK TV",
+          "stream_url": "https://1802425525.rsc.cdn77.org/1802425525/index.m3u8",
+          "tvg_id": "OIKTV.cz",
+          "playlist_country_code": "CZ",
+          "label": "OIK TV"
+        },
+        {
+          "channel": "RT Ústecko",
+          "stream_url": "https://mmuk-stream.pxc.rfa.cz/RT-Litomerice/master.m3u8",
+          "tvg_id": "",
+          "playlist_country_code": "CZ",
+          "label": "RT Ústecko"
+        },
+        {
+          "channel": "Hegyvidék TV",
+          "stream_url": "http://budatv.streaming.aiproduction.hu/playlist.m3u8",
+          "tvg_id": "HegyvidekTV.hu@SD",
+          "playlist_country_code": "HU",
+          "label": "Hegyvidék TV"
+        },
+        {
+          "channel": "30ATV",
+          "stream_url": "https://30a-tv.com/feeds/mwaretv/30atv.m3u8",
+          "tvg_id": "",
+          "playlist_country_code": "US",
+          "label": "30ATV"
+        },
+        {
+          "channel": "Sidewalks TV",
+          "stream_url": "https://30a-tv.com/feeds/mwaretv/sidewalks.m3u8",
+          "tvg_id": "",
+          "playlist_country_code": "US",
+          "label": "Sidewalks TV"
+        },
+        {
+          "channel": "Golf Kingdom",
+          "stream_url": "https://30a-tv.com/feeds/mwaretv/golf.m3u8",
+          "tvg_id": "",
+          "playlist_country_code": "US",
+          "label": "Golf Kingdom"
+        },
+        {
+          "channel": "30ATV Retro Movies",
+          "stream_url": "https://30a-tv.com/feeds/mwaretv/30atvmovies.m3u8",
+          "tvg_id": "",
+          "playlist_country_code": "US",
+          "label": "30ATV Retro Movies"
+        },
+        {
+          "channel": "30ATV Movies Channel 2",
+          "stream_url": "https://30a-tv.com/feeds/mwaretv/30atvmovies2.m3u8",
+          "tvg_id": "",
+          "playlist_country_code": "US",
+          "label": "30ATV Movies Channel 2"
+        },
+        {
+          "channel": "Luxury Yacht Channel",
+          "stream_url": "https://30a-tv.com/feeds/mwaretv/nautistyles.m3u8",
+          "tvg_id": "",
+          "playlist_country_code": "US",
+          "label": "Luxury Yacht Channel"
+        },
+        {
+          "channel": "30ATV Music Videos",
+          "stream_url": "https://30a-tv.com/feeds/mwaretv/30atvmusic.m3u8",
+          "tvg_id": "",
+          "playlist_country_code": "US",
+          "label": "30ATV Music Videos"
+        },
+        {
+          "channel": "Nothing Scripted",
+          "stream_url": "https://30a-tv.com/feeds/mwaretv/nothingscripted.m3u8",
+          "tvg_id": "",
+          "playlist_country_code": "US",
+          "label": "Nothing Scripted"
+        },
+        {
+          "channel": "Florida Channel",
+          "stream_url": "https://30a-tv.com/feeds/mwaretv/visitflorida.m3u8",
+          "tvg_id": "",
+          "playlist_country_code": "US",
+          "label": "Florida Channel"
+        },
+        {
+          "channel": "30ATV Funny Videos",
+          "stream_url": "https://30a-tv.com/feeds/vidaa/funnyvideos.m3u8",
+          "tvg_id": "",
+          "playlist_country_code": "US",
+          "label": "30ATV Funny Videos"
+        },
+        {
+          "channel": "Sci-Fi Classics",
+          "stream_url": "https://30a-tv.com/feeds/vidaa/scifi.m3u8",
+          "tvg_id": "",
+          "playlist_country_code": "US",
+          "label": "Sci-Fi Classics"
+        },
+        {
+          "channel": "AI Creator TV",
+          "stream_url": "https://30a-tv.com/feeds/vidaa/aicreatortv.m3u8",
+          "tvg_id": "",
+          "playlist_country_code": "US",
+          "label": "AI Creator TV"
+        },
+        {
+          "channel": "Cartoon Classics",
+          "stream_url": "https://rpn.bozztv.com/gusa/gusa-cartoonclassics/index.m3u8",
+          "tvg_id": "",
+          "playlist_country_code": "US",
+          "label": "Cartoon Classics"
+        },
+        {
+          "channel": "Comedy Classics",
+          "stream_url": "https://rpn.bozztv.com/gusa/gusa-comedyclassics/index.m3u8",
+          "tvg_id": "",
+          "playlist_country_code": "US",
+          "label": "Comedy Classics"
+        },
+        {
+          "channel": "Travel & Food TV",
+          "stream_url": "https://rpn.bozztv.com/gusa/gusa-moviemagictv/index.m3u8",
+          "tvg_id": "",
+          "playlist_country_code": "US",
+          "label": "Travel & Food TV"
+        },
+        {
+          "channel": "SciFi Horror Classics",
+          "stream_url": "https://rpn.bozztv.com/dvrfl04/itv04020/index.m3u8",
+          "tvg_id": "",
+          "playlist_country_code": "US",
+          "label": "SciFi Horror Classics"
+        },
+        {
+          "channel": "TV UFOP",
+          "stream_url": "https://app.tvufop.com.br/hls/tvufop.m3u8",
+          "tvg_id": "TVUFOP.br@HD",
+          "playlist_country_code": "BR",
+          "label": "TV UFOP"
+        },
+        {
+          "channel": "TVE RS",
+          "stream_url": "https://streaming.procergs.com.br:8443/tve/stve/playlist.m3u8",
+          "tvg_id": "TVERS.br@SD",
+          "playlist_country_code": "BR",
+          "label": "TVE RS"
+        },
+        {
+          "channel": "France 24 English",
+          "stream_url": "https://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/master_5000.m3u8",
+          "tvg_id": "France24.fr@English",
+          "playlist_country_code": "FR",
+          "label": "France 24 English"
+        },
+        {
+          "channel": "France 24 Français",
+          "stream_url": "https://live.france24.com/hls/live/2037179/F24_FR_HI_HLS/master_5000.m3u8",
+          "tvg_id": "France24.fr@French",
+          "playlist_country_code": "FR",
+          "label": "France 24 Français"
+        },
+        {
+          "channel": "GZT",
+          "stream_url": "https://gzttv-live.lg.mncdn.com/gzttv-live/gzttv/playlist.m3u8",
+          "tvg_id": "GZT.tr@SD",
+          "playlist_country_code": "TR",
+          "label": "GZT"
+        },
+        {
+          "channel": "Classic Arts Showcase",
+          "stream_url": "https://classicarts.akamaized.net/hls/live/1024257/CAS/master.m3u8",
+          "tvg_id": "ClassicArtsShowcase.us@SD",
+          "playlist_country_code": "US",
+          "label": "Classic Arts Showcase"
+        },
+        {
+          "channel": "Savoir media",
+          "stream_url": "https://hls.savoir.media/live/stream.m3u8",
+          "tvg_id": "Savoirmedia.ca@CFTUDT",
+          "playlist_country_code": "CA",
+          "label": "Savoir media"
+        },
+        {
+          "channel": "OK Kiel",
+          "stream_url": "https://live-cdn.oksh.de/play/hls/kieltv/index.m3u8",
+          "tvg_id": "OKKiel.de@SD",
+          "playlist_country_code": "DE",
+          "label": "OK Kiel"
+        },
+        {
+          "channel": "TVOMIX",
+          "stream_url": "https://cloud.tvomix.com/TVOMIX/index.m3u8",
+          "tvg_id": "TVOMIX.es@HD",
+          "playlist_country_code": "ES",
+          "label": "TVOMIX"
+        },
+        {
+          "channel": "Air Connect TV",
+          "stream_url": "https://tv.airconnectradio.com/live.m3u8",
+          "tvg_id": "AirConnectTV.fr@SD",
+          "playlist_country_code": "FR",
+          "label": "Air Connect TV"
+        },
+        {
+          "channel": "Peer TV South Tyrol (English)",
+          "stream_url": "https://iptv.peer.biz/live/peertv-en.m3u8",
+          "tvg_id": "PeerTVSouthTyrol.it@SD",
+          "playlist_country_code": "IT",
+          "label": "Peer TV South Tyrol (English)"
+        },
+        {
+          "channel": "Peer TV Südtirol (German)",
+          "stream_url": "https://iptv.peer.biz/live/peertv.m3u8",
+          "tvg_id": "PeerTVSudtirol.it@SD",
+          "playlist_country_code": "IT",
+          "label": "Peer TV Südtirol (German)"
+        },
+        {
+          "channel": "EBC Lifelong Learning",
+          "stream_url": "https://iptv.ebc.edu.kh/iptv/channel/2.m3u8",
+          "tvg_id": "EBCLifelongLearning.kh@SD",
+          "playlist_country_code": "KH",
+          "label": "EBC Lifelong Learning"
+        },
+        {
+          "channel": "EBS 1TV",
+          "stream_url": "https://ebsonair.ebs.co.kr/ebs1familypc/familypc1m/playlist.m3u8",
+          "tvg_id": "EBS1TV.kr@SD",
+          "playlist_country_code": "KR",
+          "label": "EBS 1TV"
+        },
+        {
+          "channel": "OUN",
+          "stream_url": "https://live.knou.ac.kr/knou1/live1/playlist.m3u8",
+          "tvg_id": "OUN.kr@SD",
+          "playlist_country_code": "KR",
+          "label": "OUN"
+        },
+        {
+          "channel": "Palm Beaches TV",
+          "stream_url": "https://live.feed.thepalmbeaches.tv/index.m3u8",
+          "tvg_id": "PalmBeachesTV.us@SD",
+          "playlist_country_code": "US",
+          "label": "Palm Beaches TV"
+        },
+        {
+          "channel": "JungleTV",
+          "stream_url": "https://live.junglekitten.nl/hls/stream.m3u8",
+          "tvg_id": "",
+          "playlist_country_code": "NL",
+          "label": "JungleTV"
+        },
+        {
+          "channel": "World of DJs Channel",
+          "stream_url": "https://radio.worldofdjschannel.com.br/hls/stream.m3u8",
+          "tvg_id": "",
+          "playlist_country_code": "ZZ",
+          "label": "World of DJs Channel"
+        },
+        {
+          "channel": "Owncast TV",
+          "stream_url": "https://watch.owncast.online/hls/stream.m3u8",
+          "tvg_id": "",
+          "playlist_country_code": "ZZ",
+          "label": "Owncast TV"
+        },
+        {
+          "channel": "NOTORIEX LEGACY Streaming",
+          "stream_url": "https://streamlive.ntrx.top/hls/stream.m3u8",
+          "tvg_id": "",
+          "playlist_country_code": "ZZ",
+          "label": "NOTORIEX LEGACY Streaming"
+        },
+        {
+          "channel": "88x31 TV (retest)",
+          "stream_url": "https://live.88x31.app/hls/stream.m3u8",
+          "tvg_id": "",
+          "playlist_country_code": "ZZ",
+          "label": "88x31 TV (retest)"
+        }
       ]
     }
   },

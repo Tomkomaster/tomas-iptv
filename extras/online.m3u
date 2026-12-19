@@ -54,3 +54,122 @@ https://stream.unusualart.net/hls/stream.m3u8
 # Source: https://toninhos.tv.br/
 #EXTINF:-1 tvg-name="TV WEB" country-code="BR" group-title="Culture",TV WEB
 https://toninhos.tv.br/hls/stream.m3u8
+
+# Online TV batch 3 — owner-approved PC/TV trials, 2026-12-19.
+# Source: https://www.oiktv.cz/zive-vysilani/
+#EXTINF:-1 tvg-id="OIKTV.cz" tvg-name="OIK TV" country-code="CZ" group-title="Local" language-codes="ces",OIK TV
+https://1802425525.rsc.cdn77.org/1802425525/index.m3u8
+# Source: https://www.litomericko24.cz/zive/
+#EXTINF:-1 tvg-name="RT Ústecko" country-code="CZ" group-title="Local" language-codes="ces",RT Ústecko
+https://mmuk-stream.pxc.rfa.cz/RT-Litomerice/master.m3u8
+# Source: https://hegyvidektv.hu/
+#EXTINF:-1 tvg-id="HegyvidekTV.hu@SD" tvg-name="Hegyvidék TV" country-code="HU" group-title="Local" language-codes="hun",Hegyvidék TV
+http://budatv.streaming.aiproduction.hu/playlist.m3u8
+# Source: https://30a-tv.com/m3u8-channels/
+#EXTINF:-1 tvg-name="30ATV" country-code="US" group-title="General" tvg-logo="https://30a-tv.com/wp-content/uploads/2024/03/30atv-logo-360x203-1.png",30ATV
+https://30a-tv.com/feeds/mwaretv/30atv.m3u8
+# Source: https://30a-tv.com/m3u8-channels/
+#EXTINF:-1 tvg-name="Sidewalks TV" country-code="US" group-title="Entertainment" tvg-logo="https://30a-tv.com/30a/wp-content/uploads/2018/07/sidewalks-1280-x-720.png",Sidewalks TV
+https://30a-tv.com/feeds/mwaretv/sidewalks.m3u8
+# Source: https://30a-tv.com/m3u8-channels/
+#EXTINF:-1 tvg-name="Golf Kingdom" country-code="US" group-title="Sports" tvg-logo="https://30a-tv.com/30a/wp-content/uploads/2026/02/golf-kingdom-logo-360x203-1.png",Golf Kingdom
+https://30a-tv.com/feeds/mwaretv/golf.m3u8
+# Source: https://30a-tv.com/m3u8-channels/
+#EXTINF:-1 tvg-name="30ATV Retro Movies" country-code="US" group-title="Movies" tvg-logo="https://30a-tv.com/wp-content/uploads/2024/03/30atv-movies-logo-360x203-1.png",30ATV Retro Movies
+https://30a-tv.com/feeds/mwaretv/30atvmovies.m3u8
+# Source: https://30a-tv.com/m3u8-channels/
+#EXTINF:-1 tvg-name="30ATV Movies Channel 2" country-code="US" group-title="Movies" tvg-logo="https://30a-tv.com/30a/wp-content/uploads/2026/02/30atv-movies-channel-2-icon-1.png",30ATV Movies Channel 2
+https://30a-tv.com/feeds/mwaretv/30atvmovies2.m3u8
+# Source: https://30a-tv.com/m3u8-channels/
+#EXTINF:-1 tvg-name="Luxury Yacht Channel" country-code="US" group-title="Lifestyle" tvg-logo="https://30a-tv.com/30a/wp-content/uploads/2022/08/nautistyles-blue-png.png",Luxury Yacht Channel
+https://30a-tv.com/feeds/mwaretv/nautistyles.m3u8
+# Source: https://30a-tv.com/m3u8-channels/
+#EXTINF:-1 tvg-name="30ATV Music Videos" country-code="US" group-title="Music" tvg-logo="https://30a-tv.com/30a/wp-content/uploads/2026/02/30atv-music-logo.png",30ATV Music Videos
+https://30a-tv.com/feeds/mwaretv/30atvmusic.m3u8
+# Source: https://30a-tv.com/m3u8-channels/
+#EXTINF:-1 tvg-name="Nothing Scripted" country-code="US" group-title="Entertainment" tvg-logo="https://30a-tv.com/wp-content/uploads/2019/03/nothing-scripted-Channel.jpg",Nothing Scripted
+https://30a-tv.com/feeds/mwaretv/nothingscripted.m3u8
+# Source: https://30a-tv.com/m3u8-channels/
+#EXTINF:-1 tvg-name="Florida Channel" country-code="US" group-title="Travel" tvg-logo="https://30a-tv.com/30a/wp-content/uploads/2023/08/florida-tv.jpg",Florida Channel
+https://30a-tv.com/feeds/mwaretv/visitflorida.m3u8
+# Source: https://30a-tv.com/m3u8-channels/
+#EXTINF:-1 tvg-name="30ATV Funny Videos" country-code="US" group-title="Entertainment" tvg-logo="https://30a-tv.com/wp-content/uploads/2024/03/30atv-funny-videos-logo-360x203-1.png",30ATV Funny Videos
+https://30a-tv.com/feeds/vidaa/funnyvideos.m3u8
+# Source: https://30a-tv.com/m3u8-channels/
+#EXTINF:-1 tvg-name="Sci-Fi Classics" country-code="US" group-title="Movies",Sci-Fi Classics
+https://30a-tv.com/feeds/vidaa/scifi.m3u8
+# Source: https://30a-tv.com/m3u8-channels/
+#EXTINF:-1 tvg-name="AI Creator TV" country-code="US" group-title="Technology",AI Creator TV
+https://30a-tv.com/feeds/vidaa/aicreatortv.m3u8
+# Source: https://30a-tv.com/m3u8-channels/
+#EXTINF:-1 tvg-name="Cartoon Classics" country-code="US" group-title="Classic",Cartoon Classics
+https://rpn.bozztv.com/gusa/gusa-cartoonclassics/index.m3u8
+# Source: https://30a-tv.com/m3u8-channels/
+#EXTINF:-1 tvg-name="Comedy Classics" country-code="US" group-title="Classic",Comedy Classics
+https://rpn.bozztv.com/gusa/gusa-comedyclassics/index.m3u8
+# Source: https://30a-tv.com/m3u8-channels/
+#EXTINF:-1 tvg-name="Travel & Food TV" country-code="US" group-title="Travel" tvg-logo="https://30a-tv.com/wp-content/plugins/30atv-multiview/logos/travel-food.webp",Travel & Food TV
+https://rpn.bozztv.com/gusa/gusa-moviemagictv/index.m3u8
+# Source: https://30a-tv.com/m3u8-channels/
+#EXTINF:-1 tvg-name="SciFi Horror Classics" country-code="US" group-title="Movies" tvg-logo="https://30a-tv.com/wp-content/plugins/30atv-multiview/logos/scifi-horror.webp",SciFi Horror Classics
+https://rpn.bozztv.com/dvrfl04/itv04020/index.m3u8
+# Source: https://www.tvufop.com.br/
+#EXTINF:-1 tvg-id="TVUFOP.br@HD" tvg-name="TV UFOP" country-code="BR" group-title="Education" tvg-logo="https://raw.githubusercontent.com/daniloroxette/tvufop/refs/heads/main/images/tvufop_logo.png",TV UFOP
+https://app.tvufop.com.br/hls/tvufop.m3u8
+# Source: https://www.tve.com.br/
+#EXTINF:-1 tvg-id="TVERS.br@SD" tvg-name="TVE RS" country-code="BR" group-title="Culture" tvg-logo="https://i.imgur.com/MQ6lJpS.png",TVE RS
+https://streaming.procergs.com.br:8443/tve/stve/playlist.m3u8
+# Source: https://www.france24.com/en/live
+#EXTINF:-1 tvg-id="France24.fr@English" tvg-name="France 24 English" country-code="FR" group-title="News",France 24 English
+https://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/master_5000.m3u8
+# Source: https://www.france24.com/fr/direct
+#EXTINF:-1 tvg-id="France24.fr@French" tvg-name="France 24 Français" country-code="FR" group-title="News",France 24 Français
+https://live.france24.com/hls/live/2037179/F24_FR_HI_HLS/master_5000.m3u8
+# Source: https://www.gzt.com/canli-yayin
+#EXTINF:-1 tvg-id="GZT.tr@SD" tvg-name="GZT" country-code="TR" group-title="Documentary",GZT
+https://gzttv-live.lg.mncdn.com/gzttv-live/gzttv/playlist.m3u8
+# Source: https://www.classicartsshowcase.org/watch-classic-arts-showcase/
+#EXTINF:-1 tvg-id="ClassicArtsShowcase.us@SD" tvg-name="Classic Arts Showcase" country-code="US" group-title="Culture" tvg-logo="https://i.imgur.com/M6FFkc3.png",Classic Arts Showcase
+https://classicarts.akamaized.net/hls/live/1024257/CAS/master.m3u8
+# Source: https://savoir.media/
+#EXTINF:-1 tvg-id="Savoirmedia.ca@CFTUDT" tvg-name="Savoir media" country-code="CA" group-title="Education" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/97/Savoir_m%C3%A9dia_logo_3.png",Savoir media
+https://hls.savoir.media/live/stream.m3u8
+# Source: https://www.oksh.de/ki/
+#EXTINF:-1 tvg-id="OKKiel.de@SD" tvg-name="OK Kiel" country-code="DE" group-title="Local" tvg-logo="https://i.imgur.com/eToHabX.png",OK Kiel
+https://live-cdn.oksh.de/play/hls/kieltv/index.m3u8
+# Source: https://tvomix.com
+#EXTINF:-1 tvg-id="TVOMIX.es@HD" tvg-name="TVOMIX" country-code="ES" group-title="Music" tvg-logo="https://ugc.production.linktr.ee/7ef61237-c46d-456b-afe3-a42ef49a979e_Mejorado2.png",TVOMIX
+https://cloud.tvomix.com/TVOMIX/index.m3u8
+# Source: https://airconnectradio.com/tv
+#EXTINF:-1 tvg-id="AirConnectTV.fr@SD" tvg-name="Air Connect TV" country-code="FR" group-title="Music" tvg-logo="https://airconnectradio.com/img/ac-grand-rouge.png",Air Connect TV
+https://tv.airconnectradio.com/live.m3u8
+# Source: https://www.peer.tv/en
+#EXTINF:-1 tvg-id="PeerTVSouthTyrol.it@SD" tvg-name="Peer TV South Tyrol" country-code="IT" group-title="Travel" tvg-logo="https://www.peer.biz/peertv-iptv/peer-tv-south-tyrol.png",Peer TV South Tyrol
+https://iptv.peer.biz/live/peertv-en.m3u8
+# Source: https://www.peer.tv/
+#EXTINF:-1 tvg-id="PeerTVSudtirol.it@SD" tvg-name="Peer TV Südtirol" country-code="IT" group-title="Travel" tvg-logo="https://www.peer.biz/peertv-iptv/peer-tv-suedtirol.png",Peer TV Südtirol
+https://iptv.peer.biz/live/peertv.m3u8
+# Source: https://ebc.edu.kh/
+#EXTINF:-1 tvg-id="EBCLifelongLearning.kh@SD" tvg-name="EBC Lifelong Learning" country-code="KH" group-title="Education" tvg-logo="https://elearning.ebc.edu.kh/pluginfile.php/1/theme_remui/logo/1770608989/ebc-logo.png",EBC Lifelong Learning
+https://iptv.ebc.edu.kh/iptv/channel/2.m3u8
+# Source: https://www.ebs.co.kr/tv/home
+#EXTINF:-1 tvg-id="EBS1TV.kr@SD" tvg-name="EBS 1TV" country-code="KR" group-title="Education" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/EBS_1TV_Logo.svg/960px-EBS_1TV_Logo.svg.png",EBS 1TV
+https://ebsonair.ebs.co.kr/ebs1familypc/familypc1m/playlist.m3u8
+# Source: http://oun.knou.ac.kr/
+#EXTINF:-1 tvg-id="OUN.kr@SD" tvg-name="OUN" country-code="KR" group-title="Education" tvg-logo="https://i.imgur.com/7s6JtcU.png",OUN
+https://live.knou.ac.kr/knou1/live1/playlist.m3u8
+# Source: https://www.thepalmbeaches.tv/
+#EXTINF:-1 tvg-id="PalmBeachesTV.us@SD" tvg-name="Palm Beaches TV" country-code="US" group-title="Travel" tvg-logo="https://i.imgur.com/kBol4Pf.png",Palm Beaches TV
+https://live.feed.thepalmbeaches.tv/index.m3u8
+# Source: https://live.junglekitten.nl/
+#EXTINF:-1 tvg-name="JungleTV" country-code="NL" group-title="Music",JungleTV
+https://live.junglekitten.nl/hls/stream.m3u8
+# Source: https://radio.worldofdjschannel.com.br/
+#EXTINF:-1 tvg-name="World of DJs Channel" country-code="ZZ" group-title="Music",World of DJs Channel
+https://radio.worldofdjschannel.com.br/hls/stream.m3u8
+# Source: https://watch.owncast.online/
+#EXTINF:-1 tvg-name="Owncast TV" country-code="ZZ" group-title="Technology",Owncast TV
+https://watch.owncast.online/hls/stream.m3u8
+# Source: https://streamlive.ntrx.top/
+#EXTINF:-1 tvg-name="NOTORIEX LEGACY Streaming" country-code="ZZ" group-title="Gaming",NOTORIEX LEGACY Streaming
+https://streamlive.ntrx.top/hls/stream.m3u8
