@@ -23178,6 +23178,21 @@
       "reason": "Owner PC and TV playback passed on 2026-12-19.",
       "notes": "Owner reported PC playback working and confirmed Šlágr Premium on TV in build #642. Spoken-language identity was not separately verified.",
       "samsung_note": "Owner TV playback test 2026-12-19: working."
+    },
+    {
+      "channel": "24hr KPOP-TV",
+      "stream_url": "https://live.24hrkpop.com/hls/stream.m3u8",
+      "tvg_id": "",
+      "playlist_country_code": "US",
+      "vlc": "works",
+      "samsung": "not_tested",
+      "vlc_note": "Owner reported PC VLC playback working on 2026-12-19.",
+      "samsung_note": "Hisense VIDAA TV playback pending.",
+      "tested_on": "2026-12-19",
+      "provenance": "Official broadcaster — https://www.24hrkpop.com/how-to-watch-1",
+      "discovery": "Official Owncast watch page converted to documented HLS endpoint.",
+      "notes": "Owner approved temporary main-playlist TV trial. Spoken language and EPG identity not verified.",
+      "exclude_from_playlist": false
     }
   ]
 }

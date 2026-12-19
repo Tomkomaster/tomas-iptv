@@ -114,6 +114,17 @@
         "direct joj cdn",
         "joj cdn"
       ]
+    },
+    "main_playlist_tv_trials": {
+      "approved_on": "2026-12-19",
+      "feeds": [
+        {
+          "stream_url": "https://live.24hrkpop.com/hls/stream.m3u8",
+          "playlist_country_code": "US",
+          "tvg_id": "",
+          "label": "24hr KPOP-TV"
+        }
+      ]
     }
   },
   "previous_report_url": "https://tomkomaster.github.io/tomas-iptv/report.json",
@@ -410,6 +421,13 @@
       "language_codes": [
         "srp"
       ]
+    },
+    {
+      "name": "Official online TV test sources",
+      "kind": "extras",
+      "path": "extras/online.m3u",
+      "country_code": "US",
+      "country_name": "United States"
     }
   ],
   "default_country_code": "HU",
