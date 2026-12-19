@@ -7,7 +7,11 @@
     "RO": "Romania",
     "AT": "Austria",
     "RS": "Serbia",
-    "US": "United States"
+    "US": "United States",
+    "NL": "Netherlands",
+    "IT": "Italy",
+    "BR": "Brazil",
+    "ZZ": "International / unspecified"
   },
   "identity_overrides_path": "data/identity_overrides.json",
   "logo_overrides_path": "data/logo_overrides.json",
@@ -114,6 +118,101 @@
         "broadcaster cdn",
         "direct joj cdn",
         "joj cdn"
+      ]
+    },
+    "main_playlist_tv_trials": {
+      "approved_on": "2026-12-19",
+      "feeds": [
+        {
+          "stream_url": "https://cdnsk003.panaccess.com/local/Poprad/index.m3u8",
+          "playlist_country_code": "SK",
+          "tvg_id": "TVPoprad.sk@SD",
+          "label": "TV Poprad"
+        },
+        {
+          "stream_url": "https://tv.sleutelstad.nl/hls/stream.m3u8",
+          "playlist_country_code": "NL",
+          "tvg_id": "",
+          "label": "Sleutelstad TV"
+        },
+        {
+          "stream_url": "https://stream.ijmond360.it/hls/stream.m3u8",
+          "playlist_country_code": "NL",
+          "tvg_id": "",
+          "label": "IJmond 360"
+        },
+        {
+          "stream_url": "https://live.omroepnet.nl/hls/stream.m3u8",
+          "playlist_country_code": "NL",
+          "tvg_id": "",
+          "label": "XON"
+        },
+        {
+          "stream_url": "https://Sheridanmedia.tv/hls/stream.m3u8",
+          "playlist_country_code": "US",
+          "tvg_id": "",
+          "label": "Sheridan Media TV"
+        },
+        {
+          "stream_url": "https://live.retrostrange.com/hls/stream.m3u8",
+          "playlist_country_code": "ZZ",
+          "tvg_id": "",
+          "label": "RetroStrange TV"
+        },
+        {
+          "stream_url": "https://tv.theindiebeat.fm/hls/stream.m3u8",
+          "playlist_country_code": "ZZ",
+          "tvg_id": "",
+          "label": "The Indie Beat Television"
+        },
+        {
+          "stream_url": "https://rtv.opensalerno.it/hls/stream.m3u8",
+          "playlist_country_code": "IT",
+          "tvg_id": "",
+          "label": "RTV OpenSalerno"
+        },
+        {
+          "stream_url": "https://online.geyetv.com/hls/stream.m3u8",
+          "playlist_country_code": "ZZ",
+          "tvg_id": "",
+          "label": "G-EYE TV"
+        },
+        {
+          "stream_url": "https://live.88x31.app/hls/stream.m3u8",
+          "playlist_country_code": "ZZ",
+          "tvg_id": "",
+          "label": "88x31 TV"
+        },
+        {
+          "stream_url": "https://tv.media-zoetermeer.nl/hls/stream.m3u8",
+          "playlist_country_code": "NL",
+          "tvg_id": "",
+          "label": "Media Zoetermeer TV"
+        },
+        {
+          "stream_url": "https://leighton.prcht.host/hls/stream.m3u8",
+          "playlist_country_code": "US",
+          "tvg_id": "",
+          "label": "Leighton Media Live"
+        },
+        {
+          "stream_url": "https://theupperleft.thesprawl.online/hls/stream.m3u8",
+          "playlist_country_code": "US",
+          "tvg_id": "",
+          "label": "TheUpperLeft"
+        },
+        {
+          "stream_url": "https://stream.unusualart.net/hls/stream.m3u8",
+          "playlist_country_code": "ZZ",
+          "tvg_id": "",
+          "label": "Unusual Art"
+        },
+        {
+          "stream_url": "https://toninhos.tv.br/hls/stream.m3u8",
+          "playlist_country_code": "BR",
+          "tvg_id": "",
+          "label": "TV WEB"
+        }
       ]
     }
   },

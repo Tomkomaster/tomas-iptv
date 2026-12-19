@@ -5,3 +5,52 @@
 # PC VLC and Hisense VIDAA TV both passed 2026-12-19.
 #EXTINF:-1 tvg-name="24hr KPOP-TV" country-code="US" group-title="Music",24hr KPOP-TV
 https://live.24hrkpop.com/hls/stream.m3u8
+
+# Online TV mixed source discovery — owner-approved PC/TV trials, 2026-12-19.
+# Owncast directory: https://owncast.directory/api/iptv (broadcaster opt-in).
+# External playback instructions: https://owncast.online/docs/watching-streams/
+# Source: https://www.tvpoprad.sk/live/
+#EXTINF:-1 tvg-id="TVPoprad.sk@SD" tvg-name="TV Poprad" country-code="SK" group-title="Local" language-codes="slk",TV Poprad
+https://cdnsk003.panaccess.com/local/Poprad/index.m3u8
+# Source: https://tv.sleutelstad.nl/
+#EXTINF:-1 tvg-name="Sleutelstad TV" country-code="NL" group-title="Local",Sleutelstad TV
+https://tv.sleutelstad.nl/hls/stream.m3u8
+# Source: https://ijmond360.nl/frequenties/
+#EXTINF:-1 tvg-name="IJmond 360" country-code="NL" group-title="Local",IJmond 360
+https://stream.ijmond360.it/hls/stream.m3u8
+# Source: https://xon.nu/programmering-xon/
+#EXTINF:-1 tvg-name="XON" country-code="NL" group-title="Local",XON
+https://live.omroepnet.nl/hls/stream.m3u8
+# Source: https://sheridanmedia.tv/
+#EXTINF:-1 tvg-name="Sheridan Media TV" country-code="US" group-title="Local",Sheridan Media TV
+https://Sheridanmedia.tv/hls/stream.m3u8
+# Source: https://retrostrange.com/channels/
+#EXTINF:-1 tvg-name="RetroStrange TV" country-code="ZZ" group-title="Movies",RetroStrange TV
+https://live.retrostrange.com/hls/stream.m3u8
+# Source: https://tv.theindiebeat.fm/
+#EXTINF:-1 tvg-name="The Indie Beat Television" country-code="ZZ" group-title="Music",The Indie Beat Television
+https://tv.theindiebeat.fm/hls/stream.m3u8
+# Source: https://www.opensalerno.it/index.php/diretta-tv
+#EXTINF:-1 tvg-name="RTV OpenSalerno" country-code="IT" group-title="Culture",RTV OpenSalerno
+https://rtv.opensalerno.it/hls/stream.m3u8
+# Source: https://online.geyetv.com/
+#EXTINF:-1 tvg-name="G-EYE TV" country-code="ZZ" group-title="Entertainment",G-EYE TV
+https://online.geyetv.com/hls/stream.m3u8
+# Source: https://owncast.directory/
+#EXTINF:-1 tvg-name="88x31 TV" country-code="ZZ" group-title="Entertainment",88x31 TV
+https://live.88x31.app/hls/stream.m3u8
+# Source: https://media-zoetermeer.nl/
+#EXTINF:-1 tvg-name="Media Zoetermeer TV" country-code="NL" group-title="Local",Media Zoetermeer TV
+https://tv.media-zoetermeer.nl/hls/stream.m3u8
+# Source: https://owncast.directory/
+#EXTINF:-1 tvg-name="Leighton Media Live" country-code="US" group-title="Local",Leighton Media Live
+https://leighton.prcht.host/hls/stream.m3u8
+# Source: https://theupperleft.thesprawl.online/
+#EXTINF:-1 tvg-name="TheUpperLeft" country-code="US" group-title="Lifestyle",TheUpperLeft
+https://theupperleft.thesprawl.online/hls/stream.m3u8
+# Source: https://stream.unusualart.net/
+#EXTINF:-1 tvg-name="Unusual Art" country-code="ZZ" group-title="Culture",Unusual Art
+https://stream.unusualart.net/hls/stream.m3u8
+# Source: https://toninhos.tv.br/
+#EXTINF:-1 tvg-name="TV WEB" country-code="BR" group-title="Culture",TV WEB
+https://toninhos.tv.br/hls/stream.m3u8
