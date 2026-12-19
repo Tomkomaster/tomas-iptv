@@ -22675,15 +22675,16 @@
       "tvg_id": "Antena3Constanta.ro@SD",
       "playlist_country_code": "RO",
       "output_country_code": "RO",
-      "samsung": "not_tested",
+      "samsung": "works",
       "provenance": "https://github.com/iptv-org/iptv/blob/master/streams/ro.m3u",
       "discovery": "Recovery candidate (new upstream candidate), exact stream URL.",
       "vlc": "works",
       "vlc_note": "Owner reported PC playback working on 2026-12-19; player not specified.",
       "tested_on": "2026-12-19",
       "exclude_from_playlist": false,
-      "reason": "Owner PC playback passed on 2026-12-19; TV test pending.",
-      "notes": "Owner reported Antena 3 Constanta (576p) working in the PC test batch. No separate TV or spoken-language verification recorded."
+      "reason": "Owner PC and TV playback passed on 2026-12-19.",
+      "notes": "Owner reported PC playback working and confirmed Antena 3 Constanta (576p) on TV in build #642. Spoken-language identity was not separately verified.",
+      "samsung_note": "Owner TV playback test 2026-12-19: working."
     },
     {
       "channel": "Antena 3 Suceava",
@@ -22691,15 +22692,16 @@
       "tvg_id": "Antena3Suceava.ro@SD",
       "playlist_country_code": "RO",
       "output_country_code": "RO",
-      "samsung": "not_tested",
+      "samsung": "works",
       "provenance": "https://github.com/iptv-org/iptv/blob/master/streams/ro.m3u",
       "discovery": "Recovery candidate (new upstream candidate), exact stream URL.",
       "vlc": "works",
       "vlc_note": "Owner reported PC playback working on 2026-12-19; player not specified.",
       "tested_on": "2026-12-19",
       "exclude_from_playlist": false,
-      "reason": "Owner PC playback passed on 2026-12-19; TV test pending.",
-      "notes": "Owner reported Antena 3 Suceava (576i) working in the PC test batch. No separate TV or spoken-language verification recorded."
+      "reason": "Owner PC and TV playback passed on 2026-12-19.",
+      "notes": "Owner reported PC playback working and confirmed Antena 3 Suceava (576i) on TV in build #642. Spoken-language identity was not separately verified.",
+      "samsung_note": "Owner TV playback test 2026-12-19: working."
     },
     {
       "channel": "Arges TV",
@@ -22707,15 +22709,16 @@
       "tvg_id": "ArgesTV.ro@SD",
       "playlist_country_code": "RO",
       "output_country_code": "RO",
-      "samsung": "not_tested",
+      "samsung": "works",
       "provenance": "https://github.com/iptv-org/iptv/blob/master/streams/ro.m3u",
       "discovery": "Recovery candidate (new upstream candidate), exact stream URL.",
       "vlc": "works",
       "vlc_note": "Owner reported PC playback working on 2026-12-19; player not specified.",
       "tested_on": "2026-12-19",
       "exclude_from_playlist": false,
-      "reason": "Owner PC playback passed on 2026-12-19; TV test pending.",
-      "notes": "Owner reported Arges TV (720p) working in the PC test batch. No separate TV or spoken-language verification recorded."
+      "reason": "Owner PC and TV playback passed on 2026-12-19.",
+      "notes": "Owner reported PC playback working and confirmed Arges TV (720p) on TV in build #642. Spoken-language identity was not separately verified.",
+      "samsung_note": "Owner TV playback test 2026-12-19: working."
     },
     {
       "channel": "AS TV",
@@ -22723,15 +22726,16 @@
       "tvg_id": "ASTV.ro@SD",
       "playlist_country_code": "RO",
       "output_country_code": "RO",
-      "samsung": "not_tested",
+      "samsung": "works",
       "provenance": "https://github.com/iptv-org/iptv/blob/master/streams/ro.m3u",
       "discovery": "Recovery candidate (new upstream candidate), exact stream URL.",
       "vlc": "works",
       "vlc_note": "Owner reported PC playback working on 2026-12-19; player not specified.",
       "tested_on": "2026-12-19",
       "exclude_from_playlist": false,
-      "reason": "Owner PC playback passed on 2026-12-19; TV test pending.",
-      "notes": "Owner reported AS TV (Romania) (576p) working in the PC test batch. No separate TV or spoken-language verification recorded."
+      "reason": "Owner PC and TV playback passed on 2026-12-19.",
+      "notes": "Owner reported PC playback working and confirmed AS TV (Romania) (576p) on TV in build #642. Spoken-language identity was not separately verified.",
+      "samsung_note": "Owner TV playback test 2026-12-19: working."
     },
     {
       "channel": "Blic TV",
@@ -22739,15 +22743,16 @@
       "tvg_id": "BlicTV.rs@SD",
       "playlist_country_code": "RS",
       "output_country_code": "RS",
-      "samsung": "not_tested",
+      "samsung": "works",
       "provenance": "https://github.com/Free-TV/IPTV/blob/master/playlists/playlist_serbia.m3u8",
       "discovery": "Recovery candidate (new regional candidate), exact stream URL.",
       "vlc": "works",
       "vlc_note": "Owner reported PC playback working on 2026-12-19; player not specified.",
       "tested_on": "2026-12-19",
       "exclude_from_playlist": false,
-      "reason": "Owner PC playback passed on 2026-12-19; TV test pending.",
-      "notes": "Owner reported Blic TV working in the PC test batch. No separate TV or spoken-language verification recorded."
+      "reason": "Owner PC and TV playback passed on 2026-12-19.",
+      "notes": "Owner reported PC playback working and confirmed Blic TV on TV in build #642. Spoken-language identity was not separately verified.",
+      "samsung_note": "Owner TV playback test 2026-12-19: working."
     },
     {
       "channel": "CT24",
@@ -22755,15 +22760,16 @@
       "tvg_id": "CT24.cz@SD",
       "playlist_country_code": "CZ",
       "output_country_code": "CZ",
-      "samsung": "not_tested",
+      "samsung": "works",
       "provenance": "https://github.com/iptv-org/iptv/blob/master/streams/sk_antik.m3u",
       "discovery": "Recovery candidate (backup), exact stream URL.",
       "vlc": "works",
       "vlc_note": "Owner reported PC playback working on 2026-12-19; player not specified.",
       "tested_on": "2026-12-19",
       "exclude_from_playlist": false,
-      "reason": "Owner PC playback passed on 2026-12-19; TV test pending.",
-      "notes": "Owner reported CT24 Feed 2 working in the PC test batch. No separate TV or spoken-language verification recorded."
+      "reason": "Owner PC and TV playback passed on 2026-12-19.",
+      "notes": "Owner reported PC playback working and confirmed CT24 Feed 2 on TV in build #642. Spoken-language identity was not separately verified.",
+      "samsung_note": "Owner TV playback test 2026-12-19: working."
     },
     {
       "channel": "Hír TV",
@@ -22771,15 +22777,16 @@
       "tvg_id": "HirTV.hu@SD",
       "playlist_country_code": "HU",
       "output_country_code": "HU",
-      "samsung": "not_tested",
+      "samsung": "works",
       "provenance": "https://github.com/iptv-org/iptv/blob/master/streams/hu.m3u",
       "discovery": "Recovery candidate (replacement), exact stream URL.",
       "vlc": "works",
       "vlc_note": "Owner reported PC playback working on 2026-12-19; player not specified.",
       "tested_on": "2026-12-19",
       "exclude_from_playlist": false,
-      "reason": "Owner PC playback passed on 2026-12-19; TV test pending.",
-      "notes": "Owner reported Hir TV working in the PC test batch. No separate TV or spoken-language verification recorded."
+      "reason": "Owner PC and TV playback passed on 2026-12-19.",
+      "notes": "Owner reported PC playback working and confirmed Hir TV on TV in build #642. Spoken-language identity was not separately verified.",
+      "samsung_note": "Owner TV playback test 2026-12-19: working."
     },
     {
       "channel": "Kechnec TV",
@@ -22787,15 +22794,16 @@
       "tvg_id": "KechnecTV.sk@SD",
       "playlist_country_code": "SK",
       "output_country_code": "SK",
-      "samsung": "not_tested",
+      "samsung": "works",
       "provenance": "https://github.com/iptv-org/iptv/blob/master/streams/sk.m3u",
       "discovery": "Recovery candidate (new upstream candidate), exact stream URL.",
       "vlc": "works",
       "vlc_note": "Owner reported PC playback working on 2026-12-19; player not specified.",
       "tested_on": "2026-12-19",
       "exclude_from_playlist": false,
-      "reason": "Owner PC playback passed on 2026-12-19; TV test pending.",
-      "notes": "Owner reported Kechnec TV working in the PC test batch. No separate TV or spoken-language verification recorded."
+      "reason": "Owner PC and TV playback passed on 2026-12-19.",
+      "notes": "Owner reported PC playback working and confirmed Kechnec TV on TV in build #642. Spoken-language identity was not separately verified.",
+      "samsung_note": "Owner TV playback test 2026-12-19: working."
     },
     {
       "channel": "KTV",
@@ -22803,15 +22811,16 @@
       "tvg_id": "KTV.rs@SD",
       "playlist_country_code": "RS",
       "output_country_code": "RS",
-      "samsung": "not_tested",
+      "samsung": "works",
       "provenance": "https://github.com/iptv-org/iptv/blob/master/streams/rs.m3u",
       "discovery": "Recovery candidate (new upstream candidate), exact stream URL.",
       "vlc": "works",
       "vlc_note": "Owner reported PC playback working on 2026-12-19; player not specified.",
       "tested_on": "2026-12-19",
       "exclude_from_playlist": false,
-      "reason": "Owner PC playback passed on 2026-12-19; TV test pending.",
-      "notes": "Owner reported KTV (Serbia) (1080p) working in the PC test batch. No separate TV or spoken-language verification recorded."
+      "reason": "Owner PC and TV playback passed on 2026-12-19.",
+      "notes": "Owner reported PC playback working and confirmed KTV (Serbia) (1080p) on TV in build #642. Spoken-language identity was not separately verified.",
+      "samsung_note": "Owner TV playback test 2026-12-19: working."
     },
     {
       "channel": "Kurir TV",
@@ -22819,15 +22828,16 @@
       "tvg_id": "KurirTV.rs@SD",
       "playlist_country_code": "RS",
       "output_country_code": "RS",
-      "samsung": "not_tested",
+      "samsung": "works",
       "provenance": "https://github.com/iptv-org/iptv/blob/master/streams/rs.m3u",
       "discovery": "Recovery candidate (replacement), exact stream URL.",
       "vlc": "works",
       "vlc_note": "Owner reported PC playback working on 2026-12-19; player not specified.",
       "tested_on": "2026-12-19",
       "exclude_from_playlist": false,
-      "reason": "Owner PC playback passed on 2026-12-19; TV test pending.",
-      "notes": "Owner reported Kurir TV working in the PC test batch. No separate TV or spoken-language verification recorded."
+      "reason": "Owner PC and TV playback passed on 2026-12-19.",
+      "notes": "Owner reported PC playback working and confirmed Kurir TV on TV in build #642. Spoken-language identity was not separately verified.",
+      "samsung_note": "Owner TV playback test 2026-12-19: working."
     },
     {
       "channel": "Polar TV",
@@ -22835,15 +22845,16 @@
       "tvg_id": "PolarTV.cz@SD",
       "playlist_country_code": "CZ",
       "output_country_code": "CZ",
-      "samsung": "not_tested",
+      "samsung": "works",
       "provenance": "https://github.com/iptv-org/iptv/blob/master/streams/sk_antik.m3u",
       "discovery": "Recovery candidate (backup), exact stream URL.",
       "vlc": "works",
       "vlc_note": "Owner reported PC playback working on 2026-12-19; player not specified.",
       "tested_on": "2026-12-19",
       "exclude_from_playlist": false,
-      "reason": "Owner PC playback passed on 2026-12-19; TV test pending.",
-      "notes": "Owner reported Polar TV Feed 2 working in the PC test batch. No separate TV or spoken-language verification recorded."
+      "reason": "Owner PC and TV playback passed on 2026-12-19.",
+      "notes": "Owner reported PC playback working and confirmed Polar TV Feed 2 on TV in build #642. Spoken-language identity was not separately verified.",
+      "samsung_note": "Owner TV playback test 2026-12-19: working."
     },
     {
       "channel": "Prima Krimi",
@@ -22868,15 +22879,16 @@
       "tvg_id": "RepublikaNewsTV.ro@SD",
       "playlist_country_code": "RO",
       "output_country_code": "RO",
-      "samsung": "not_tested",
+      "samsung": "works",
       "provenance": "https://github.com/iptv-org/iptv/blob/master/streams/ro.m3u",
       "discovery": "Recovery candidate (new upstream candidate), exact stream URL.",
       "vlc": "works",
       "vlc_note": "Owner reported PC playback working on 2026-12-19; player not specified.",
       "tested_on": "2026-12-19",
       "exclude_from_playlist": false,
-      "reason": "Owner PC playback passed on 2026-12-19; TV test pending.",
-      "notes": "Owner reported RepublikaNews TV working in the PC test batch. No separate TV or spoken-language verification recorded."
+      "reason": "Owner PC and TV playback passed on 2026-12-19.",
+      "notes": "Owner reported PC playback working and confirmed RepublikaNews TV on TV in build #642. Spoken-language identity was not separately verified.",
+      "samsung_note": "Owner TV playback test 2026-12-19: working."
     },
     {
       "channel": "Régió TV",
@@ -22884,15 +22896,16 @@
       "tvg_id": "RegioTV.sk@SD",
       "playlist_country_code": "HU",
       "output_country_code": "HU",
-      "samsung": "not_tested",
+      "samsung": "works",
       "provenance": "https://github.com/iptv-org/iptv/blob/master/streams/sk_antik.m3u",
       "discovery": "Recovery candidate (replacement), exact stream URL.",
       "vlc": "works",
       "vlc_note": "Owner reported PC playback working on 2026-12-19; player not specified.",
       "tested_on": "2026-12-19",
       "exclude_from_playlist": false,
-      "reason": "Owner PC playback passed on 2026-12-19; TV test pending.",
-      "notes": "Owner reported Régió TV (406p) Feed 2 working in the PC test batch. No separate TV or spoken-language verification recorded."
+      "reason": "Owner PC and TV playback passed on 2026-12-19.",
+      "notes": "Owner reported PC playback working and confirmed Régió TV (406p) Feed 2 on TV in build #642. Spoken-language identity was not separately verified.",
+      "samsung_note": "Owner TV playback test 2026-12-19: working."
     },
     {
       "channel": "Sangeorz TV",
@@ -22900,15 +22913,16 @@
       "tvg_id": "SangeorzTV.ro@SD",
       "playlist_country_code": "RO",
       "output_country_code": "RO",
-      "samsung": "not_tested",
+      "samsung": "works",
       "provenance": "https://github.com/iptv-org/iptv/blob/master/streams/ro.m3u",
       "discovery": "Recovery candidate (new upstream candidate), exact stream URL.",
       "vlc": "works",
       "vlc_note": "Owner reported PC playback working on 2026-12-19; player not specified.",
       "tested_on": "2026-12-19",
       "exclude_from_playlist": false,
-      "reason": "Owner PC playback passed on 2026-12-19; TV test pending.",
-      "notes": "Owner reported Sangeorz TV (576p) working in the PC test batch. No separate TV or spoken-language verification recorded."
+      "reason": "Owner PC and TV playback passed; slower TV startup observed.",
+      "notes": "Owner reported PC playback working and confirmed Sangeorz TV (576p) on TV in build #642. TV startup takes a while, but playback eventually works. Spoken-language identity was not separately verified.",
+      "samsung_note": "Owner TV test 2026-12-19: slow startup, eventually plays normally."
     },
     {
       "channel": "Sens TV",
@@ -22916,15 +22930,16 @@
       "tvg_id": "SensTV.ro@SD",
       "playlist_country_code": "RO",
       "output_country_code": "RO",
-      "samsung": "not_tested",
+      "samsung": "works",
       "provenance": "https://github.com/iptv-org/iptv/blob/master/streams/ro.m3u",
       "discovery": "Recovery candidate (replacement), exact stream URL.",
       "vlc": "works",
       "vlc_note": "Owner reported PC playback working on 2026-12-19; player not specified.",
       "tested_on": "2026-12-19",
       "exclude_from_playlist": false,
-      "reason": "Owner PC playback passed on 2026-12-19; TV test pending.",
-      "notes": "Owner reported Sens TV (576i) working in the PC test batch. No separate TV or spoken-language verification recorded."
+      "reason": "Owner PC and TV playback passed on 2026-12-19.",
+      "notes": "Owner reported PC playback working and confirmed Sens TV (576i) on TV in build #642. Spoken-language identity was not separately verified.",
+      "samsung_note": "Owner TV playback test 2026-12-19: working."
     },
     {
       "channel": "SOS Kanal Plus",
@@ -22932,15 +22947,16 @@
       "tvg_id": "SOSKanalPlus.rs@SD",
       "playlist_country_code": "RS",
       "output_country_code": "RS",
-      "samsung": "not_tested",
+      "samsung": "works",
       "provenance": "https://github.com/iptv-org/iptv/blob/master/streams/rs.m3u",
       "discovery": "Recovery candidate (replacement), exact stream URL.",
       "vlc": "works",
       "vlc_note": "Owner reported PC playback working on 2026-12-19; player not specified.",
       "tested_on": "2026-12-19",
       "exclude_from_playlist": false,
-      "reason": "Owner PC playback passed on 2026-12-19; TV test pending.",
-      "notes": "Owner reported SOS Kanal Plus working in the PC test batch. No separate TV or spoken-language verification recorded."
+      "reason": "Owner PC and TV playback passed on 2026-12-19.",
+      "notes": "Owner reported PC playback working and confirmed SOS Kanal Plus on TV in build #642. Spoken-language identity was not separately verified.",
+      "samsung_note": "Owner TV playback test 2026-12-19: working."
     },
     {
       "channel": "STVR :24",
@@ -22948,15 +22964,16 @@
       "tvg_id": "24.sk@SD",
       "playlist_country_code": "SK",
       "output_country_code": "SK",
-      "samsung": "not_tested",
+      "samsung": "works",
       "provenance": "https://github.com/Free-TV/IPTV/blob/master/playlists/playlist_slovakia.m3u8",
       "discovery": "Recovery candidate (backup), exact stream URL.",
       "vlc": "works",
       "vlc_note": "Owner reported PC playback working on 2026-12-19; player not specified.",
       "tested_on": "2026-12-19",
       "exclude_from_playlist": false,
-      "reason": "Owner PC playback passed on 2026-12-19; TV test pending.",
-      "notes": "Owner reported :24 Feed 2 working in the PC test batch. No separate TV or spoken-language verification recorded."
+      "reason": "Owner PC and TV playback passed on 2026-12-19.",
+      "notes": "Owner reported PC playback working and confirmed :24 Feed 2 on TV in build #642. Spoken-language identity was not separately verified.",
+      "samsung_note": "Owner TV playback test 2026-12-19: working."
     },
     {
       "channel": "STVR Šport",
@@ -22981,15 +22998,16 @@
       "tvg_id": "TV8.sk@SD",
       "playlist_country_code": "SK",
       "output_country_code": "SK",
-      "samsung": "not_tested",
+      "samsung": "works",
       "provenance": "https://github.com/iptv-org/iptv/blob/master/streams/sk_antik.m3u",
       "discovery": "Recovery candidate (backup), exact stream URL.",
       "vlc": "works",
       "vlc_note": "Owner reported PC playback working on 2026-12-19; player not specified.",
       "tested_on": "2026-12-19",
       "exclude_from_playlist": false,
-      "reason": "Owner PC playback passed on 2026-12-19; TV test pending.",
-      "notes": "Owner reported Televízia OSEM Feed 3 working in the PC test batch. No separate TV or spoken-language verification recorded."
+      "reason": "Owner PC and TV playback passed on 2026-12-19.",
+      "notes": "Owner reported PC playback working and confirmed Televízia OSEM Feed 3 on TV in build #642. Spoken-language identity was not separately verified.",
+      "samsung_note": "Owner TV playback test 2026-12-19: working."
     },
     {
       "channel": "Tequila Music TV",
@@ -22997,15 +23015,16 @@
       "tvg_id": "TequilaMusicTV.ro@SD",
       "playlist_country_code": "RO",
       "output_country_code": "RO",
-      "samsung": "not_tested",
+      "samsung": "works",
       "provenance": "https://github.com/iptv-org/iptv/blob/master/streams/ro.m3u",
       "discovery": "Recovery candidate (new upstream candidate), exact stream URL.",
       "vlc": "works",
       "vlc_note": "Owner reported PC playback working on 2026-12-19; player not specified.",
       "tested_on": "2026-12-19",
       "exclude_from_playlist": false,
-      "reason": "Owner PC playback passed on 2026-12-19; TV test pending.",
-      "notes": "Owner reported Tequila Music TV working in the PC test batch. No separate TV or spoken-language verification recorded."
+      "reason": "Owner PC and TV playback passed on 2026-12-19.",
+      "notes": "Owner reported PC playback working and confirmed Tequila Music TV on TV in build #642. Spoken-language identity was not separately verified.",
+      "samsung_note": "Owner TV playback test 2026-12-19: working."
     },
     {
       "channel": "TV Arad",
@@ -23013,15 +23032,16 @@
       "tvg_id": "TVArad.ro@SD",
       "playlist_country_code": "RO",
       "output_country_code": "RO",
-      "samsung": "not_tested",
+      "samsung": "works",
       "provenance": "https://github.com/iptv-org/iptv/blob/master/streams/ro.m3u",
       "discovery": "Recovery candidate (new upstream candidate), exact stream URL.",
       "vlc": "works",
       "vlc_note": "Owner reported PC playback working on 2026-12-19; player not specified.",
       "tested_on": "2026-12-19",
       "exclude_from_playlist": false,
-      "reason": "Owner PC playback passed on 2026-12-19; TV test pending.",
-      "notes": "Owner reported TV Arad (576i) working in the PC test batch. No separate TV or spoken-language verification recorded."
+      "reason": "Owner PC and TV playback passed on 2026-12-19.",
+      "notes": "Owner reported PC playback working and confirmed TV Arad (576i) on TV in build #642. Spoken-language identity was not separately verified.",
+      "samsung_note": "Owner TV playback test 2026-12-19: working."
     },
     {
       "channel": "TV AS",
@@ -23029,15 +23049,16 @@
       "tvg_id": "TVAS.rs@SD",
       "playlist_country_code": "RS",
       "output_country_code": "RS",
-      "samsung": "not_tested",
+      "samsung": "works",
       "provenance": "https://github.com/iptv-org/iptv/blob/master/streams/rs.m3u",
       "discovery": "Recovery candidate (new upstream candidate), exact stream URL.",
       "vlc": "works",
       "vlc_note": "Owner reported PC playback working on 2026-12-19; player not specified.",
       "tested_on": "2026-12-19",
       "exclude_from_playlist": false,
-      "reason": "Owner PC playback passed on 2026-12-19; TV test pending.",
-      "notes": "Owner reported TV AS (Serbia) (576p) working in the PC test batch. No separate TV or spoken-language verification recorded."
+      "reason": "Owner PC and TV playback passed on 2026-12-19.",
+      "notes": "Owner reported PC playback working and confirmed TV AS (Serbia) (576p) on TV in build #642. Spoken-language identity was not separately verified.",
+      "samsung_note": "Owner TV playback test 2026-12-19: working."
     },
     {
       "channel": "TV Central",
@@ -23045,15 +23066,16 @@
       "tvg_id": "TVCentral.sk@SD",
       "playlist_country_code": "SK",
       "output_country_code": "SK",
-      "samsung": "not_tested",
+      "samsung": "works",
       "provenance": "https://github.com/iptv-org/iptv/blob/master/streams/sk_antik.m3u",
       "discovery": "Recovery candidate (backup), exact stream URL.",
       "vlc": "works",
       "vlc_note": "Owner reported PC playback working on 2026-12-19; player not specified.",
       "tested_on": "2026-12-19",
       "exclude_from_playlist": false,
-      "reason": "Owner PC playback passed on 2026-12-19; TV test pending.",
-      "notes": "Owner reported TV Central Feed 2 working in the PC test batch. No separate TV or spoken-language verification recorded."
+      "reason": "Owner PC and TV playback passed on 2026-12-19.",
+      "notes": "Owner reported PC playback working and confirmed TV Central Feed 2 on TV in build #642. Spoken-language identity was not separately verified.",
+      "samsung_note": "Owner TV playback test 2026-12-19: working."
     },
     {
       "channel": "TV Kragujevac",
@@ -23061,15 +23083,16 @@
       "tvg_id": "TVKragujevac.rs@SD",
       "playlist_country_code": "RS",
       "output_country_code": "RS",
-      "samsung": "not_tested",
+      "samsung": "works",
       "provenance": "https://github.com/iptv-org/iptv/blob/master/streams/rs.m3u",
       "discovery": "Recovery candidate (replacement), exact stream URL.",
       "vlc": "works",
       "vlc_note": "Owner reported PC playback working on 2026-12-19; player not specified.",
       "tested_on": "2026-12-19",
       "exclude_from_playlist": false,
-      "reason": "Owner PC playback passed on 2026-12-19; TV test pending.",
-      "notes": "Owner reported TV Kragujevac (576p) working in the PC test batch. No separate TV or spoken-language verification recorded."
+      "reason": "Owner PC and TV playback passed on 2026-12-19.",
+      "notes": "Owner reported PC playback working and confirmed TV Kragujevac (576p) on TV in build #642. Spoken-language identity was not separately verified.",
+      "samsung_note": "Owner TV playback test 2026-12-19: working."
     },
     {
       "channel": "TV LocAll",
@@ -23077,15 +23100,16 @@
       "tvg_id": "TVLocAll.sk@SD",
       "playlist_country_code": "SK",
       "output_country_code": "SK",
-      "samsung": "not_tested",
+      "samsung": "works",
       "provenance": "https://github.com/iptv-org/iptv/blob/master/streams/sk_antik.m3u",
       "discovery": "Recovery candidate (replacement), exact stream URL.",
       "vlc": "works",
       "vlc_note": "Owner reported PC playback working on 2026-12-19; player not specified.",
       "tested_on": "2026-12-19",
       "exclude_from_playlist": false,
-      "reason": "Owner PC playback passed on 2026-12-19; TV test pending.",
-      "notes": "Owner reported TV LocAll Feed 2 working in the PC test batch. No separate TV or spoken-language verification recorded."
+      "reason": "Owner PC and TV playback passed on 2026-12-19.",
+      "notes": "Owner reported PC playback working and confirmed TV LocAll Feed 2 on TV in build #642. Spoken-language identity was not separately verified.",
+      "samsung_note": "Owner TV playback test 2026-12-19: working."
     },
     {
       "channel": "TV Pirot",
@@ -23093,15 +23117,16 @@
       "tvg_id": "TVPirot.rs@SD",
       "playlist_country_code": "RS",
       "output_country_code": "RS",
-      "samsung": "not_tested",
+      "samsung": "works",
       "provenance": "https://github.com/iptv-org/iptv/blob/master/streams/rs.m3u",
       "discovery": "Recovery candidate (replacement), exact stream URL.",
       "vlc": "works",
       "vlc_note": "Owner reported PC playback working on 2026-12-19; player not specified.",
       "tested_on": "2026-12-19",
       "exclude_from_playlist": false,
-      "reason": "Owner PC playback passed on 2026-12-19; TV test pending.",
-      "notes": "Owner reported TV Pirot working in the PC test batch. No separate TV or spoken-language verification recorded."
+      "reason": "Owner PC and TV playback passed on 2026-12-19.",
+      "notes": "Owner reported PC playback working and confirmed TV Pirot on TV in build #642. Spoken-language identity was not separately verified.",
+      "samsung_note": "Owner TV playback test 2026-12-19: working."
     },
     {
       "channel": "TVR International",
@@ -23109,15 +23134,16 @@
       "tvg_id": "TVRInternational.ro@SD",
       "playlist_country_code": "RO",
       "output_country_code": "RO",
-      "samsung": "not_tested",
+      "samsung": "works",
       "provenance": "https://github.com/iptv-org/iptv/blob/master/streams/ro.m3u",
       "discovery": "Recovery candidate (backup), exact stream URL.",
       "vlc": "works",
       "vlc_note": "Owner reported PC playback working on 2026-12-19; player not specified.",
       "tested_on": "2026-12-19",
       "exclude_from_playlist": false,
-      "reason": "Owner PC playback passed on 2026-12-19; TV test pending.",
-      "notes": "Owner reported TVR International Feed 2 working in the PC test batch. No separate TV or spoken-language verification recorded."
+      "reason": "Owner PC and TV playback passed on 2026-12-19.",
+      "notes": "Owner reported PC playback working and confirmed TVR International Feed 2 on TV in build #642. Spoken-language identity was not separately verified.",
+      "samsung_note": "Owner TV playback test 2026-12-19: working."
     },
     {
       "channel": "VIA TV",
@@ -23125,15 +23151,16 @@
       "tvg_id": "VIATV.sk@SD",
       "playlist_country_code": "SK",
       "output_country_code": "SK",
-      "samsung": "not_tested",
+      "samsung": "works",
       "provenance": "https://github.com/iptv-org/iptv/blob/master/streams/sk.m3u",
       "discovery": "Recovery candidate (new upstream candidate), exact stream URL.",
       "vlc": "works",
       "vlc_note": "Owner reported PC playback working on 2026-12-19; player not specified.",
       "tested_on": "2026-12-19",
       "exclude_from_playlist": false,
-      "reason": "Owner PC playback passed on 2026-12-19; TV test pending.",
-      "notes": "Owner reported VIA TV working in the PC test batch. No separate TV or spoken-language verification recorded."
+      "reason": "Owner PC and TV playback passed on 2026-12-19.",
+      "notes": "Owner reported PC playback working and confirmed VIA TV on TV in build #642. Spoken-language identity was not separately verified.",
+      "samsung_note": "Owner TV playback test 2026-12-19: working."
     },
     {
       "channel": "Šlágr Premium",
@@ -23141,15 +23168,16 @@
       "tvg_id": "SlagerPremium.cz@SD",
       "playlist_country_code": "CZ",
       "output_country_code": "CZ",
-      "samsung": "not_tested",
+      "samsung": "works",
       "provenance": "https://slagrtv.cz/",
       "discovery": "Recovery candidate (replacement), exact stream URL.",
       "vlc": "works",
       "vlc_note": "Owner reported PC playback working on 2026-12-19; player not specified.",
       "tested_on": "2026-12-19",
       "exclude_from_playlist": false,
-      "reason": "Owner PC playback passed on 2026-12-19; TV test pending.",
-      "notes": "Owner reported Šlágr Premium working in the PC test batch. No separate TV or spoken-language verification recorded."
+      "reason": "Owner PC and TV playback passed on 2026-12-19.",
+      "notes": "Owner reported PC playback working and confirmed Šlágr Premium on TV in build #642. Spoken-language identity was not separately verified.",
+      "samsung_note": "Owner TV playback test 2026-12-19: working."
     }
   ]
 }
