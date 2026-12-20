@@ -140,11 +140,144 @@
       "approved_on": "2026-12-20",
       "feeds": [
         {
+          "channel": "DORF TV",
+          "stream_url": "https://edge2.edge.cdn.dorftv.at/dorftv/live/llhls.m3u8",
+          "tvg_id": "DorfTV.at",
+          "playlist_country_code": "AT",
+          "label": "DORF TV — alternative"
+        },
+        {
+          "channel": "KURIER TV",
+          "stream_url": "https://schautv.mdn.ors.at/out/u/schautv-nodrm_3.m3u8",
+          "tvg_id": "",
+          "playlist_country_code": "AT",
+          "label": "KURIER TV"
+        },
+        {
+          "channel": "ServusTV",
+          "stream_url": "https://stv-live.akamaized.net/hls/live/20001604/lingeoSTVATwebPri-MSL5/master.m3u8",
+          "tvg_id": "ServusTV.at@SD",
+          "playlist_country_code": "AT",
+          "label": "ServusTV Feed 2"
+        },
+        {
+          "channel": "Stimmungsgarten TV",
+          "stream_url": "https://live20.bozztv.com/akamaissh101/ssh101/stimmungsgarten/playlist.m3u8",
+          "tvg_id": "StimmungsgartenTV.at@SD",
+          "playlist_country_code": "AT",
+          "label": "Stimmungsgarten TV"
+        },
+        {
+          "channel": "ČT :D",
+          "stream_url": "https://sktv.mxnticek.eu/new/stream.php?ch=CT_D",
+          "tvg_id": "CTDecko.cz@SD",
+          "playlist_country_code": "CZ",
+          "label": "CT Decko Feed 2"
+        },
+        {
+          "channel": "Bihor TV",
+          "stream_url": "https://bihor-tv.ro/hls/bihortv.m3u8",
+          "tvg_id": "BihorTV.ro@SD",
+          "playlist_country_code": "RO",
+          "label": "Bihor TV (576p)"
+        },
+        {
+          "channel": "Info HD (576i)",
+          "stream_url": "https://netstreaming.eu/InfoHd.m3u8",
+          "tvg_id": "InfoHD.ro@SD",
+          "playlist_country_code": "RO",
+          "label": "Info HD (576i)"
+        },
+        {
+          "channel": "JOB TV (1080i)",
+          "stream_url": "https://jobtvserver.eu/hls/stream_src/index.m3u8",
+          "tvg_id": "JOBTV.ro@SD",
+          "playlist_country_code": "RO",
+          "label": "JOB TV Feed 2"
+        },
+        {
+          "channel": "M9TV Romania (576i)",
+          "stream_url": "https://netstreaming.eu/m9tv.m3u8",
+          "tvg_id": "M9TVRomania.ro@SD",
+          "playlist_country_code": "RO",
+          "label": "M9TV Romania (576i)"
+        },
+        {
+          "channel": "Magic TV",
+          "stream_url": "https://tv.broadcasting.ro/memfs/925f90db-5c88-4190-a53d-5163cdffe6f4.m3u8",
+          "tvg_id": "MagicTV.ro@SD",
+          "playlist_country_code": "RO",
+          "label": "Magic TV Feed 2"
+        },
+        {
+          "channel": "Rapsodia TV",
+          "stream_url": "http://92.86.248.141:8080/ram/playlist.m3u8",
+          "tvg_id": "RapsodiaTV.ro@SD",
+          "playlist_country_code": "RO",
+          "label": "Rapsodia TV — alternative"
+        },
+        {
+          "channel": "Rock TV",
+          "stream_url": "https://tv.broadcasting.ro/memfs/85c83a80-4f71-4f2d-a8d6-43f676896bcb.m3u8",
+          "tvg_id": "RockTV.ro@SD",
+          "playlist_country_code": "RO",
+          "label": "Rock TV Feed 2"
+        },
+        {
+          "channel": "Smart TV (576i)",
+          "stream_url": "https://stream-aleph.m.ro/live/Smartv.stream/playlist.m3u8",
+          "tvg_id": "SmartTV.ro@SD",
+          "playlist_country_code": "RO",
+          "label": "Smart TV (576i)"
+        },
+        {
+          "channel": "SperantaTV",
+          "stream_url": "https://play.streamkit.tv/content/channel/sperantatv/live/sperantatv.player.m3u8",
+          "tvg_id": "SperantaTV.ro@SD",
+          "playlist_country_code": "RO",
+          "label": "Speranța TV — alternative"
+        },
+        {
+          "channel": "TV1 (Romania) (576i)",
+          "stream_url": "https://netstreaming.eu/tv1.m3u8",
+          "tvg_id": "TV1.ro@SD",
+          "playlist_country_code": "RO",
+          "label": "TV1 (Romania) (576i)"
+        },
+        {
+          "channel": "Zece TV",
+          "stream_url": "https://zecetv.ilink.ro:8088/hls/live.m3u8",
+          "tvg_id": "ZeceTV.ro@SD",
+          "playlist_country_code": "RO",
+          "label": "Zece TV"
+        },
+        {
           "channel": "Belle Amie",
           "stream_url": "http://93.86.254.37:52935/live/web/playlist.m3u8",
           "tvg_id": "BelleAmie.rs@SD",
           "playlist_country_code": "RS",
           "label": "Belle Amie (1080p)"
+        },
+        {
+          "channel": "SAT TV",
+          "stream_url": "https://vod1.laki.eu/sattv/video.m3u8",
+          "tvg_id": "SATTV.rs@SD",
+          "playlist_country_code": "RS",
+          "label": "SAT TV"
+        },
+        {
+          "channel": "TV Bor",
+          "stream_url": "https://vod1.laki.eu/rtvbor/video.m3u8",
+          "tvg_id": "TVBor.rs@SD",
+          "playlist_country_code": "RS",
+          "label": "TV Bor"
+        },
+        {
+          "channel": "TV YU Eco",
+          "stream_url": "https://vod1.laki.eu/yueco/video.m3u8",
+          "tvg_id": "TVYUEco.rs@SD",
+          "playlist_country_code": "RS",
+          "label": "TV YU Eco"
         }
       ]
     }

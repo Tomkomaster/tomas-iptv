@@ -117,3 +117,9 @@ https://schautv.mdn.ors.at/out/u/schautv-nodrm_3.m3u8
 # Candidate source: https://github.com/ttmttm/iptv_2026/blob/master/streams/at.m3u
 #EXTINF:-1 tvg-id="StimmungsgartenTV.at@SD" tvg-name="Stimmungsgarten TV" group-title="Music",Stimmungsgarten TV
 https://live20.bozztv.com/akamaissh101/ssh101/stimmungsgarten/playlist.m3u8
+
+# RECOVERY RESEARCH 2026-12-20 — new untested replacement lead, owner trial only.
+# Source: https://www.vlc-forum.de/thread/2447-wiedergabeliste-f%C3%BCr-deutschsprachige-tv-streams/?postID=13640
+# Broadcaster: https://www.dorftv.at/page/20029
+#EXTINF:-1 tvg-id="DorfTV.at" tvg-name="DORF TV" group-title="General",DORF TV
+https://edge2.edge.cdn.dorftv.at/dorftv/live/llhls.m3u8

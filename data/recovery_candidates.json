@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "researched_on": "2026-12-18",
+  "researched_on": "2026-12-20",
   "candidates": [
     {
       "country": "HU",
@@ -574,6 +574,105 @@
       "kind": "new regional candidate",
       "source": "https://github.com/ttmttm/iptv_2026/blob/master/streams/at.m3u",
       "official": "https://www.stimmungsgarten.tv/livestream"
+    },
+    {
+      "country": "AT",
+      "channel": "DORF TV",
+      "id": "DorfTV.at",
+      "url": "https://edge2.edge.cdn.dorftv.at/dorftv/live/llhls.m3u8",
+      "kind": "replacement",
+      "source": "https://www.vlc-forum.de/thread/2447-wiedergabeliste-f%C3%BCr-deutschsprachige-tv-streams/?postID=13640",
+      "official": "https://www.dorftv.at/page/20029"
+    },
+    {
+      "country": "RO",
+      "channel": "SperantaTV",
+      "id": "SperantaTV.ro@SD",
+      "url": "https://play.streamkit.tv/content/channel/sperantatv/live/sperantatv.player.m3u8",
+      "kind": "replacement",
+      "source": "https://database.freetuxtv.net/webStream/index?WebStreamSearchForm%5BLanguage%5D=ro&WebStreamSearchForm%5BStatus%5D=2&WebStreamSearchForm%5BType%5D=1",
+      "official": "https://www.sperantatv.ro/urmareste.live"
+    },
+    {
+      "country": "RO",
+      "channel": "Rapsodia TV",
+      "id": "RapsodiaTV.ro@SD",
+      "url": "http://92.86.248.141:8080/ram/playlist.m3u8",
+      "kind": "replacement",
+      "source": "https://database.freetuxtv.net/WebStream/10378",
+      "official": "https://www.rapsodiatv.ro/live"
+    },
+    {
+      "country": "RO",
+      "channel": "Bihor TV",
+      "id": "BihorTV.ro@SD",
+      "url": "https://bihor-tv.ro/hls/bihortv.m3u8",
+      "kind": "existing upstream candidate",
+      "source": "https://github.com/iptv-org/iptv/blob/master/streams/ro.m3u",
+      "official": ""
+    },
+    {
+      "country": "RO",
+      "channel": "Info HD (576i)",
+      "id": "InfoHD.ro@SD",
+      "url": "https://netstreaming.eu/InfoHd.m3u8",
+      "kind": "existing upstream candidate",
+      "source": "https://github.com/iptv-org/iptv/blob/master/streams/ro.m3u",
+      "official": ""
+    },
+    {
+      "country": "RO",
+      "channel": "JOB TV (1080i)",
+      "id": "JOBTV.ro@SD",
+      "url": "https://jobtvserver.eu/hls/stream_src/index.m3u8",
+      "kind": "existing upstream candidate",
+      "source": "https://github.com/iptv-org/iptv/blob/master/streams/ro.m3u",
+      "official": ""
+    },
+    {
+      "country": "RO",
+      "channel": "M9TV Romania (576i)",
+      "id": "M9TVRomania.ro@SD",
+      "url": "https://netstreaming.eu/m9tv.m3u8",
+      "kind": "existing upstream candidate",
+      "source": "https://github.com/iptv-org/iptv/blob/master/streams/ro.m3u",
+      "official": ""
+    },
+    {
+      "country": "AT",
+      "channel": "ServusTV",
+      "id": "ServusTV.at@SD",
+      "url": "https://stv-live.akamaized.net/hls/live/20001604/lingeoSTVATwebPri-MSL5/master.m3u8",
+      "kind": "existing upstream candidate",
+      "source": "https://github.com/iptv-org/iptv/blob/master/streams/at.m3u",
+      "official": ""
+    },
+    {
+      "country": "RO",
+      "channel": "Smart TV (576i)",
+      "id": "SmartTV.ro@SD",
+      "url": "https://stream-aleph.m.ro/live/Smartv.stream/playlist.m3u8",
+      "kind": "existing upstream candidate",
+      "source": "https://github.com/iptv-org/iptv/blob/master/streams/ro.m3u",
+      "official": ""
+    },
+    {
+      "country": "RO",
+      "channel": "TV1 (Romania) (576i)",
+      "id": "TV1.ro@SD",
+      "url": "https://netstreaming.eu/tv1.m3u8",
+      "kind": "existing upstream candidate",
+      "source": "https://github.com/iptv-org/iptv/blob/master/streams/ro.m3u",
+      "official": ""
+    },
+    {
+      "country": "RO",
+      "channel": "Zece TV",
+      "id": "ZeceTV.ro@SD",
+      "url": "https://zecetv.ilink.ro:8088/hls/live.m3u8",
+      "kind": "existing upstream candidate",
+      "source": "https://github.com/iptv-org/iptv/blob/master/streams/ro.m3u",
+      "official": ""
     }
   ]
 }
