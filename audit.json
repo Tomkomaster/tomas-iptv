@@ -24769,6 +24769,18 @@
       "tested_on": "2026-12-19",
       "vlc_note": "Owner confirmed PC VLC playback working on 2026-12-19.",
       "samsung_note": "Owner confirmed Hisense VIDAA TV playback working on 2026-12-19."
+    },
+    {
+      "channel": "Belle Amie",
+      "stream_url": "http://93.86.254.37:52935/live/web/playlist.m3u8",
+      "tvg_id": "BelleAmie.rs@SD",
+      "playlist_country_code": "RS",
+      "vlc": "not_tested",
+      "samsung": "not_tested",
+      "notes": "2026-12-19 21:16:59 UTC automated HLS manifest and media segment loaded successfully; manifest declares 1920x1080 H.264/AAC. Actual programme content and PC/TV playback are unverified. Temporary simultaneous PC/TV trial only.",
+      "provenance": "IPTV-org Serbia; broadcaster public live page: https://belami.rs/tv-radio-uzivo/",
+      "discovery": "https://github.com/iptv-org/iptv/blob/master/streams/rs.m3u",
+      "exclude_from_playlist": false
     }
   ]
 }

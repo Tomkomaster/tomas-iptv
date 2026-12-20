@@ -135,6 +135,18 @@
         "direct joj cdn",
         "joj cdn"
       ]
+    },
+    "main_playlist_tv_trials": {
+      "approved_on": "2026-12-20",
+      "feeds": [
+        {
+          "channel": "Belle Amie",
+          "stream_url": "http://93.86.254.37:52935/live/web/playlist.m3u8",
+          "tvg_id": "BelleAmie.rs@SD",
+          "playlist_country_code": "RS",
+          "label": "Belle Amie (1080p)"
+        }
+      ]
     }
   },
   "previous_report_url": "https://tomkomaster.github.io/tomas-iptv/report.json",

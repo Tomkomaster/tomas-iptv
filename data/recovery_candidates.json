@@ -565,6 +565,15 @@
       "kind": "replacement",
       "source": "https://slagrtv.cz/",
       "official": "https://slagrtv.cz/"
+    },
+    {
+      "country": "AT",
+      "channel": "Stimmungsgarten TV",
+      "id": "StimmungsgartenTV.at@SD",
+      "url": "https://live20.bozztv.com/akamaissh101/ssh101/stimmungsgarten/playlist.m3u8",
+      "kind": "new regional candidate",
+      "source": "https://github.com/ttmttm/iptv_2026/blob/master/streams/at.m3u",
+      "official": "https://www.stimmungsgarten.tv/livestream"
     }
   ]
 }

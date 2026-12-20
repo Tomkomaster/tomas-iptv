@@ -130,6 +130,26 @@
         "ron"
       ],
       "language_code": "RO"
+    },
+    "cz:v1": {
+      "channel_name": "Východočeská TV (V1)",
+      "tvg_name": "Východočeská TV (V1)",
+      "tvg_id": "V1.cz",
+      "country_code": "CZ",
+      "language_codes": [
+        "ces"
+      ],
+      "language_code": "CZ"
+    },
+    "hu:atv-extra": {
+      "channel_name": "ATV Extra",
+      "tvg_name": "ATV Extra",
+      "tvg_id": "ATVSpirit.hu@SD",
+      "country_code": "HU",
+      "language_codes": [
+        "hun"
+      ],
+      "language_code": "HU"
     }
   },
   "selectors": [
@@ -237,6 +257,45 @@
       },
       "canonical_id": "ro:rtv-2-vajdasag",
       "note": "Manual 2026-08-14 country/language verification overrides the upstream/source country assignment."
+    },
+    {
+      "match": {
+        "url": "https://stream.polar.cz/vctv/vctvlive-1/playlist.m3u8"
+      },
+      "canonical_id": "cz:v1",
+      "note": "Official station contact page https://vzpravy.cz/kontakt identifies Východočeská televize V1; preserve the manually verified stream."
+    },
+    {
+      "match": {
+        "source": "IPTV-org Hungary",
+        "tvg_id": "ATVSpirit.hu@SD"
+      },
+      "canonical_id": "hu:atv-extra",
+      "note": "Official media sales partner confirms ATV Spirit renamed ATV Extra; retain the existing XMLTV ID, which already maps to ATV Extra. https://atmedia.hu/portfolio/atv-spirit/145"
+    },
+    {
+      "match": {
+        "source": "IPTV-org Hungary raw alternatives",
+        "tvg_id": "ATVSpirit.hu@SD"
+      },
+      "canonical_id": "hu:atv-extra",
+      "note": "Official media sales partner confirms ATV Spirit renamed ATV Extra; retain the existing XMLTV ID, which already maps to ATV Extra. https://atmedia.hu/portfolio/atv-spirit/145"
+    },
+    {
+      "match": {
+        "source": "IPTV-org Hungarian language",
+        "tvg_id": "ATVSpirit.hu@SD"
+      },
+      "canonical_id": "hu:atv-extra",
+      "note": "Official media sales partner confirms ATV Spirit renamed ATV Extra; retain the existing XMLTV ID, which already maps to ATV Extra. https://atmedia.hu/portfolio/atv-spirit/145"
+    },
+    {
+      "match": {
+        "source": "Our Hungarian test/verified extras",
+        "tvg_id": "ATVSpirit.hu@SD"
+      },
+      "canonical_id": "hu:atv-extra",
+      "note": "Official media sales partner confirms ATV Spirit renamed ATV Extra; retain the existing XMLTV ID, which already maps to ATV Extra. https://atmedia.hu/portfolio/atv-spirit/145"
     }
   ]
 }

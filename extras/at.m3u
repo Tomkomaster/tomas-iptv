@@ -111,3 +111,9 @@ https://kronetv.mdn.ors.at/live/eds/kronetv_hd/hls3_nodrm/kronetv_hd-nodrm.m3u8
 # Broadcaster: https://kurier.tv/livestream
 #EXTINF:-1 tvg-name="KURIER TV" group-title="News",KURIER TV
 https://schautv.mdn.ors.at/out/u/schautv-nodrm_3.m3u8
+
+# RECOVERY RESEARCH 2026-12-20 — test-only candidate; automated and manual playback pending.
+# Broadcaster: https://www.stimmungsgarten.tv/livestream
+# Candidate source: https://github.com/ttmttm/iptv_2026/blob/master/streams/at.m3u
+#EXTINF:-1 tvg-id="StimmungsgartenTV.at@SD" tvg-name="Stimmungsgarten TV" group-title="Music",Stimmungsgarten TV
+https://live20.bozztv.com/akamaissh101/ssh101/stimmungsgarten/playlist.m3u8
