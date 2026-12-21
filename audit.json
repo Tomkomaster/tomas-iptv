@@ -1645,15 +1645,15 @@
       "observed_language_codes": [
         "hun"
       ],
-      "vlc": "generic_error",
-      "samsung": "format_error",
-      "vlc_note": "Immediately skips",
-      "samsung_note": "NOT_SUPPORTED_FILE",
-      "decision": "rejected",
-      "exclude_from_playlist": true,
-      "tested_on": "2026-08-22",
-      "reason": "Manual test 2026-08-22: VLC immediately skips; Samsung reports NOT_SUPPORTED_FILE.",
-      "notes": "Reject this exact stream URL from the stable family playlist. Keep TelePaks as a channel to research for a replacement stream.",
+      "vlc": "works",
+      "samsung": "not_tested",
+      "vlc_note": "Owner PC/VLC test 2026-12-21: working.",
+      "samsung_note": "Fresh Samsung retest pending; previous format_error preserved in notes.",
+      "decision": "auto",
+      "exclude_from_playlist": false,
+      "tested_on": "2026-12-21",
+      "reason": "PC confirmed working 2026-12-21; fresh Samsung retest pending (previous format error recorded in notes).",
+      "notes": "Reject this exact stream URL from the stable family playlist. Keep TelePaks as a channel to research for a replacement stream. Previous exact playback test (2026-08-22): VLC generic_error (Immediately skips); Samsung format_error (NOT_SUPPORTED_FILE); decision rejected; exclude_from_playlist true; previous reason: Manual test 2026-08-22: VLC immediately skips; Samsung reports NOT_SUPPORTED_FILE.. Owner-requested fresh Samsung retest; previous failure preserved, not treated as a pass. Owner PC/VLC test 2026-12-21: playback working (screenshot and explicit result for this exact test-playlist entry). Samsung TV and spoken-language identity not newly tested.",
       "provenance": "IPTV-org source (manual playback review)",
       "discovery": "Manual VLC + Samsung test (2026-08-22)"
     },
@@ -3353,15 +3353,15 @@
       "observed_language_codes": [
         "hun"
       ],
-      "vlc": "generic_error",
-      "samsung": "format_error",
-      "vlc_note": "Immediately skips",
-      "samsung_note": "NOT_SUPPORTED_FILE",
-      "decision": "rejected",
-      "exclude_from_playlist": true,
-      "tested_on": "2026-08-22",
-      "reason": "Manual test 2026-08-22: VLC immediately skips; Samsung reports NOT_SUPPORTED_FILE.",
-      "notes": "Reject this exact URL from the shared playlist. This is a stream-level decision, not a claim that the broadcaster itself has closed.",
+      "vlc": "works",
+      "samsung": "not_tested",
+      "vlc_note": "Owner PC/VLC test 2026-12-21: working.",
+      "samsung_note": "Fresh Samsung retest pending; previous format_error preserved in notes.",
+      "decision": "auto",
+      "exclude_from_playlist": false,
+      "tested_on": "2026-12-21",
+      "reason": "PC confirmed working 2026-12-21; fresh Samsung retest pending (previous format error recorded in notes).",
+      "notes": "Reject this exact URL from the shared playlist. This is a stream-level decision, not a claim that the broadcaster itself has closed. Previous exact playback test (2026-08-22): VLC generic_error (Immediately skips); Samsung format_error (NOT_SUPPORTED_FILE); decision rejected; exclude_from_playlist true; previous reason: Manual test 2026-08-22: VLC immediately skips; Samsung reports NOT_SUPPORTED_FILE.. Owner-requested fresh Samsung retest; previous failure preserved, not treated as a pass. Owner PC/VLC test 2026-12-21: playback working (screenshot and explicit result for this exact test-playlist entry). Samsung TV and spoken-language identity not newly tested.",
       "provenance": "IPTV-org Hungary stream; manually tested",
       "discovery": "Manual VLC + Samsung test (2026-08-22)"
     },
@@ -26724,6 +26724,101 @@
       "channel": "MusicPlus TV",
       "stream_url": "http://88.212.7.14/live/music_plus/index.m3u8",
       "tvg_id": "MusicPlusTV.hu@SD",
+      "playlist_country_code": "HU",
+      "output_country_code": "HU",
+      "expected_language_codes": [
+        "hun"
+      ],
+      "samsung": "not_tested",
+      "exclude_from_playlist": false,
+      "provenance": "IPTV-org source (manual playback review)",
+      "discovery": "IPTV-org Hungary",
+      "vlc": "works",
+      "vlc_note": "Owner PC/VLC test 2026-12-21: working.",
+      "tested_on": "2026-12-21",
+      "notes": "Owner PC/VLC test 2026-12-21: playback working (screenshot and explicit result for this exact test-playlist entry). Samsung TV and spoken-language identity not newly tested.",
+      "reason": "PC confirmed working 2026-12-21; Samsung TV trial remains pending."
+    },
+    {
+      "channel": "Story4 Czechia",
+      "stream_url": "http://88.212.7.14/live/story_4_cze_atk/index.m3u8",
+      "tvg_id": "Story4.hu@Czechia",
+      "playlist_country_code": "HU",
+      "output_country_code": "HU",
+      "expected_language_codes": [
+        "hun"
+      ],
+      "samsung": "not_tested",
+      "exclude_from_playlist": false,
+      "provenance": "IPTV-org source (manual playback review)",
+      "discovery": "IPTV-org Hungary raw alternatives",
+      "vlc": "works",
+      "vlc_note": "Owner PC/VLC test 2026-12-21: working.",
+      "tested_on": "2026-12-21",
+      "notes": "Owner PC/VLC test 2026-12-21: playback working (screenshot and explicit result for this exact test-playlist entry). Samsung TV and spoken-language identity not newly tested.",
+      "reason": "PC confirmed working 2026-12-21; Samsung TV trial remains pending."
+    },
+    {
+      "channel": "The Fishing & Hunting Channel HD",
+      "stream_url": "http://88.212.7.14/live/fishing_hun/index.m3u8",
+      "tvg_id": "TheFishingHuntingChannel.hu@HD",
+      "playlist_country_code": "HU",
+      "output_country_code": "HU",
+      "expected_language_codes": [
+        "hun"
+      ],
+      "samsung": "not_tested",
+      "exclude_from_playlist": false,
+      "provenance": "IPTV-org source (manual playback review)",
+      "discovery": "IPTV-org Hungary",
+      "vlc": "works",
+      "vlc_note": "Owner PC/VLC test 2026-12-21: working.",
+      "tested_on": "2026-12-21",
+      "notes": "Owner PC/VLC test 2026-12-21: playback working (screenshot and explicit result for this exact test-playlist entry). Samsung TV and spoken-language identity not newly tested.",
+      "reason": "PC confirmed working 2026-12-21; Samsung TV trial remains pending."
+    },
+    {
+      "channel": "TLC (Hungary)",
+      "stream_url": "http://88.212.7.14/live/tlc_hungary/index.m3u8",
+      "tvg_id": "TLC.hu@SD",
+      "playlist_country_code": "HU",
+      "output_country_code": "HU",
+      "expected_language_codes": [
+        "hun"
+      ],
+      "samsung": "not_tested",
+      "exclude_from_playlist": false,
+      "provenance": "IPTV-org source (manual playback review)",
+      "discovery": "IPTV-org Hungary",
+      "vlc": "works",
+      "vlc_note": "Owner PC/VLC test 2026-12-21: working.",
+      "tested_on": "2026-12-21",
+      "notes": "Owner PC/VLC test 2026-12-21: playback working (screenshot and explicit result for this exact test-playlist entry). Samsung TV and spoken-language identity not newly tested.",
+      "reason": "PC confirmed working 2026-12-21; Samsung TV trial remains pending."
+    },
+    {
+      "channel": "Travel Channel (Hungary)",
+      "stream_url": "http://88.212.7.14/live/travel_hun/index.m3u8",
+      "tvg_id": "TravelChannel.hu@SD",
+      "playlist_country_code": "HU",
+      "output_country_code": "HU",
+      "expected_language_codes": [
+        "hun"
+      ],
+      "samsung": "not_tested",
+      "exclude_from_playlist": false,
+      "provenance": "IPTV-org source (manual playback review)",
+      "discovery": "IPTV-org Hungary",
+      "vlc": "works",
+      "vlc_note": "Owner PC/VLC test 2026-12-21: working.",
+      "tested_on": "2026-12-21",
+      "notes": "Owner PC/VLC test 2026-12-21: playback working (screenshot and explicit result for this exact test-playlist entry). Samsung TV and spoken-language identity not newly tested.",
+      "reason": "PC confirmed working 2026-12-21; Samsung TV trial remains pending."
+    },
+    {
+      "channel": "TV Paprika (Hungary)",
+      "stream_url": "http://88.212.7.14/live/parpika_hun/index.m3u8",
+      "tvg_id": "TVPaprika.hu@SD",
       "playlist_country_code": "HU",
       "output_country_code": "HU",
       "expected_language_codes": [

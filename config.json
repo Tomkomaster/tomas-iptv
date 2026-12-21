@@ -586,6 +586,55 @@
           "tvg_id": "MusicPlusTV.hu@SD",
           "playlist_country_code": "HU",
           "label": "MusicPlus TV"
+        },
+        {
+          "channel": "Story4 Czechia",
+          "stream_url": "http://88.212.7.14/live/story_4_cze_atk/index.m3u8",
+          "tvg_id": "Story4.hu@Czechia",
+          "playlist_country_code": "HU",
+          "label": "Story4 Czechia"
+        },
+        {
+          "channel": "TelePaks (396p)",
+          "stream_url": "https://cloudfront44.lexanetwork.com:1344/relay02/livestream004.sdp/playlist.m3u8",
+          "tvg_id": "TelePaks.hu@SD",
+          "playlist_country_code": "HU",
+          "label": "TelePaks (396p)"
+        },
+        {
+          "channel": "The Fishing & Hunting Channel HD",
+          "stream_url": "http://88.212.7.14/live/fishing_hun/index.m3u8",
+          "tvg_id": "TheFishingHuntingChannel.hu@HD",
+          "playlist_country_code": "HU",
+          "label": "The Fishing & Hunting Channel Feed 2"
+        },
+        {
+          "channel": "TLC (Hungary)",
+          "stream_url": "http://88.212.7.14/live/tlc_hungary/index.m3u8",
+          "tvg_id": "TLC.hu@SD",
+          "playlist_country_code": "HU",
+          "label": "TLC (Hungary)"
+        },
+        {
+          "channel": "Travel Channel (Hungary)",
+          "stream_url": "http://88.212.7.14/live/travel_hun/index.m3u8",
+          "tvg_id": "TravelChannel.hu@SD",
+          "playlist_country_code": "HU",
+          "label": "Travel Channel (Hungary)"
+        },
+        {
+          "channel": "TV Paprika (Hungary)",
+          "stream_url": "http://88.212.7.14/live/parpika_hun/index.m3u8",
+          "tvg_id": "TVPaprika.hu@SD",
+          "playlist_country_code": "HU",
+          "label": "TV Paprika (Hungary)"
+        },
+        {
+          "channel": "XV TV",
+          "stream_url": "https://cloudfront44.lexanetwork.com:1344/relay01/HDE051.sdp/playlist.m3u8",
+          "tvg_id": "XVTV.hu@SD",
+          "playlist_country_code": "HU",
+          "label": "XV TV (480p)"
         }
       ]
     }
