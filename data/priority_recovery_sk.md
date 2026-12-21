@@ -1,0 +1,33 @@
+# Slovak priority channel recovery — 2026-12-21
+
+Owner priority: restore Markíza, TV JOJ, JOJ Plus, JOJ Krimi, Doma and Dajto before broad regional expansion. Follow-up: Jojko, JOJ Svet and Markíza TN Live. Preserve all prior exact-URL device audits.
+
+## Findings
+
+| Channel | Previously recorded state | Current official viewing route | Recovery decision |
+| --- | --- | --- | --- |
+| Markíza | Earlier PC pass; TV failed 2026-12-16 | Voyo subscription | Seek documented authorized portable feed; no new candidate confirmed |
+| TV JOJ | Earlier PC pass on an alternative; TV failed 2026-12-16 | JOJ play FREE, registration | Seek current authorized portable source; older direct broadcaster and relay alternatives failed |
+| JOJ Plus | Earlier PC pass on an alternative; TV failed 2026-12-16 | JOJ play FREE, registration | Seek current authorized portable source; historical 540p endpoint has subsequent dead-link report |
+| JOJ Krimi (formerly WAU) | Earlier PC pass on an alternative; TV failed 2026-12-16 | JOJ play FREE, registration | Retain JOJWAU.sk existing EPG identity; do not relabel distinct channels or recycle rejected URLs |
+| Doma | Earlier PC pass; TV failed 2026-12-16 | Voyo subscription | No new authorized M3U candidate confirmed |
+| Dajto | Earlier PC pass; TV failed 2026-12-16 | Voyo subscription | No new authorized M3U candidate confirmed |
+| Jojko / JOJ Svet | Earlier PC pass; TV failed 2026-12-16 | JOJ play offers broader premium channel selection; exact entitlement needs confirmation | No new authorized M3U candidate confirmed |
+| Markíza TN Live | Earlier PC pass; TV failed 2026-12-16 | TNLIVE.sk free news stream (scheduled weekday service) | Prior third-party lead also listed unreachable on 2026-12-21; seek official portable source |
+
+Earlier PC results are historical, not new playback confirmations. Official web player/app availability is not equivalent to a portable M3U stream. Do not claim a channel works in the playlist without device testing; avoid token/session extraction, DRM circumvention or guessed provider URLs.
+
+## Research evidence
+- JOJ Group describes the current FREE lineup including JOJ, JOJ Plus, JOJ Krimi and JOJ 24: https://www.jojgroup.sk/jg-brand-types/tv/
+- Broadcaster confirms WAU successor JOJ Krimi: https://www.joj.sk/clanok/1177059-joj-krimi-rozsiruje-krimi-svet-jojky-moderatori-hovoria-o-este-vaecsej-davke-napaetia
+- JOJ play registration / FREE details: https://www.joj.sk/clanok/1042979-joj-play-oslavuje-narodeniny-a-dakuje-viac-nez-600-000-pouzivatelom
+- Official live page sends viewers to JOJ play: https://www.joj.sk/live/1-joj
+- Voyo channel availability: https://voyo.markiza.sk/voyo-original
+- TN Live official launch and free access: https://www.markiza.sk/clanok/972110-nova-era-spravodajstva-sa-zacina-tv-markiza-spustila-prelomovy-digitalny-projekt-tn-live
+- Historical JOJ Plus endpoint directory: https://database.freetuxtv.net/WebStream/10908 (2025 report says does not work; do not promote as fresh)
+- Historical JOJ CDN issue: https://github.com/iptv-org/iptv/issues/16742 (already tested)
+- External channel signal report: https://free-tv.github.io/IPTV/ (TN Live old relay unreachable; not a new independent device test)
+
+## Next candidate gate
+
+Confirm provider authorization and stable, plain HLS/MPEG-TS availability; compare exact URL against audit history; inspect codec/container if accessible; queue only new or explicitly approved retests in TV Testing. If the owner has a compatible subscription or authorized local TV tuner, investigate documented integration instead of copying protected provider URLs. No new URLs were promoted in this review.

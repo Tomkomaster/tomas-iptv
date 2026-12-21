@@ -9,12 +9,12 @@
     "P5": "Probably not worth pursuing"
   },
   "entries": [
-{
-  "country": "HU",
-  "tvg_id": "HirTV.hu",
-  "priority": "P1",
-  "reason": "Major national news channel."
-},
+    {
+      "country": "HU",
+      "tvg_id": "HirTV.hu",
+      "priority": "P1",
+      "reason": "Major national news channel."
+    },
     {
       "country": "SK",
       "channel": "TA3",
@@ -25,7 +25,7 @@
       "country": "SK",
       "channel": "TV JOJ",
       "priority": "P1",
-      "reason": "Major national general-entertainment channel."
+      "reason": "Owner-priority Slovak commercial channel recovery (2026-12-21): seek a current authorized, TV-compatible source ahead of regional expansion."
     },
     {
       "country": "SK",
@@ -37,19 +37,19 @@
       "country": "SK",
       "tvg_id": "Markiza.sk",
       "priority": "P1",
-      "reason": "Major Slovak national general-entertainment channel; restore a TV-compatible feed before regional services."
+      "reason": "Owner-priority Slovak commercial channel recovery (2026-12-21): seek a current authorized, TV-compatible source ahead of regional expansion."
     },
     {
       "country": "SK",
       "tvg_id": "MarkizaDajto.sk",
-      "priority": "P2",
-      "reason": "Major Slovak thematic entertainment channel; recovery priority after the owner TV retest."
+      "priority": "P1",
+      "reason": "Owner-priority Slovak commercial channel recovery (2026-12-21): seek a current authorized, TV-compatible source ahead of regional expansion."
     },
     {
       "country": "SK",
       "tvg_id": "MarkizaDoma.sk",
-      "priority": "P2",
-      "reason": "Major Slovak drama and entertainment channel; recovery priority after the owner TV retest."
+      "priority": "P1",
+      "reason": "Owner-priority Slovak commercial channel recovery (2026-12-21): seek a current authorized, TV-compatible source ahead of regional expansion."
     },
     {
       "country": "SK",
@@ -386,6 +386,78 @@
       "channel": "RTG int.",
       "priority": "P4",
       "reason": "Foreign/niche channel in the Hungarian-language research set."
+    },
+    {
+      "country": "SK",
+      "channel": "Markíza",
+      "priority": "P1",
+      "reason": "Owner-priority Slovak commercial channel recovery (2026-12-21): seek a current authorized, TV-compatible source ahead of regional expansion."
+    },
+    {
+      "country": "SK",
+      "tvg_id": "TVJOJ.sk",
+      "priority": "P1",
+      "reason": "Owner-priority Slovak commercial channel recovery (2026-12-21): seek a current authorized, TV-compatible source ahead of regional expansion."
+    },
+    {
+      "country": "SK",
+      "channel": "TV JOJ Feed 3",
+      "priority": "P1",
+      "reason": "Owner-priority Slovak commercial channel recovery (2026-12-21): seek a current authorized, TV-compatible source ahead of regional expansion."
+    },
+    {
+      "country": "SK",
+      "channel": "JOJ Plus",
+      "priority": "P1",
+      "reason": "Owner-priority Slovak commercial channel recovery (2026-12-21): seek a current authorized, TV-compatible source ahead of regional expansion."
+    },
+    {
+      "country": "SK",
+      "tvg_id": "JOJPlus.sk",
+      "priority": "P1",
+      "reason": "Owner-priority Slovak commercial channel recovery (2026-12-21): seek a current authorized, TV-compatible source ahead of regional expansion."
+    },
+    {
+      "country": "SK",
+      "channel": "JOJ Krimi",
+      "priority": "P1",
+      "reason": "Owner-priority Slovak commercial channel recovery (2026-12-21): seek a current authorized, TV-compatible source ahead of regional expansion."
+    },
+    {
+      "country": "SK",
+      "tvg_id": "JOJWAU.sk",
+      "priority": "P1",
+      "reason": "Owner-priority Slovak commercial channel recovery (2026-12-21): seek a current authorized, TV-compatible source ahead of regional expansion."
+    },
+    {
+      "country": "SK",
+      "channel": "Doma",
+      "priority": "P1",
+      "reason": "Owner-priority Slovak commercial channel recovery (2026-12-21): seek a current authorized, TV-compatible source ahead of regional expansion."
+    },
+    {
+      "country": "SK",
+      "channel": "Dajto",
+      "priority": "P1",
+      "reason": "Owner-priority Slovak commercial channel recovery (2026-12-21): seek a current authorized, TV-compatible source ahead of regional expansion."
+    },
+    {
+      "country": "SK",
+      "channel": "Jojko",
+      "priority": "P2",
+      "reason": "Owner-priority Slovak recovery follow-up; seek a current authorized TV-compatible source."
+    },
+    {
+      "country": "SK",
+      "channel": "JOJ Svet",
+      "priority": "P2",
+      "reason": "Owner-priority Slovak recovery follow-up; seek a current authorized TV-compatible source."
+    },
+    {
+      "country": "SK",
+      "channel": "Markíza TN Live",
+      "priority": "P2",
+      "reason": "Owner-priority Slovak recovery follow-up; seek a current authorized TV-compatible source."
     }
   ],
   "rules": [
