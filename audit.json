@@ -20326,12 +20326,14 @@
       ],
       "samsung": "works",
       "samsung_note": "Owner TV retest 2026-12-16: working.",
-      "tested_on": "2026-12-16",
-      "reason": "Samsung-only retest passed on 2026-12-16.",
-      "notes": "Provisional server migration feed retested by owner on Samsung TV 2026-12-16. Playback working. VLC and spoken-language identity were not newly verified.",
+      "tested_on": "2026-12-21",
+      "reason": "PC confirmed working 2026-12-21; previous Samsung working result retained (2026-12-16).",
+      "notes": "Provisional server migration feed retested by owner on Samsung TV 2026-12-16. Playback working. VLC and spoken-language identity were not newly verified. Owner PC/VLC test 2026-12-21: playback working (screenshot and explicit result for this exact test-playlist entry). Samsung TV and spoken-language identity not newly tested.",
       "provenance": "IPTV-org source (manual playback review)",
       "discovery": "IPTV-org Czechia",
-      "exclude_from_playlist": false
+      "exclude_from_playlist": false,
+      "vlc": "works",
+      "vlc_note": "Owner PC/VLC test 2026-12-21: working."
     },
     {
       "channel": "CT Sport",
@@ -20344,12 +20346,14 @@
       ],
       "samsung": "works",
       "samsung_note": "Owner TV retest 2026-12-16: working.",
-      "tested_on": "2026-12-16",
-      "reason": "Samsung-only retest passed on 2026-12-16.",
-      "notes": "Provisional server migration feed retested by owner on Samsung TV 2026-12-16. Playback working. VLC and spoken-language identity were not newly verified.",
+      "tested_on": "2026-12-21",
+      "reason": "PC confirmed working 2026-12-21; previous Samsung working result retained (2026-12-16).",
+      "notes": "Provisional server migration feed retested by owner on Samsung TV 2026-12-16. Playback working. VLC and spoken-language identity were not newly verified. Owner PC/VLC test 2026-12-21: playback working (screenshot and explicit result for this exact test-playlist entry). Samsung TV and spoken-language identity not newly tested.",
       "provenance": "IPTV-org source (manual playback review)",
       "discovery": "IPTV-org Czechia",
-      "exclude_from_playlist": false
+      "exclude_from_playlist": false,
+      "vlc": "works",
+      "vlc_note": "Owner PC/VLC test 2026-12-21: working."
     },
     {
       "channel": "Prima (Czech Republic)",
@@ -20362,12 +20366,14 @@
       ],
       "samsung": "works",
       "samsung_note": "Owner TV retest 2026-12-16: working.",
-      "tested_on": "2026-12-16",
-      "reason": "Samsung-only retest passed on 2026-12-16.",
-      "notes": "Provisional server migration feed retested by owner on Samsung TV 2026-12-16. Playback working. VLC and spoken-language identity were not newly verified.",
+      "tested_on": "2026-12-21",
+      "reason": "PC confirmed working 2026-12-21; previous Samsung working result retained (2026-12-16).",
+      "notes": "Provisional server migration feed retested by owner on Samsung TV 2026-12-16. Playback working. VLC and spoken-language identity were not newly verified. Owner PC/VLC test 2026-12-21: playback working (screenshot and explicit result for this exact test-playlist entry). Samsung TV and spoken-language identity not newly tested.",
       "provenance": "IPTV-org source (manual playback review)",
       "discovery": "IPTV-org Czechia",
-      "exclude_from_playlist": false
+      "exclude_from_playlist": false,
+      "vlc": "works",
+      "vlc_note": "Owner PC/VLC test 2026-12-21: working."
     },
     {
       "channel": "Prima Cool",
@@ -20562,12 +20568,14 @@
       ],
       "samsung": "works",
       "samsung_note": "Owner TV retest 2026-12-16 (batch 2): working.",
-      "tested_on": "2026-12-16",
-      "reason": "Samsung-only retest passed on 2026-12-16. VLC not tested.",
-      "notes": "Owner Samsung TV test 2026-12-16, batch 2: playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed.",
+      "tested_on": "2026-12-21",
+      "reason": "PC confirmed working 2026-12-21; previous Samsung working result retained (2026-12-16).",
+      "notes": "Owner Samsung TV test 2026-12-16, batch 2: playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed. Owner PC/VLC test 2026-12-21: playback working (screenshot and explicit result for this exact test-playlist entry). Samsung TV and spoken-language identity not newly tested.",
       "provenance": "IPTV-org source (manual playback review)",
       "discovery": "IPTV-org Czechia",
-      "exclude_from_playlist": false
+      "exclude_from_playlist": false,
+      "vlc": "works",
+      "vlc_note": "Owner PC/VLC test 2026-12-21: working."
     },
     {
       "channel": "CT24",
@@ -20580,12 +20588,14 @@
       ],
       "samsung": "works",
       "samsung_note": "Owner TV retest 2026-12-16 (batch 2): working.",
-      "tested_on": "2026-12-16",
-      "reason": "Samsung-only retest passed on 2026-12-16. VLC not tested.",
-      "notes": "Owner Samsung TV test 2026-12-16, batch 2: playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed.",
+      "tested_on": "2026-12-21",
+      "reason": "PC confirmed working 2026-12-21; previous Samsung working result retained (2026-12-16).",
+      "notes": "Owner Samsung TV test 2026-12-16, batch 2: playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed. Owner PC/VLC test 2026-12-21: playback working (screenshot and explicit result for this exact test-playlist entry). Samsung TV and spoken-language identity not newly tested.",
       "provenance": "IPTV-org source (manual playback review)",
       "discovery": "IPTV-org Czechia",
-      "exclude_from_playlist": false
+      "exclude_from_playlist": false,
+      "vlc": "works",
+      "vlc_note": "Owner PC/VLC test 2026-12-21: working."
     },
     {
       "channel": "M4 Sport",
@@ -20764,12 +20774,14 @@
       ],
       "samsung": "works",
       "samsung_note": "Owner TV retest 2026-12-16 (batch 3): working.",
-      "tested_on": "2026-12-16",
-      "reason": "Samsung-only retest passed on 2026-12-16. VLC not tested.",
-      "notes": "Owner Samsung TV test 2026-12-16, batch 3: playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed.",
+      "tested_on": "2026-12-21",
+      "reason": "PC confirmed working 2026-12-21; previous Samsung working result retained (2026-12-16).",
+      "notes": "Owner Samsung TV test 2026-12-16, batch 3: playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed. Owner PC/VLC test 2026-12-21: playback working (screenshot and explicit result for this exact test-playlist entry). Samsung TV and spoken-language identity not newly tested.",
       "provenance": "IPTV-org source (manual playback review)",
       "discovery": "IPTV-org Czechia",
-      "exclude_from_playlist": false
+      "exclude_from_playlist": false,
+      "vlc": "works",
+      "vlc_note": "Owner PC/VLC test 2026-12-21: working."
     },
     {
       "channel": "RTL Harom",
@@ -20912,12 +20924,14 @@
       ],
       "samsung": "works",
       "samsung_note": "Owner TV retest 2026-12-16 (batch 4): working.",
-      "tested_on": "2026-12-16",
-      "reason": "Samsung-only retest passed on 2026-12-16. VLC not tested.",
-      "notes": "Owner Samsung TV test 2026-12-16, batch 4: playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed.",
+      "tested_on": "2026-12-21",
+      "reason": "PC confirmed working 2026-12-21; previous Samsung working result retained (2026-12-16).",
+      "notes": "Owner Samsung TV test 2026-12-16, batch 4: playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed. Owner PC/VLC test 2026-12-21: playback working (screenshot and explicit result for this exact test-playlist entry). Samsung TV and spoken-language identity not newly tested.",
       "provenance": "IPTV-org source (manual playback review)",
       "discovery": "IPTV-org Czechia",
-      "exclude_from_playlist": false
+      "exclude_from_playlist": false,
+      "vlc": "works",
+      "vlc_note": "Owner PC/VLC test 2026-12-21: working."
     },
     {
       "channel": "AMC Europe Hungary",
@@ -21998,12 +22012,14 @@
       ],
       "samsung": "works",
       "samsung_note": "Owner TV retest 2026-12-16 (final priority batch): working.",
-      "tested_on": "2026-12-16",
-      "reason": "Samsung-only retest passed on 2026-12-16. VLC not tested.",
-      "notes": "Owner Samsung TV test 2026-12-16 (final priority batch): playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed.",
+      "tested_on": "2026-12-21",
+      "reason": "PC confirmed working 2026-12-21; previous Samsung working result retained (2026-12-16).",
+      "notes": "Owner Samsung TV test 2026-12-16 (final priority batch): playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed. Owner PC/VLC test 2026-12-21: playback working (screenshot and explicit result for this exact test-playlist entry). Samsung TV and spoken-language identity not newly tested.",
       "provenance": "IPTV-org source (manual playback review)",
       "discovery": "IPTV-org Czechia",
-      "exclude_from_playlist": false
+      "exclude_from_playlist": false,
+      "vlc": "works",
+      "vlc_note": "Owner PC/VLC test 2026-12-21: working."
     },
     {
       "channel": "BBC Earth Czechia",
@@ -22016,12 +22032,14 @@
       ],
       "samsung": "works",
       "samsung_note": "Owner TV retest 2026-12-16 (final priority batch): working.",
-      "tested_on": "2026-12-16",
-      "reason": "Samsung-only retest passed on 2026-12-16. VLC not tested.",
-      "notes": "Owner Samsung TV test 2026-12-16 (final priority batch): playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed.",
+      "tested_on": "2026-12-21",
+      "reason": "PC confirmed working 2026-12-21; previous Samsung working result retained (2026-12-16).",
+      "notes": "Owner Samsung TV test 2026-12-16 (final priority batch): playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed. Owner PC/VLC test 2026-12-21: playback working (screenshot and explicit result for this exact test-playlist entry). Samsung TV and spoken-language identity not newly tested.",
       "provenance": "IPTV-org source (manual playback review)",
       "discovery": "IPTV-org Czechia",
-      "exclude_from_playlist": false
+      "exclude_from_playlist": false,
+      "vlc": "works",
+      "vlc_note": "Owner PC/VLC test 2026-12-21: working."
     },
     {
       "channel": "Viasat Epic Drama Czechia",
@@ -22034,12 +22052,14 @@
       ],
       "samsung": "works",
       "samsung_note": "Owner TV retest 2026-12-16 (final priority batch): working.",
-      "tested_on": "2026-12-16",
-      "reason": "Samsung-only retest passed on 2026-12-16. VLC not tested.",
-      "notes": "Owner Samsung TV test 2026-12-16 (final priority batch): playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed.",
+      "tested_on": "2026-12-21",
+      "reason": "PC confirmed working 2026-12-21; previous Samsung working result retained (2026-12-16).",
+      "notes": "Owner Samsung TV test 2026-12-16 (final priority batch): playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed. Owner PC/VLC test 2026-12-21: playback working (screenshot and explicit result for this exact test-playlist entry). Samsung TV and spoken-language identity not newly tested.",
       "provenance": "IPTV-org source (manual playback review)",
       "discovery": "IPTV-org Czechia",
-      "exclude_from_playlist": false
+      "exclude_from_playlist": false,
+      "vlc": "works",
+      "vlc_note": "Owner PC/VLC test 2026-12-21: working."
     },
     {
       "channel": "History2",
@@ -22052,12 +22072,14 @@
       ],
       "samsung": "works",
       "samsung_note": "Owner TV retest 2026-12-16 (final priority batch): working.",
-      "tested_on": "2026-12-16",
-      "reason": "Samsung-only retest passed on 2026-12-16. VLC not tested.",
-      "notes": "Owner Samsung TV test 2026-12-16 (final priority batch): playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed.",
+      "tested_on": "2026-12-21",
+      "reason": "PC confirmed working 2026-12-21; previous Samsung working result retained (2026-12-16).",
+      "notes": "Owner Samsung TV test 2026-12-16 (final priority batch): playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed. Owner PC/VLC test 2026-12-21: playback working (screenshot and explicit result for this exact test-playlist entry). Samsung TV and spoken-language identity not newly tested.",
       "provenance": "IPTV-org source (manual playback review)",
       "discovery": "IPTV-org Czechia",
-      "exclude_from_playlist": false
+      "exclude_from_playlist": false,
+      "vlc": "works",
+      "vlc_note": "Owner PC/VLC test 2026-12-21: working."
     },
     {
       "channel": "Music Box Sexy",
@@ -22070,12 +22092,14 @@
       ],
       "samsung": "works",
       "samsung_note": "Owner TV retest 2026-12-16 (final priority batch): working.",
-      "tested_on": "2026-12-16",
-      "reason": "Samsung-only retest passed on 2026-12-16. VLC not tested.",
-      "notes": "Owner Samsung TV test 2026-12-16 (final priority batch): playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed.",
+      "tested_on": "2026-12-21",
+      "reason": "PC confirmed working 2026-12-21; previous Samsung working result retained (2026-12-16).",
+      "notes": "Owner Samsung TV test 2026-12-16 (final priority batch): playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed. Owner PC/VLC test 2026-12-21: playback working (screenshot and explicit result for this exact test-playlist entry). Samsung TV and spoken-language identity not newly tested.",
       "provenance": "IPTV-org source (manual playback review)",
       "discovery": "IPTV-org Czechia",
-      "exclude_from_playlist": false
+      "exclude_from_playlist": false,
+      "vlc": "works",
+      "vlc_note": "Owner PC/VLC test 2026-12-21: working."
     },
     {
       "channel": "Nickelodeon (Czech Republic)",
@@ -22088,12 +22112,14 @@
       ],
       "samsung": "works",
       "samsung_note": "Owner TV retest 2026-12-16 (final priority batch): working.",
-      "tested_on": "2026-12-16",
-      "reason": "Samsung-only retest passed on 2026-12-16. VLC not tested.",
-      "notes": "Owner Samsung TV test 2026-12-16 (final priority batch): playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed.",
+      "tested_on": "2026-12-21",
+      "reason": "PC confirmed working 2026-12-21; previous Samsung working result retained (2026-12-16).",
+      "notes": "Owner Samsung TV test 2026-12-16 (final priority batch): playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed. Owner PC/VLC test 2026-12-21: playback working (screenshot and explicit result for this exact test-playlist entry). Samsung TV and spoken-language identity not newly tested.",
       "provenance": "IPTV-org source (manual playback review)",
       "discovery": "IPTV-org Czechia",
-      "exclude_from_playlist": false
+      "exclude_from_playlist": false,
+      "vlc": "works",
+      "vlc_note": "Owner PC/VLC test 2026-12-21: working."
     },
     {
       "channel": "AXN CEE Czech Republic",
@@ -22106,12 +22132,14 @@
       ],
       "samsung": "works",
       "samsung_note": "Owner TV retest 2026-12-16 (final priority batch): working.",
-      "tested_on": "2026-12-16",
-      "reason": "Samsung-only retest passed on 2026-12-16. VLC not tested.",
-      "notes": "Owner Samsung TV test 2026-12-16 (final priority batch): playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed.",
+      "tested_on": "2026-12-21",
+      "reason": "PC confirmed working 2026-12-21; previous Samsung working result retained (2026-12-16).",
+      "notes": "Owner Samsung TV test 2026-12-16 (final priority batch): playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed. Owner PC/VLC test 2026-12-21: playback working (screenshot and explicit result for this exact test-playlist entry). Samsung TV and spoken-language identity not newly tested.",
       "provenance": "IPTV-org source (manual playback review)",
       "discovery": "IPTV-org Czechia",
-      "exclude_from_playlist": false
+      "exclude_from_playlist": false,
+      "vlc": "works",
+      "vlc_note": "Owner PC/VLC test 2026-12-21: working."
     },
     {
       "channel": "Nicktoons (Czech Republic)",
@@ -22124,12 +22152,14 @@
       ],
       "samsung": "works",
       "samsung_note": "Owner TV retest 2026-12-16 (final priority batch): working.",
-      "tested_on": "2026-12-16",
-      "reason": "Samsung-only retest passed on 2026-12-16. VLC not tested.",
-      "notes": "Owner Samsung TV test 2026-12-16 (final priority batch): playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed.",
+      "tested_on": "2026-12-21",
+      "reason": "PC confirmed working 2026-12-21; previous Samsung working result retained (2026-12-16).",
+      "notes": "Owner Samsung TV test 2026-12-16 (final priority batch): playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed. Owner PC/VLC test 2026-12-21: playback working (screenshot and explicit result for this exact test-playlist entry). Samsung TV and spoken-language identity not newly tested.",
       "provenance": "IPTV-org source (manual playback review)",
       "discovery": "IPTV-org Czechia",
-      "exclude_from_playlist": false
+      "exclude_from_playlist": false,
+      "vlc": "works",
+      "vlc_note": "Owner PC/VLC test 2026-12-21: working."
     },
     {
       "channel": "Music Box Classic",
@@ -22142,12 +22172,14 @@
       ],
       "samsung": "works",
       "samsung_note": "Owner TV retest 2026-12-16 (final priority batch): working.",
-      "tested_on": "2026-12-16",
-      "reason": "Samsung-only retest passed on 2026-12-16. VLC not tested.",
-      "notes": "Owner Samsung TV test 2026-12-16 (final priority batch): playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed.",
+      "tested_on": "2026-12-21",
+      "reason": "PC confirmed working 2026-12-21; previous Samsung working result retained (2026-12-16).",
+      "notes": "Owner Samsung TV test 2026-12-16 (final priority batch): playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed. Owner PC/VLC test 2026-12-21: playback working (screenshot and explicit result for this exact test-playlist entry). Samsung TV and spoken-language identity not newly tested.",
       "provenance": "IPTV-org source (manual playback review)",
       "discovery": "IPTV-org Czechia",
-      "exclude_from_playlist": false
+      "exclude_from_playlist": false,
+      "vlc": "works",
+      "vlc_note": "Owner PC/VLC test 2026-12-21: working."
     },
     {
       "channel": "History (Czech Republic)",
@@ -22160,12 +22192,14 @@
       ],
       "samsung": "works",
       "samsung_note": "Owner TV retest 2026-12-16 (final priority batch): working.",
-      "tested_on": "2026-12-16",
-      "reason": "Samsung-only retest passed on 2026-12-16. VLC not tested.",
-      "notes": "Owner Samsung TV test 2026-12-16 (final priority batch): playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed.",
+      "tested_on": "2026-12-21",
+      "reason": "PC confirmed working 2026-12-21; previous Samsung working result retained (2026-12-16).",
+      "notes": "Owner Samsung TV test 2026-12-16 (final priority batch): playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed. Owner PC/VLC test 2026-12-21: playback working (screenshot and explicit result for this exact test-playlist entry). Samsung TV and spoken-language identity not newly tested.",
       "provenance": "IPTV-org source (manual playback review)",
       "discovery": "IPTV-org Czechia",
-      "exclude_from_playlist": false
+      "exclude_from_playlist": false,
+      "vlc": "works",
+      "vlc_note": "Owner PC/VLC test 2026-12-21: working."
     },
     {
       "channel": "Music Box Dance",
@@ -22178,12 +22212,14 @@
       ],
       "samsung": "works",
       "samsung_note": "Owner TV retest 2026-12-16 (final priority batch): working.",
-      "tested_on": "2026-12-16",
-      "reason": "Samsung-only retest passed on 2026-12-16. VLC not tested.",
-      "notes": "Owner Samsung TV test 2026-12-16 (final priority batch): playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed.",
+      "tested_on": "2026-12-21",
+      "reason": "PC confirmed working 2026-12-21; previous Samsung working result retained (2026-12-16).",
+      "notes": "Owner Samsung TV test 2026-12-16 (final priority batch): playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed. Owner PC/VLC test 2026-12-21: playback working (screenshot and explicit result for this exact test-playlist entry). Samsung TV and spoken-language identity not newly tested.",
       "provenance": "IPTV-org source (manual playback review)",
       "discovery": "IPTV-org Czechia",
-      "exclude_from_playlist": false
+      "exclude_from_playlist": false,
+      "vlc": "works",
+      "vlc_note": "Owner PC/VLC test 2026-12-21: working."
     },
     {
       "channel": "Televize Seznam",
@@ -22196,12 +22232,14 @@
       ],
       "samsung": "works",
       "samsung_note": "Owner TV retest 2026-12-16 (final priority batch): working.",
-      "tested_on": "2026-12-16",
-      "reason": "Samsung-only retest passed on 2026-12-16. VLC not tested.",
-      "notes": "Owner Samsung TV test 2026-12-16 (final priority batch): playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed.",
+      "tested_on": "2026-12-21",
+      "reason": "PC confirmed working 2026-12-21; previous Samsung working result retained (2026-12-16).",
+      "notes": "Owner Samsung TV test 2026-12-16 (final priority batch): playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed. Owner PC/VLC test 2026-12-21: playback working (screenshot and explicit result for this exact test-playlist entry). Samsung TV and spoken-language identity not newly tested.",
       "provenance": "IPTV-org source (manual playback review)",
       "discovery": "IPTV-org Czechia",
-      "exclude_from_playlist": false
+      "exclude_from_playlist": false,
+      "vlc": "works",
+      "vlc_note": "Owner PC/VLC test 2026-12-21: working."
     },
     {
       "channel": "AXN White (United States) CzechRepublic",
@@ -22214,12 +22252,14 @@
       ],
       "samsung": "works",
       "samsung_note": "Owner TV retest 2026-12-16 (final priority batch): working.",
-      "tested_on": "2026-12-16",
-      "reason": "Samsung-only retest passed on 2026-12-16. VLC not tested.",
-      "notes": "Owner Samsung TV test 2026-12-16 (final priority batch): playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed.",
+      "tested_on": "2026-12-21",
+      "reason": "PC confirmed working 2026-12-21; previous Samsung working result retained (2026-12-16).",
+      "notes": "Owner Samsung TV test 2026-12-16 (final priority batch): playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed. Owner PC/VLC test 2026-12-21: playback working (screenshot and explicit result for this exact test-playlist entry). Samsung TV and spoken-language identity not newly tested.",
       "provenance": "IPTV-org source (manual playback review)",
       "discovery": "IPTV-org Czechia",
-      "exclude_from_playlist": false
+      "exclude_from_playlist": false,
+      "vlc": "works",
+      "vlc_note": "Owner PC/VLC test 2026-12-21: working."
     },
     {
       "channel": "TV Barrandov",
@@ -22232,12 +22272,14 @@
       ],
       "samsung": "works",
       "samsung_note": "Owner TV retest 2026-12-16 (final priority batch): working.",
-      "tested_on": "2026-12-16",
-      "reason": "Samsung-only retest passed on 2026-12-16. VLC not tested.",
-      "notes": "Owner Samsung TV test 2026-12-16 (final priority batch): playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed.",
+      "tested_on": "2026-12-21",
+      "reason": "PC confirmed working 2026-12-21; previous Samsung working result retained (2026-12-16).",
+      "notes": "Owner Samsung TV test 2026-12-16 (final priority batch): playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed. Owner PC/VLC test 2026-12-21: playback working (screenshot and explicit result for this exact test-playlist entry). Samsung TV and spoken-language identity not newly tested.",
       "provenance": "IPTV-org source (manual playback review)",
       "discovery": "IPTV-org Czechia",
-      "exclude_from_playlist": false
+      "exclude_from_playlist": false,
+      "vlc": "works",
+      "vlc_note": "Owner PC/VLC test 2026-12-21: working."
     },
     {
       "channel": "Prima Show",
@@ -22268,12 +22310,14 @@
       ],
       "samsung": "works",
       "samsung_note": "Owner TV retest 2026-12-16 (final priority batch): working.",
-      "tested_on": "2026-12-16",
-      "reason": "Samsung-only retest passed on 2026-12-16. VLC not tested.",
-      "notes": "Owner Samsung TV test 2026-12-16 (final priority batch): playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed.",
+      "tested_on": "2026-12-21",
+      "reason": "PC confirmed working 2026-12-21; previous Samsung working result retained (2026-12-16).",
+      "notes": "Owner Samsung TV test 2026-12-16 (final priority batch): playback working. VLC and spoken-language identity were not newly verified. Retested provisionally restored server-migration feed. Owner PC/VLC test 2026-12-21: playback working (screenshot and explicit result for this exact test-playlist entry). Samsung TV and spoken-language identity not newly tested.",
       "provenance": "IPTV-org source (manual playback review)",
       "discovery": "IPTV-org Czechia",
-      "exclude_from_playlist": false
+      "exclude_from_playlist": false,
+      "vlc": "works",
+      "vlc_note": "Owner PC/VLC test 2026-12-21: working."
     },
     {
       "channel": "Fehérvár TV",
@@ -25676,12 +25720,15 @@
       "expected_language_codes": [
         "ces"
       ],
-      "vlc": "not_tested",
+      "vlc": "works",
       "samsung": "not_tested",
       "exclude_from_playlist": false,
-      "notes": "Temporary owner-requested PC/TV recovery trial 2026-12-21. Current public upstream-listed distinct URL; official Prima online lineup is available through registered viewing, this relay's authorization and regional rights are not confirmed. Exact playback, endpoint identity, geographic availability and permissions not independently verified. Previous exact device audits remain unchanged.",
+      "notes": "Temporary owner-requested PC/TV recovery trial 2026-12-21. Current public upstream-listed distinct URL; official Prima online lineup is available through registered viewing, this relay's authorization and regional rights are not confirmed. Exact playback, endpoint identity, geographic availability and permissions not independently verified. Previous exact device audits remain unchanged. Owner PC/VLC test 2026-12-21: playback working (screenshot and explicit result for this exact test-playlist entry). Samsung TV and spoken-language identity not newly tested.",
       "provenance": "Public source lead; official station information: https://podpora.iprima.cz/hc/cs/articles/115003767651-Co-na-prima-najdu",
-      "discovery": "https://github.com/iptv-org/iptv/blob/master/streams/cz.m3u"
+      "discovery": "https://github.com/iptv-org/iptv/blob/master/streams/cz.m3u",
+      "vlc_note": "Owner PC/VLC test 2026-12-21: working.",
+      "tested_on": "2026-12-21",
+      "reason": "PC confirmed working 2026-12-21; Samsung TV trial remains pending."
     },
     {
       "channel": "Prima MAX",
@@ -25692,12 +25739,15 @@
       "expected_language_codes": [
         "ces"
       ],
-      "vlc": "not_tested",
+      "vlc": "works",
       "samsung": "not_tested",
       "exclude_from_playlist": false,
-      "notes": "Temporary owner-requested PC/TV recovery trial 2026-12-21. Current public upstream-listed distinct URL; official Prima online lineup is available through registered viewing, this relay's authorization and regional rights are not confirmed. Exact playback, endpoint identity, geographic availability and permissions not independently verified. Previous exact device audits remain unchanged.",
+      "notes": "Temporary owner-requested PC/TV recovery trial 2026-12-21. Current public upstream-listed distinct URL; official Prima online lineup is available through registered viewing, this relay's authorization and regional rights are not confirmed. Exact playback, endpoint identity, geographic availability and permissions not independently verified. Previous exact device audits remain unchanged. Owner PC/VLC test 2026-12-21: playback working (screenshot and explicit result for this exact test-playlist entry). Samsung TV and spoken-language identity not newly tested.",
       "provenance": "Public source lead; official station information: https://podpora.iprima.cz/hc/cs/articles/115003767651-Co-na-prima-najdu",
-      "discovery": "https://github.com/iptv-org/iptv/blob/master/streams/cz.m3u"
+      "discovery": "https://github.com/iptv-org/iptv/blob/master/streams/cz.m3u",
+      "vlc_note": "Owner PC/VLC test 2026-12-21: working.",
+      "tested_on": "2026-12-21",
+      "reason": "PC confirmed working 2026-12-21; Samsung TV trial remains pending."
     },
     {
       "channel": "Óčko Star",
@@ -25708,12 +25758,15 @@
       "expected_language_codes": [
         "ces"
       ],
-      "vlc": "not_tested",
+      "vlc": "works",
       "samsung": "not_tested",
       "exclude_from_playlist": false,
-      "notes": "Temporary owner-requested PC/TV recovery trial 2026-12-21. Free official music livestream; older public CRA HLS lead using Gold/Star naming, content identity and freshness unverified; preserve primary verified streams. Exact playback, endpoint identity, geographic availability and permissions not independently verified. Previous exact device audits remain unchanged.",
+      "notes": "Temporary owner-requested PC/TV recovery trial 2026-12-21. Free official music livestream; older public CRA HLS lead using Gold/Star naming, content identity and freshness unverified; preserve primary verified streams. Exact playback, endpoint identity, geographic availability and permissions not independently verified. Previous exact device audits remain unchanged. Owner PC/VLC test 2026-12-21: playback working (screenshot and explicit result for this exact test-playlist entry). Samsung TV and spoken-language identity not newly tested.",
       "provenance": "Public source lead; official station information: https://ocko.tv/zive?channel=star",
-      "discovery": "https://database.freetuxtv.net/webStream/index?WebStreamSearchForm%5BLanguage%5D=cs&WebStreamSearchForm%5BStatus%5D=2&WebStreamSearchForm%5BType%5D=1"
+      "discovery": "https://database.freetuxtv.net/webStream/index?WebStreamSearchForm%5BLanguage%5D=cs&WebStreamSearchForm%5BStatus%5D=2&WebStreamSearchForm%5BType%5D=1",
+      "vlc_note": "Owner PC/VLC test 2026-12-21: working.",
+      "tested_on": "2026-12-21",
+      "reason": "PC confirmed working 2026-12-21; Samsung TV trial remains pending."
     },
     {
       "channel": "Zuglo TV",
@@ -25900,6 +25953,424 @@
       "notes": "Owner PC/VLC test 2026-12-21: playback working (screenshot and explicit result for this exact test-playlist entry). Samsung TV and spoken-language identity not newly tested.",
       "provenance": "User-provided manual playback result; existing upstream stream",
       "discovery": "IPTV-org Slovakia",
+      "exclude_from_playlist": false
+    },
+    {
+      "channel": "Animal Planet (Czech Republic)",
+      "stream_url": "http://88.212.15.50/live/test_animal_planet_hd_hevc/playlist.m3u8",
+      "tvg_id": "AnimalPlanet.cz@SD",
+      "playlist_country_code": "CZ",
+      "output_country_code": "CZ",
+      "expected_language_codes": [
+        "ces"
+      ],
+      "vlc": "works",
+      "vlc_note": "Owner PC/VLC test 2026-12-21: working.",
+      "samsung": "not_tested",
+      "tested_on": "2026-12-21",
+      "reason": "PC confirmed working; owner requests main playlist trial for TV compatibility.",
+      "notes": "Owner PC/VLC test 2026-12-21: playback working (screenshot and explicit result for this exact test-playlist entry). Samsung TV and spoken-language identity not newly tested.",
+      "provenance": "User-provided manual playback result; existing upstream stream",
+      "discovery": "IPTV-org Czechia",
+      "exclude_from_playlist": false
+    },
+    {
+      "channel": "Ballcasterz",
+      "stream_url": "http://antik.streaming.tivio.studio/channels/yXDwkH0CbFfkhU7ZnHlT/index.m3u8",
+      "tvg_id": "Ballcasterz.cz@SD",
+      "playlist_country_code": "CZ",
+      "output_country_code": "CZ",
+      "expected_language_codes": [
+        "ces"
+      ],
+      "vlc": "works",
+      "vlc_note": "Owner PC/VLC test 2026-12-21: working.",
+      "samsung": "not_tested",
+      "tested_on": "2026-12-21",
+      "reason": "PC confirmed working; owner requests main playlist trial for TV compatibility.",
+      "notes": "Owner PC/VLC test 2026-12-21: playback working (screenshot and explicit result for this exact test-playlist entry). Samsung TV and spoken-language identity not newly tested.",
+      "provenance": "User-provided manual playback result; existing upstream stream",
+      "discovery": "IPTV-org Czechia",
+      "exclude_from_playlist": false
+    },
+    {
+      "channel": "Cartoon Network CEE Czech Republic",
+      "stream_url": "http://88.212.7.14/live/test_cartoon_network_tizen/playlist.m3u8",
+      "tvg_id": "CartoonNetworkCEE.uk@CzechRepublic",
+      "playlist_country_code": "CZ",
+      "output_country_code": "CZ",
+      "expected_language_codes": [
+        "ces"
+      ],
+      "vlc": "works",
+      "vlc_note": "Owner PC/VLC test 2026-12-21: working.",
+      "samsung": "not_tested",
+      "tested_on": "2026-12-21",
+      "reason": "PC confirmed working; owner requests main playlist trial for TV compatibility.",
+      "notes": "Owner PC/VLC test 2026-12-21: playback working (screenshot and explicit result for this exact test-playlist entry). Samsung TV and spoken-language identity not newly tested.",
+      "provenance": "User-provided manual playback result; existing upstream stream",
+      "discovery": "IPTV-org Czechia",
+      "exclude_from_playlist": false
+    },
+    {
+      "channel": "Cartoonito CEE Czechia",
+      "stream_url": "http://88.212.7.14/live/test_boomerang_tizen/playlist.m3u8",
+      "tvg_id": "CartoonitoCEE.uk@Czechia",
+      "playlist_country_code": "CZ",
+      "output_country_code": "CZ",
+      "expected_language_codes": [
+        "ces"
+      ],
+      "vlc": "works",
+      "vlc_note": "Owner PC/VLC test 2026-12-21: working.",
+      "samsung": "not_tested",
+      "tested_on": "2026-12-21",
+      "reason": "PC confirmed working; owner requests main playlist trial for TV compatibility.",
+      "notes": "Owner PC/VLC test 2026-12-21: playback working (screenshot and explicit result for this exact test-playlist entry). Samsung TV and spoken-language identity not newly tested.",
+      "provenance": "User-provided manual playback result; existing upstream stream",
+      "discovery": "IPTV-org Czechia",
+      "exclude_from_playlist": false
+    },
+    {
+      "channel": "Cinemax",
+      "stream_url": "http://88.212.15.50/live/test_cinemax_hd_hevc/playlist.m3u8",
+      "tvg_id": "Cinemax.cz@Czechia",
+      "playlist_country_code": "CZ",
+      "output_country_code": "CZ",
+      "expected_language_codes": [
+        "ces"
+      ],
+      "vlc": "works",
+      "vlc_note": "Owner PC/VLC test 2026-12-21: working.",
+      "samsung": "not_tested",
+      "tested_on": "2026-12-21",
+      "reason": "PC confirmed working; owner requests main playlist trial for TV compatibility.",
+      "notes": "Owner PC/VLC test 2026-12-21: playback working (screenshot and explicit result for this exact test-playlist entry). Samsung TV and spoken-language identity not newly tested.",
+      "provenance": "User-provided manual playback result; existing upstream stream",
+      "discovery": "IPTV-org Czechia raw alternatives",
+      "exclude_from_playlist": false
+    },
+    {
+      "channel": "Cinemax 2",
+      "stream_url": "http://88.212.15.50/live/test_cinemax2_hd_hevc/playlist.m3u8",
+      "tvg_id": "Cinemax2.cz@Czechia",
+      "playlist_country_code": "CZ",
+      "output_country_code": "CZ",
+      "expected_language_codes": [
+        "ces"
+      ],
+      "vlc": "works",
+      "vlc_note": "Owner PC/VLC test 2026-12-21: working.",
+      "samsung": "not_tested",
+      "tested_on": "2026-12-21",
+      "reason": "PC confirmed working; owner requests main playlist trial for TV compatibility.",
+      "notes": "Owner PC/VLC test 2026-12-21: playback working (screenshot and explicit result for this exact test-playlist entry). Samsung TV and spoken-language identity not newly tested.",
+      "provenance": "User-provided manual playback result; existing upstream stream",
+      "discovery": "IPTV-org Czechia raw alternatives",
+      "exclude_from_playlist": false
+    },
+    {
+      "channel": "Discovery Channel (Czech Republic)",
+      "stream_url": "http://88.212.15.50/live/test_discovery_hd_hevc/playlist.m3u8",
+      "tvg_id": "DiscoveryChannel.cz@SD",
+      "playlist_country_code": "CZ",
+      "output_country_code": "CZ",
+      "expected_language_codes": [
+        "ces"
+      ],
+      "vlc": "works",
+      "vlc_note": "Owner PC/VLC test 2026-12-21: working.",
+      "samsung": "not_tested",
+      "tested_on": "2026-12-21",
+      "reason": "PC confirmed working; owner requests main playlist trial for TV compatibility.",
+      "notes": "Owner PC/VLC test 2026-12-21: playback working (screenshot and explicit result for this exact test-playlist entry). Samsung TV and spoken-language identity not newly tested.",
+      "provenance": "User-provided manual playback result; existing upstream stream",
+      "discovery": "IPTV-org Czechia",
+      "exclude_from_playlist": false
+    },
+    {
+      "channel": "Disney Junior (Czech Republic)",
+      "stream_url": "http://88.212.15.50/live/test_disney_junior/playlist.m3u8",
+      "tvg_id": "DisneyJunior.cz@SD",
+      "playlist_country_code": "CZ",
+      "output_country_code": "CZ",
+      "expected_language_codes": [
+        "ces"
+      ],
+      "vlc": "works",
+      "vlc_note": "Owner PC/VLC test 2026-12-21: working.",
+      "samsung": "not_tested",
+      "tested_on": "2026-12-21",
+      "reason": "PC confirmed working; owner requests main playlist trial for TV compatibility.",
+      "notes": "Owner PC/VLC test 2026-12-21: playback working (screenshot and explicit result for this exact test-playlist entry). Samsung TV and spoken-language identity not newly tested.",
+      "provenance": "User-provided manual playback result; existing upstream stream",
+      "discovery": "IPTV-org Czechia",
+      "exclude_from_playlist": false
+    },
+    {
+      "channel": "Eurosport 4K Czechia",
+      "stream_url": "http://88.212.15.50/live/esp_4k_atk/playlist.m3u8",
+      "tvg_id": "Eurosport4KCzechia.cz@UHD",
+      "playlist_country_code": "CZ",
+      "output_country_code": "CZ",
+      "expected_language_codes": [
+        "ces"
+      ],
+      "vlc": "works",
+      "vlc_note": "Owner PC/VLC test 2026-12-21: working.",
+      "samsung": "not_tested",
+      "tested_on": "2026-12-21",
+      "reason": "PC confirmed working; owner requests main playlist trial for TV compatibility.",
+      "notes": "Owner PC/VLC test 2026-12-21: playback working (screenshot and explicit result for this exact test-playlist entry). Samsung TV and spoken-language identity not newly tested.",
+      "provenance": "User-provided manual playback result; existing upstream stream",
+      "discovery": "IPTV-org Czechia",
+      "exclude_from_playlist": false
+    },
+    {
+      "channel": "Food Network (Czech Republic)",
+      "stream_url": "http://88.212.15.50/live/test_food_network_atk_tv/playlist.m3u8",
+      "tvg_id": "FoodNetwork.cz@SD",
+      "playlist_country_code": "CZ",
+      "output_country_code": "CZ",
+      "expected_language_codes": [
+        "ces"
+      ],
+      "vlc": "works",
+      "vlc_note": "Owner PC/VLC test 2026-12-21: working.",
+      "samsung": "not_tested",
+      "tested_on": "2026-12-21",
+      "reason": "PC confirmed working; owner requests main playlist trial for TV compatibility.",
+      "notes": "Owner PC/VLC test 2026-12-21: playback working (screenshot and explicit result for this exact test-playlist entry). Samsung TV and spoken-language identity not newly tested.",
+      "provenance": "User-provided manual playback result; existing upstream stream",
+      "discovery": "IPTV-org Czechia",
+      "exclude_from_playlist": false
+    },
+    {
+      "channel": "HBO 2 (Czech Republic)",
+      "stream_url": "http://88.212.15.50/live/test_hbo2_hd_hevc/playlist.m3u8",
+      "tvg_id": "HBO2.cz@SD",
+      "playlist_country_code": "CZ",
+      "output_country_code": "CZ",
+      "expected_language_codes": [
+        "ces"
+      ],
+      "vlc": "works",
+      "vlc_note": "Owner PC/VLC test 2026-12-21: working.",
+      "samsung": "not_tested",
+      "tested_on": "2026-12-21",
+      "reason": "PC confirmed working; owner requests main playlist trial for TV compatibility.",
+      "notes": "Owner PC/VLC test 2026-12-21: playback working (screenshot and explicit result for this exact test-playlist entry). Samsung TV and spoken-language identity not newly tested.",
+      "provenance": "User-provided manual playback result; existing upstream stream",
+      "discovery": "IPTV-org Czechia",
+      "exclude_from_playlist": false
+    },
+    {
+      "channel": "HBO 3 (Czech Republic)",
+      "stream_url": "http://88.212.15.50/live/test_hbo3_hd_hevc/playlist.m3u8",
+      "tvg_id": "HBO3.cz@SD",
+      "playlist_country_code": "CZ",
+      "output_country_code": "CZ",
+      "expected_language_codes": [
+        "ces"
+      ],
+      "vlc": "works",
+      "vlc_note": "Owner PC/VLC test 2026-12-21: working.",
+      "samsung": "not_tested",
+      "tested_on": "2026-12-21",
+      "reason": "PC confirmed working; owner requests main playlist trial for TV compatibility.",
+      "notes": "Owner PC/VLC test 2026-12-21: playback working (screenshot and explicit result for this exact test-playlist entry). Samsung TV and spoken-language identity not newly tested.",
+      "provenance": "User-provided manual playback result; existing upstream stream",
+      "discovery": "IPTV-org Czechia",
+      "exclude_from_playlist": false
+    },
+    {
+      "channel": "HBO (Czech Republic)",
+      "stream_url": "http://88.212.15.50/live/test_hbo_hd_hevc/playlist.m3u8",
+      "tvg_id": "HBO.cz@SD",
+      "playlist_country_code": "CZ",
+      "output_country_code": "CZ",
+      "expected_language_codes": [
+        "ces"
+      ],
+      "vlc": "works",
+      "vlc_note": "Owner PC/VLC test 2026-12-21: working.",
+      "samsung": "not_tested",
+      "tested_on": "2026-12-21",
+      "reason": "PC confirmed working; owner requests main playlist trial for TV compatibility.",
+      "notes": "Owner PC/VLC test 2026-12-21: playback working (screenshot and explicit result for this exact test-playlist entry). Samsung TV and spoken-language identity not newly tested.",
+      "provenance": "User-provided manual playback result; existing upstream stream",
+      "discovery": "IPTV-org Czechia",
+      "exclude_from_playlist": false
+    },
+    {
+      "channel": "HGTV (Czech Republic)",
+      "stream_url": "http://88.212.15.50/live/test_hgtv_hevc_25p/playlist.m3u8",
+      "tvg_id": "HGTV.cz@SD",
+      "playlist_country_code": "CZ",
+      "output_country_code": "CZ",
+      "expected_language_codes": [
+        "ces"
+      ],
+      "vlc": "works",
+      "vlc_note": "Owner PC/VLC test 2026-12-21: working.",
+      "samsung": "not_tested",
+      "tested_on": "2026-12-21",
+      "reason": "PC confirmed working; owner requests main playlist trial for TV compatibility.",
+      "notes": "Owner PC/VLC test 2026-12-21: playback working (screenshot and explicit result for this exact test-playlist entry). Samsung TV and spoken-language identity not newly tested.",
+      "provenance": "User-provided manual playback result; existing upstream stream",
+      "discovery": "IPTV-org Czechia",
+      "exclude_from_playlist": false
+    },
+    {
+      "channel": "Investigation Discovery (Czech Republic)",
+      "stream_url": "http://88.212.15.50/live/test_id_hevc_atktv/playlist.m3u8",
+      "tvg_id": "InvestigationDiscovery.cz@SD",
+      "playlist_country_code": "CZ",
+      "output_country_code": "CZ",
+      "expected_language_codes": [
+        "ces"
+      ],
+      "vlc": "works",
+      "vlc_note": "Owner PC/VLC test 2026-12-21: working.",
+      "samsung": "not_tested",
+      "tested_on": "2026-12-21",
+      "reason": "PC confirmed working; owner requests main playlist trial for TV compatibility.",
+      "notes": "Owner PC/VLC test 2026-12-21: playback working (screenshot and explicit result for this exact test-playlist entry). Samsung TV and spoken-language identity not newly tested.",
+      "provenance": "User-provided manual playback result; existing upstream stream",
+      "discovery": "IPTV-org Czechia",
+      "exclude_from_playlist": false
+    },
+    {
+      "channel": "KVIFF TV",
+      "stream_url": "http://antik.streaming.tivio.studio/channels/HC7JIqyyvQMl0mnqbbnI/index.m3u8",
+      "tvg_id": "KVIFFTV.cz@SD",
+      "playlist_country_code": "CZ",
+      "output_country_code": "CZ",
+      "expected_language_codes": [
+        "ces"
+      ],
+      "vlc": "works",
+      "vlc_note": "Owner PC/VLC test 2026-12-21: working.",
+      "samsung": "not_tested",
+      "tested_on": "2026-12-21",
+      "reason": "PC confirmed working; owner requests main playlist trial for TV compatibility.",
+      "notes": "Owner PC/VLC test 2026-12-21: playback working (screenshot and explicit result for this exact test-playlist entry). Samsung TV and spoken-language identity not newly tested.",
+      "provenance": "User-provided manual playback result; existing upstream stream",
+      "discovery": "IPTV-org Czechia",
+      "exclude_from_playlist": false
+    },
+    {
+      "channel": "Nick Jr. (Czech Republic)",
+      "stream_url": "http://88.212.15.50/live/test_nick_jr/playlist.m3u8",
+      "tvg_id": "NickJr.cz@SD",
+      "playlist_country_code": "CZ",
+      "output_country_code": "CZ",
+      "expected_language_codes": [
+        "ces"
+      ],
+      "vlc": "works",
+      "vlc_note": "Owner PC/VLC test 2026-12-21: working.",
+      "samsung": "not_tested",
+      "tested_on": "2026-12-21",
+      "reason": "PC confirmed working; owner requests main playlist trial for TV compatibility.",
+      "notes": "Owner PC/VLC test 2026-12-21: playback working (screenshot and explicit result for this exact test-playlist entry). Samsung TV and spoken-language identity not newly tested.",
+      "provenance": "User-provided manual playback result; existing upstream stream",
+      "discovery": "IPTV-org Czechia",
+      "exclude_from_playlist": false
+    },
+    {
+      "channel": "Sport1 (Czech Republic) HD",
+      "stream_url": "http://88.212.7.14/live/sport1_cz_avc_25p/playlist.m3u8",
+      "tvg_id": "Sport1.cz@HD",
+      "playlist_country_code": "CZ",
+      "output_country_code": "CZ",
+      "expected_language_codes": [
+        "ces"
+      ],
+      "vlc": "works",
+      "vlc_note": "Owner PC/VLC test 2026-12-21: working.",
+      "samsung": "not_tested",
+      "tested_on": "2026-12-21",
+      "reason": "PC confirmed working; owner requests main playlist trial for TV compatibility.",
+      "notes": "Owner PC/VLC test 2026-12-21: playback working (screenshot and explicit result for this exact test-playlist entry). Samsung TV and spoken-language identity not newly tested.",
+      "provenance": "User-provided manual playback result; existing upstream stream",
+      "discovery": "IPTV-org Czechia",
+      "exclude_from_playlist": false
+    },
+    {
+      "channel": "Sport2 HD",
+      "stream_url": "http://88.212.7.14/live/sport2_cz_avc_25p/playlist.m3u8",
+      "tvg_id": "Sport2.cz@HD",
+      "playlist_country_code": "CZ",
+      "output_country_code": "CZ",
+      "expected_language_codes": [
+        "ces"
+      ],
+      "vlc": "works",
+      "vlc_note": "Owner PC/VLC test 2026-12-21: working.",
+      "samsung": "not_tested",
+      "tested_on": "2026-12-21",
+      "reason": "PC confirmed working; owner requests main playlist trial for TV compatibility.",
+      "notes": "Owner PC/VLC test 2026-12-21: playback working (screenshot and explicit result for this exact test-playlist entry). Samsung TV and spoken-language identity not newly tested.",
+      "provenance": "User-provided manual playback result; existing upstream stream",
+      "discovery": "IPTV-org Czechia",
+      "exclude_from_playlist": false
+    },
+    {
+      "channel": "TLC (Czech Republic)",
+      "stream_url": "http://88.212.15.50/live/test_tlc_1200_atk/playlist.m3u8",
+      "tvg_id": "TLC.cz@SD",
+      "playlist_country_code": "CZ",
+      "output_country_code": "CZ",
+      "expected_language_codes": [
+        "ces"
+      ],
+      "vlc": "works",
+      "vlc_note": "Owner PC/VLC test 2026-12-21: working.",
+      "samsung": "not_tested",
+      "tested_on": "2026-12-21",
+      "reason": "PC confirmed working; owner requests main playlist trial for TV compatibility.",
+      "notes": "Owner PC/VLC test 2026-12-21: playback working (screenshot and explicit result for this exact test-playlist entry). Samsung TV and spoken-language identity not newly tested.",
+      "provenance": "User-provided manual playback result; existing upstream stream",
+      "discovery": "IPTV-org Czechia",
+      "exclude_from_playlist": false
+    },
+    {
+      "channel": "Travel Channel (Czech Republic)",
+      "stream_url": "http://88.212.15.50/live/test_travel_channel_hd_hevc/playlist.m3u8",
+      "tvg_id": "TravelChannel.cz@SD",
+      "playlist_country_code": "CZ",
+      "output_country_code": "CZ",
+      "expected_language_codes": [
+        "ces"
+      ],
+      "vlc": "works",
+      "vlc_note": "Owner PC/VLC test 2026-12-21: working.",
+      "samsung": "not_tested",
+      "tested_on": "2026-12-21",
+      "reason": "PC confirmed working; owner requests main playlist trial for TV compatibility.",
+      "notes": "Owner PC/VLC test 2026-12-21: playback working (screenshot and explicit result for this exact test-playlist entry). Samsung TV and spoken-language identity not newly tested.",
+      "provenance": "User-provided manual playback result; existing upstream stream",
+      "discovery": "IPTV-org Czechia",
+      "exclude_from_playlist": false
+    },
+    {
+      "channel": "Warner TV (Czech Republic)",
+      "stream_url": "http://88.212.15.50/live/warner_tv/index.m3u8",
+      "tvg_id": "WarnerTV.cz@SD",
+      "playlist_country_code": "CZ",
+      "output_country_code": "CZ",
+      "expected_language_codes": [
+        "ces"
+      ],
+      "vlc": "works",
+      "vlc_note": "Owner PC/VLC test 2026-12-21: working.",
+      "samsung": "not_tested",
+      "tested_on": "2026-12-21",
+      "reason": "PC confirmed working; owner requests main playlist trial for TV compatibility.",
+      "notes": "Owner PC/VLC test 2026-12-21: playback working (screenshot and explicit result for this exact test-playlist entry). Samsung TV and spoken-language identity not newly tested.",
+      "provenance": "User-provided manual playback result; existing upstream stream",
+      "discovery": "IPTV-org Czechia",
       "exclude_from_playlist": false
     }
   ]

@@ -257,6 +257,160 @@
           "tvg_id": "TVPaprika.cz@SD",
           "playlist_country_code": "SK",
           "label": "TV Paprika (Czech Republic)"
+        },
+        {
+          "channel": "Animal Planet (Czech Republic)",
+          "stream_url": "http://88.212.15.50/live/test_animal_planet_hd_hevc/playlist.m3u8",
+          "tvg_id": "AnimalPlanet.cz@SD",
+          "playlist_country_code": "CZ",
+          "label": "Animal Planet (Czech Republic)"
+        },
+        {
+          "channel": "Ballcasterz",
+          "stream_url": "http://antik.streaming.tivio.studio/channels/yXDwkH0CbFfkhU7ZnHlT/index.m3u8",
+          "tvg_id": "Ballcasterz.cz@SD",
+          "playlist_country_code": "CZ",
+          "label": "Ballcasterz"
+        },
+        {
+          "channel": "Cartoon Network CEE Czech Republic",
+          "stream_url": "http://88.212.7.14/live/test_cartoon_network_tizen/playlist.m3u8",
+          "tvg_id": "CartoonNetworkCEE.uk@CzechRepublic",
+          "playlist_country_code": "CZ",
+          "label": "Cartoon Network CEE Czech Republic"
+        },
+        {
+          "channel": "Cartoonito CEE Czechia",
+          "stream_url": "http://88.212.7.14/live/test_boomerang_tizen/playlist.m3u8",
+          "tvg_id": "CartoonitoCEE.uk@Czechia",
+          "playlist_country_code": "CZ",
+          "label": "Cartoonito CEE Czechia"
+        },
+        {
+          "channel": "Cinemax",
+          "stream_url": "http://88.212.15.50/live/test_cinemax_hd_hevc/playlist.m3u8",
+          "tvg_id": "Cinemax.cz@Czechia",
+          "playlist_country_code": "CZ",
+          "label": "Cinemax"
+        },
+        {
+          "channel": "Cinemax 2",
+          "stream_url": "http://88.212.15.50/live/test_cinemax2_hd_hevc/playlist.m3u8",
+          "tvg_id": "Cinemax2.cz@Czechia",
+          "playlist_country_code": "CZ",
+          "label": "Cinemax 2"
+        },
+        {
+          "channel": "Discovery Channel (Czech Republic)",
+          "stream_url": "http://88.212.15.50/live/test_discovery_hd_hevc/playlist.m3u8",
+          "tvg_id": "DiscoveryChannel.cz@SD",
+          "playlist_country_code": "CZ",
+          "label": "Discovery Channel (Czech Republic)"
+        },
+        {
+          "channel": "Disney Junior (Czech Republic)",
+          "stream_url": "http://88.212.15.50/live/test_disney_junior/playlist.m3u8",
+          "tvg_id": "DisneyJunior.cz@SD",
+          "playlist_country_code": "CZ",
+          "label": "Disney Junior (Czech Republic)"
+        },
+        {
+          "channel": "Eurosport 4K Czechia",
+          "stream_url": "http://88.212.15.50/live/esp_4k_atk/playlist.m3u8",
+          "tvg_id": "Eurosport4KCzechia.cz@UHD",
+          "playlist_country_code": "CZ",
+          "label": "Eurosport 4K Czechia"
+        },
+        {
+          "channel": "Food Network (Czech Republic)",
+          "stream_url": "http://88.212.15.50/live/test_food_network_atk_tv/playlist.m3u8",
+          "tvg_id": "FoodNetwork.cz@SD",
+          "playlist_country_code": "CZ",
+          "label": "Food Network (Czech Republic)"
+        },
+        {
+          "channel": "HBO 2 (Czech Republic)",
+          "stream_url": "http://88.212.15.50/live/test_hbo2_hd_hevc/playlist.m3u8",
+          "tvg_id": "HBO2.cz@SD",
+          "playlist_country_code": "CZ",
+          "label": "HBO 2 (Czech Republic)"
+        },
+        {
+          "channel": "HBO 3 (Czech Republic)",
+          "stream_url": "http://88.212.15.50/live/test_hbo3_hd_hevc/playlist.m3u8",
+          "tvg_id": "HBO3.cz@SD",
+          "playlist_country_code": "CZ",
+          "label": "HBO 3 (Czech Republic)"
+        },
+        {
+          "channel": "HBO (Czech Republic)",
+          "stream_url": "http://88.212.15.50/live/test_hbo_hd_hevc/playlist.m3u8",
+          "tvg_id": "HBO.cz@SD",
+          "playlist_country_code": "CZ",
+          "label": "HBO (Czech Republic)"
+        },
+        {
+          "channel": "HGTV (Czech Republic)",
+          "stream_url": "http://88.212.15.50/live/test_hgtv_hevc_25p/playlist.m3u8",
+          "tvg_id": "HGTV.cz@SD",
+          "playlist_country_code": "CZ",
+          "label": "HGTV (Czech Republic)"
+        },
+        {
+          "channel": "Investigation Discovery (Czech Republic)",
+          "stream_url": "http://88.212.15.50/live/test_id_hevc_atktv/playlist.m3u8",
+          "tvg_id": "InvestigationDiscovery.cz@SD",
+          "playlist_country_code": "CZ",
+          "label": "Investigation Discovery (Czech Republic)"
+        },
+        {
+          "channel": "KVIFF TV",
+          "stream_url": "http://antik.streaming.tivio.studio/channels/HC7JIqyyvQMl0mnqbbnI/index.m3u8",
+          "tvg_id": "KVIFFTV.cz@SD",
+          "playlist_country_code": "CZ",
+          "label": "KVIFF TV"
+        },
+        {
+          "channel": "Nick Jr. (Czech Republic)",
+          "stream_url": "http://88.212.15.50/live/test_nick_jr/playlist.m3u8",
+          "tvg_id": "NickJr.cz@SD",
+          "playlist_country_code": "CZ",
+          "label": "Nick Jr. (Czech Republic)"
+        },
+        {
+          "channel": "Sport1 (Czech Republic) HD",
+          "stream_url": "http://88.212.7.14/live/sport1_cz_avc_25p/playlist.m3u8",
+          "tvg_id": "Sport1.cz@HD",
+          "playlist_country_code": "CZ",
+          "label": "Sport1 (Czech Republic) HD"
+        },
+        {
+          "channel": "Sport2 HD",
+          "stream_url": "http://88.212.7.14/live/sport2_cz_avc_25p/playlist.m3u8",
+          "tvg_id": "Sport2.cz@HD",
+          "playlist_country_code": "CZ",
+          "label": "Sport2 HD"
+        },
+        {
+          "channel": "TLC (Czech Republic)",
+          "stream_url": "http://88.212.15.50/live/test_tlc_1200_atk/playlist.m3u8",
+          "tvg_id": "TLC.cz@SD",
+          "playlist_country_code": "CZ",
+          "label": "TLC (Czech Republic)"
+        },
+        {
+          "channel": "Travel Channel (Czech Republic)",
+          "stream_url": "http://88.212.15.50/live/test_travel_channel_hd_hevc/playlist.m3u8",
+          "tvg_id": "TravelChannel.cz@SD",
+          "playlist_country_code": "CZ",
+          "label": "Travel Channel (Czech Republic)"
+        },
+        {
+          "channel": "Warner TV (Czech Republic)",
+          "stream_url": "http://88.212.15.50/live/warner_tv/index.m3u8",
+          "tvg_id": "WarnerTV.cz@SD",
+          "playlist_country_code": "CZ",
+          "label": "Warner TV (Czech Republic)"
         }
       ]
     }
