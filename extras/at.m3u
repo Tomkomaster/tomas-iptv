@@ -123,3 +123,9 @@ https://live20.bozztv.com/akamaissh101/ssh101/stimmungsgarten/playlist.m3u8
 # Broadcaster: https://www.dorftv.at/page/20029
 #EXTINF:-1 tvg-id="DorfTV.at" tvg-name="DORF TV" group-title="General",DORF TV
 https://edge2.edge.cdn.dorftv.at/dorftv/live/llhls.m3u8
+
+# Public stream research 2026-12-21; owner playback trial, not verified.
+# Source: https://github.com/jnk22/kodinerds-iptv/blob/master/iptv/kodi/kodi_tv_main.m3u
+# Broadcaster: https://www.3sat.de/
+#EXTINF:-1 tvg-id="3sat.de@SD" tvg-name="3sat" country-code="AT" language-codes="deu" group-title="General",3sat
+https://zdf-hls-18.akamaized.net/hls/live/2016501/dach/veryhigh/master.m3u8

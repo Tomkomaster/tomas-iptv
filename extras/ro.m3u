@@ -75,3 +75,21 @@ https://play.streamkit.tv/content/channel/sperantatv/live/sperantatv.player.m3u8
 # Broadcaster: https://www.rapsodiatv.ro/live
 #EXTINF:-1 tvg-id="RapsodiaTV.ro@SD" tvg-name="Rapsodia TV" group-title="Music",Rapsodia TV
 http://92.86.248.141:8080/ram/playlist.m3u8
+
+# Public stream research 2026-12-21; owner playback trial, not verified.
+# Source: https://github.com/hmlendea/iptv-playlist/blob/master/ro.m3u
+# Broadcaster: https://moinestifm.ro/
+#EXTINF:-1 tvg-id="MoinestiTV.ro" tvg-name="Moinești TV" country-code="RO" language-codes="ron" group-title="General",Moinești TV
+https://flus.moinestifm.ro/ro.moinesti/index.m3u8
+
+# Public stream research 2026-12-21; owner playback trial, not verified.
+# Source: https://github.com/hmlendea/iptv-playlist/blob/master/ro.m3u
+# Broadcaster: https://www.tvsud.ro/tv-sud-live
+#EXTINF:-1 tvg-id="TVSUD.ro@SD" tvg-name="TV Sud" country-code="RO" language-codes="ron" group-title="General",TV Sud
+https://stream.leetweb.ro/WebRTCApp/streams/118334672595255049029831.m3u8
+
+# Public stream research 2026-12-21; owner playback trial, not verified.
+# Source: https://github.com/hmlendea/iptv-playlist/blob/master/ro.m3u
+# Broadcaster: https://www.sperantatv.ro/urmareste.live
+#EXTINF:-1 tvg-id="SperantaTV.ro@SD" tvg-name="Speranța TV" country-code="RO" language-codes="ron" group-title="Religious",Speranța TV
+https://cdn-ro-otp.b-cdn.net/hcorg_71rJgMo5bcg/s/jsl_2gNjpghXRLE/master.m3u8

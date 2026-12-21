@@ -328,3 +328,117 @@ https://pittsda654d7.airspace-cdn.cbsivideo.com/live/manifest.m3u8
 # Source: https://docplus.com/live-channels
 #EXTINF:-1 tvg-id="DocumentaryPlus.us@US" tvg-logo="https://i.imgur.com/x57klfS.png" tvg-name="Documentary+" country-code="US" group-title="Documentary",Documentary+
 https://ef79b15c8c7c46c7a9de9d33001dbd07.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-859-DOCUMENTARYPLUS-DOCUMENTARYPLUS/mt/documentaryplus/859/hls/master/playlist.m3u8
+
+# Public stream research 2026-12-21; owner playback trial, not verified.
+# Source: https://github.com/jnk22/kodinerds-iptv/blob/master/iptv/kodi/kodi_tv_main.m3u
+# Broadcaster: https://www.daserste.de/
+#EXTINF:-1 tvg-id="DasErste.de" tvg-name="Das Erste HD" country-code="DE" language-codes="deu" group-title="General",Das Erste HD
+https://daserste-live.ard-mcdn.de/daserste/live/hls/de/master.m3u8
+
+# Public stream research 2026-12-21; owner playback trial, not verified.
+# Source: https://github.com/jnk22/kodinerds-iptv/blob/master/iptv/kodi/kodi_tv_main.m3u
+# Broadcaster: https://www.zdf.de/
+#EXTINF:-1 tvg-id="ZDF.de" tvg-name="ZDF HD" country-code="DE" language-codes="deu" group-title="General",ZDF HD
+https://zdf-hls-15.akamaized.net/hls/live/2016498/de/veryhigh/master.m3u8
+
+# Public stream research 2026-12-21; owner playback trial, not verified.
+# Source: https://github.com/jnk22/kodinerds-iptv/blob/master/iptv/kodi/kodi_tv_main.m3u
+# Broadcaster: https://www.br.de/fernsehen/ard-alpha/
+#EXTINF:-1 tvg-id="ARDalpha.de" tvg-name="ARD-alpha" country-code="DE" language-codes="deu" group-title="Education",ARD-alpha
+https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8
+
+# Public stream research 2026-12-21; owner playback trial, not verified.
+# Source: https://github.com/jnk22/kodinerds-iptv/blob/master/iptv/kodi/kodi_tv_main.m3u
+# Broadcaster: https://www.ardmediathek.de/one/
+#EXTINF:-1 tvg-id="One.de" tvg-name="one HD" country-code="DE" language-codes="deu" group-title="Entertainment",one HD
+https://mcdn-one.ard.de/ardone/hls/master.m3u8
+
+# Public stream research 2026-12-21; owner playback trial, not verified.
+# Source: https://github.com/jnk22/kodinerds-iptv/blob/master/iptv/kodi/kodi_tv_main.m3u
+# Broadcaster: https://www.zdf.de/sender/zdfneo
+#EXTINF:-1 tvg-id="ZDFneo.de" tvg-name="ZDFneo HD" country-code="DE" language-codes="deu" group-title="Entertainment",ZDFneo HD
+https://zdf-hls-16.akamaized.net/hls/live/2016499/de/veryhigh/master.m3u8
+
+# Public stream research 2026-12-21; owner playback trial, not verified.
+# Source: https://github.com/jnk22/kodinerds-iptv/blob/master/iptv/kodi/kodi_tv_main.m3u
+# Broadcaster: https://www.zdfinfo.de/
+#EXTINF:-1 tvg-id="ZDFinfo.de" tvg-name="ZDFinfo HD" country-code="DE" language-codes="deu" group-title="Documentary",ZDFinfo HD
+https://zdf-hls-17.akamaized.net/hls/live/2016500/de/veryhigh/master.m3u8
+
+# Public stream research 2026-12-21; owner playback trial, not verified.
+# Source: https://github.com/jnk22/kodinerds-iptv/blob/master/iptv/kodi/kodi_tv_main.m3u
+# Broadcaster: https://www.phoenix.de/
+#EXTINF:-1 tvg-id="phoenix.de" tvg-name="phoenix" country-code="DE" language-codes="deu" group-title="News",phoenix
+https://zdf-hls-19.akamaized.net/hls/live/2016502/de/veryhigh/master.m3u8
+
+# Public stream research 2026-12-21; owner playback trial, not verified.
+# Source: https://github.com/jnk22/kodinerds-iptv/blob/master/iptv/kodi/kodi_tv_regional.m3u
+# Broadcaster: https://www1.wdr.de/fernsehen/
+#EXTINF:-1 tvg-id="WDRFernsehen.de" tvg-name="WDR HD" country-code="DE" language-codes="deu" group-title="General",WDR HD
+https://wdr-live.ard-mcdn.de/wdr/live/hls/de/master.m3u8
+
+# Public stream research 2026-12-21; owner playback trial, not verified.
+# Source: https://github.com/jnk22/kodinerds-iptv/blob/master/iptv/kodi/kodi_tv_regional.m3u
+# Broadcaster: https://www.swrfernsehen.de/
+#EXTINF:-1 tvg-id="SWRFernsehenBadenWurttemberg.de" tvg-name="SWR Baden-Württemberg HD" country-code="DE" language-codes="deu" group-title="General",SWR Baden-Württemberg HD
+https://swrbwd-hls.akamaized.net/hls/live/2018672/swrbwd/master.m3u8
+
+# Public stream research 2026-12-21; owner playback trial, not verified.
+# Source: https://github.com/jnk22/kodinerds-iptv/blob/master/iptv/kodi/kodi_tv_regional.m3u
+# Broadcaster: https://www.ndr.de/fernsehen/
+#EXTINF:-1 tvg-id="NDRFernsehen.de" tvg-name="NDR Niedersachsen HD" country-code="DE" language-codes="deu" group-title="General",NDR Niedersachsen HD
+https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_nds/master.m3u8
+
+# Public stream research 2026-12-21; owner playback trial, not verified.
+# Source: https://github.com/jnk22/kodinerds-iptv/blob/master/iptv/kodi/kodi_tv_regional.m3u
+# Broadcaster: https://www.br.de/br-fernsehen/index.html
+#EXTINF:-1 tvg-id="BRFernsehen.de" tvg-name="BR Fernsehen Süd HD" country-code="DE" language-codes="deu" group-title="General",BR Fernsehen Süd HD
+https://mcdn.br.de/br/fs/bfs_sued/hls/de/master.m3u8
+
+# Public stream research 2026-12-21; owner playback trial, not verified.
+# Source: https://github.com/jnk22/kodinerds-iptv/blob/master/iptv/kodi/kodi_tv_regional.m3u
+# Broadcaster: https://www.mdr.de/tv/
+#EXTINF:-1 tvg-id="MDRFernsehen.de" tvg-name="MDR Sachsen HD" country-code="DE" language-codes="deu" group-title="General",MDR Sachsen HD
+https://mdrtvsnhls.akamaized.net/hls/live/2016928/mdrtvsn/master.m3u8
+
+# Public stream research 2026-12-21; owner playback trial, not verified.
+# Source: https://github.com/jnk22/kodinerds-iptv/blob/master/iptv/kodi/kodi_tv_regional.m3u
+# Broadcaster: https://www.hr-fernsehen.de/
+#EXTINF:-1 tvg-id="hrfernsehen.de" tvg-name="hr-fernsehen" country-code="DE" language-codes="deu" group-title="General",hr-fernsehen
+https://hrhlsde.akamaized.net/hls/live/2024526/hrhlsde/master.m3u8
+
+# Public stream research 2026-12-21; owner playback trial, not verified.
+# Source: https://github.com/jnk22/kodinerds-iptv/blob/master/iptv/kodi/kodi_tv_regional.m3u
+# Broadcaster: https://www.rbb-online.de/fernsehen/
+#EXTINF:-1 tvg-id="rbbFernsehen.de" tvg-name="rbb Berlin HD" country-code="DE" language-codes="deu" group-title="General",rbb Berlin HD
+https://rbb-hls-berlin.akamaized.net/hls/live/2017824/rbb_berlin/master.m3u8
+
+# Public stream research 2026-12-21; owner playback trial, not verified.
+# Source: https://github.com/jnk22/kodinerds-iptv/blob/master/iptv/kodi/kodi_tv_main.m3u
+# Broadcaster: https://www.weltderwunder.de/
+#EXTINF:-1 tvg-id="WeltderWunderTV.de" tvg-name="Welt der Wunder" country-code="DE" language-codes="deu" group-title="Documentary",Welt der Wunder
+https://wdw.iptv-playoutcenter.de/wdw/wdw1/playlist.m3u8
+
+# Public stream research 2026-12-21; owner playback trial, not verified.
+# Source: https://github.com/jnk22/kodinerds-iptv/blob/master/iptv/kodi/kodi_tv_main.m3u
+# Broadcaster: https://www.anixehd.tv/
+#EXTINF:-1 tvg-id="AnixeHDSerie.de" tvg-name="ANIXE HD" country-code="DE" language-codes="deu" group-title="Entertainment",ANIXE HD
+https://ma.anixa.tv/clips/stream/anixehd/index.m3u8
+
+# Public stream research 2026-12-21; owner playback trial, not verified.
+# Source: https://github.com/jnk22/kodinerds-iptv/blob/master/iptv/kodi/kodi_tv_main.m3u
+# Broadcaster: https://morethansports.tv/
+#EXTINF:-1 tvg-id="MoreThanSportsTV.de" tvg-name="More than Sports TV" country-code="DE" language-codes="deu" group-title="Sports",More than Sports TV
+https://mts1.iptv-playoutcenter.de/mts/mts-web/playlist.m3u8
+
+# Public stream research 2026-12-21; owner playback trial, not verified.
+# Source: https://github.com/jnk22/kodinerds-iptv/blob/master/iptv/kodi/kodi_tv_main.m3u
+# Broadcaster: https://www.bibeltv.de/
+#EXTINF:-1 tvg-id="BibelTV.de" tvg-name="Bibel TV" country-code="DE" language-codes="deu" group-title="Religious",Bibel TV
+https://bibeltv01.iptv-playoutcenter.de/bibeltv01/bibeltv01.stream_all/playlist.m3u8
+
+# Public stream research 2026-12-21; owner playback trial, not verified.
+# Source: https://www.dokusat.de/
+# Broadcaster: https://www.dokusat.de/
+#EXTINF:-1 tvg-id="Dokusat.de" tvg-name="Dokusat" country-code="DE" language-codes="deu" group-title="Documentary",Dokusat
+https://dokusat.iptv-playoutcenter.de/dokusat/dokusat1/playlist.m3u8

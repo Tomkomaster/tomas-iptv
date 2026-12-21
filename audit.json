@@ -25093,6 +25093,374 @@
       "tested_on": "2026-12-20",
       "vlc_note": "Owner reported working playback on PC on 2026-12-20.",
       "samsung_note": "Owner reported working playback on TV on 2026-12-20."
+    },
+    {
+      "channel": "Das Erste HD",
+      "stream_url": "https://daserste-live.ard-mcdn.de/daserste/live/hls/de/master.m3u8",
+      "tvg_id": "DasErste.de",
+      "playlist_country_code": "DE",
+      "output_country_code": "DE",
+      "expected_language_codes": [
+        "deu"
+      ],
+      "vlc": "not_tested",
+      "samsung": "not_tested",
+      "exclude_from_playlist": false,
+      "notes": "Temporary owner-requested PC and TV test batch 2026-12-21. Public live-stream lead; actual endpoint identity, playback, regional availability and schedule coverage not verified.",
+      "provenance": "Public broadcaster website: https://www.daserste.de/",
+      "discovery": "https://github.com/jnk22/kodinerds-iptv/blob/master/iptv/kodi/kodi_tv_main.m3u"
+    },
+    {
+      "channel": "ZDF HD",
+      "stream_url": "https://zdf-hls-15.akamaized.net/hls/live/2016498/de/veryhigh/master.m3u8",
+      "tvg_id": "ZDF.de",
+      "playlist_country_code": "DE",
+      "output_country_code": "DE",
+      "expected_language_codes": [
+        "deu"
+      ],
+      "vlc": "not_tested",
+      "samsung": "not_tested",
+      "exclude_from_playlist": false,
+      "notes": "Temporary owner-requested PC and TV test batch 2026-12-21. Public live-stream lead; actual endpoint identity, playback, regional availability and schedule coverage not verified.",
+      "provenance": "Public broadcaster website: https://www.zdf.de/",
+      "discovery": "https://github.com/jnk22/kodinerds-iptv/blob/master/iptv/kodi/kodi_tv_main.m3u"
+    },
+    {
+      "channel": "ARD-alpha",
+      "stream_url": "https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8",
+      "tvg_id": "ARDalpha.de",
+      "playlist_country_code": "DE",
+      "output_country_code": "DE",
+      "expected_language_codes": [
+        "deu"
+      ],
+      "vlc": "not_tested",
+      "samsung": "not_tested",
+      "exclude_from_playlist": false,
+      "notes": "Temporary owner-requested PC and TV test batch 2026-12-21. Public live-stream lead; actual endpoint identity, playback, regional availability and schedule coverage not verified.",
+      "provenance": "Public broadcaster website: https://www.br.de/fernsehen/ard-alpha/",
+      "discovery": "https://github.com/jnk22/kodinerds-iptv/blob/master/iptv/kodi/kodi_tv_main.m3u"
+    },
+    {
+      "channel": "one HD",
+      "stream_url": "https://mcdn-one.ard.de/ardone/hls/master.m3u8",
+      "tvg_id": "One.de",
+      "playlist_country_code": "DE",
+      "output_country_code": "DE",
+      "expected_language_codes": [
+        "deu"
+      ],
+      "vlc": "not_tested",
+      "samsung": "not_tested",
+      "exclude_from_playlist": false,
+      "notes": "Temporary owner-requested PC and TV test batch 2026-12-21. Public live-stream lead; actual endpoint identity, playback, regional availability and schedule coverage not verified.",
+      "provenance": "Public broadcaster website: https://www.ardmediathek.de/one/",
+      "discovery": "https://github.com/jnk22/kodinerds-iptv/blob/master/iptv/kodi/kodi_tv_main.m3u"
+    },
+    {
+      "channel": "ZDFneo HD",
+      "stream_url": "https://zdf-hls-16.akamaized.net/hls/live/2016499/de/veryhigh/master.m3u8",
+      "tvg_id": "ZDFneo.de",
+      "playlist_country_code": "DE",
+      "output_country_code": "DE",
+      "expected_language_codes": [
+        "deu"
+      ],
+      "vlc": "not_tested",
+      "samsung": "not_tested",
+      "exclude_from_playlist": false,
+      "notes": "Temporary owner-requested PC and TV test batch 2026-12-21. Public live-stream lead; actual endpoint identity, playback, regional availability and schedule coverage not verified.",
+      "provenance": "Public broadcaster website: https://www.zdf.de/sender/zdfneo",
+      "discovery": "https://github.com/jnk22/kodinerds-iptv/blob/master/iptv/kodi/kodi_tv_main.m3u"
+    },
+    {
+      "channel": "ZDFinfo HD",
+      "stream_url": "https://zdf-hls-17.akamaized.net/hls/live/2016500/de/veryhigh/master.m3u8",
+      "tvg_id": "ZDFinfo.de",
+      "playlist_country_code": "DE",
+      "output_country_code": "DE",
+      "expected_language_codes": [
+        "deu"
+      ],
+      "vlc": "not_tested",
+      "samsung": "not_tested",
+      "exclude_from_playlist": false,
+      "notes": "Temporary owner-requested PC and TV test batch 2026-12-21. Public live-stream lead; actual endpoint identity, playback, regional availability and schedule coverage not verified.",
+      "provenance": "Public broadcaster website: https://www.zdfinfo.de/",
+      "discovery": "https://github.com/jnk22/kodinerds-iptv/blob/master/iptv/kodi/kodi_tv_main.m3u"
+    },
+    {
+      "channel": "phoenix",
+      "stream_url": "https://zdf-hls-19.akamaized.net/hls/live/2016502/de/veryhigh/master.m3u8",
+      "tvg_id": "phoenix.de",
+      "playlist_country_code": "DE",
+      "output_country_code": "DE",
+      "expected_language_codes": [
+        "deu"
+      ],
+      "vlc": "not_tested",
+      "samsung": "not_tested",
+      "exclude_from_playlist": false,
+      "notes": "Temporary owner-requested PC and TV test batch 2026-12-21. Public live-stream lead; actual endpoint identity, playback, regional availability and schedule coverage not verified.",
+      "provenance": "Public broadcaster website: https://www.phoenix.de/",
+      "discovery": "https://github.com/jnk22/kodinerds-iptv/blob/master/iptv/kodi/kodi_tv_main.m3u"
+    },
+    {
+      "channel": "WDR HD",
+      "stream_url": "https://wdr-live.ard-mcdn.de/wdr/live/hls/de/master.m3u8",
+      "tvg_id": "WDRFernsehen.de",
+      "playlist_country_code": "DE",
+      "output_country_code": "DE",
+      "expected_language_codes": [
+        "deu"
+      ],
+      "vlc": "not_tested",
+      "samsung": "not_tested",
+      "exclude_from_playlist": false,
+      "notes": "Temporary owner-requested PC and TV test batch 2026-12-21. Public live-stream lead; actual endpoint identity, playback, regional availability and schedule coverage not verified.",
+      "provenance": "Public broadcaster website: https://www1.wdr.de/fernsehen/",
+      "discovery": "https://github.com/jnk22/kodinerds-iptv/blob/master/iptv/kodi/kodi_tv_regional.m3u"
+    },
+    {
+      "channel": "SWR Baden-Württemberg HD",
+      "stream_url": "https://swrbwd-hls.akamaized.net/hls/live/2018672/swrbwd/master.m3u8",
+      "tvg_id": "SWRFernsehenBadenWurttemberg.de",
+      "playlist_country_code": "DE",
+      "output_country_code": "DE",
+      "expected_language_codes": [
+        "deu"
+      ],
+      "vlc": "not_tested",
+      "samsung": "not_tested",
+      "exclude_from_playlist": false,
+      "notes": "Temporary owner-requested PC and TV test batch 2026-12-21. Public live-stream lead; actual endpoint identity, playback, regional availability and schedule coverage not verified.",
+      "provenance": "Public broadcaster website: https://www.swrfernsehen.de/",
+      "discovery": "https://github.com/jnk22/kodinerds-iptv/blob/master/iptv/kodi/kodi_tv_regional.m3u"
+    },
+    {
+      "channel": "NDR Niedersachsen HD",
+      "stream_url": "https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_nds/master.m3u8",
+      "tvg_id": "NDRFernsehen.de",
+      "playlist_country_code": "DE",
+      "output_country_code": "DE",
+      "expected_language_codes": [
+        "deu"
+      ],
+      "vlc": "not_tested",
+      "samsung": "not_tested",
+      "exclude_from_playlist": false,
+      "notes": "Temporary owner-requested PC and TV test batch 2026-12-21. Public live-stream lead; actual endpoint identity, playback, regional availability and schedule coverage not verified.",
+      "provenance": "Public broadcaster website: https://www.ndr.de/fernsehen/",
+      "discovery": "https://github.com/jnk22/kodinerds-iptv/blob/master/iptv/kodi/kodi_tv_regional.m3u"
+    },
+    {
+      "channel": "BR Fernsehen Süd HD",
+      "stream_url": "https://mcdn.br.de/br/fs/bfs_sued/hls/de/master.m3u8",
+      "tvg_id": "BRFernsehen.de",
+      "playlist_country_code": "DE",
+      "output_country_code": "DE",
+      "expected_language_codes": [
+        "deu"
+      ],
+      "vlc": "not_tested",
+      "samsung": "not_tested",
+      "exclude_from_playlist": false,
+      "notes": "Temporary owner-requested PC and TV test batch 2026-12-21. Public live-stream lead; actual endpoint identity, playback, regional availability and schedule coverage not verified.",
+      "provenance": "Public broadcaster website: https://www.br.de/br-fernsehen/index.html",
+      "discovery": "https://github.com/jnk22/kodinerds-iptv/blob/master/iptv/kodi/kodi_tv_regional.m3u"
+    },
+    {
+      "channel": "MDR Sachsen HD",
+      "stream_url": "https://mdrtvsnhls.akamaized.net/hls/live/2016928/mdrtvsn/master.m3u8",
+      "tvg_id": "MDRFernsehen.de",
+      "playlist_country_code": "DE",
+      "output_country_code": "DE",
+      "expected_language_codes": [
+        "deu"
+      ],
+      "vlc": "not_tested",
+      "samsung": "not_tested",
+      "exclude_from_playlist": false,
+      "notes": "Temporary owner-requested PC and TV test batch 2026-12-21. Public live-stream lead; actual endpoint identity, playback, regional availability and schedule coverage not verified.",
+      "provenance": "Public broadcaster website: https://www.mdr.de/tv/",
+      "discovery": "https://github.com/jnk22/kodinerds-iptv/blob/master/iptv/kodi/kodi_tv_regional.m3u"
+    },
+    {
+      "channel": "hr-fernsehen",
+      "stream_url": "https://hrhlsde.akamaized.net/hls/live/2024526/hrhlsde/master.m3u8",
+      "tvg_id": "hrfernsehen.de",
+      "playlist_country_code": "DE",
+      "output_country_code": "DE",
+      "expected_language_codes": [
+        "deu"
+      ],
+      "vlc": "not_tested",
+      "samsung": "not_tested",
+      "exclude_from_playlist": false,
+      "notes": "Temporary owner-requested PC and TV test batch 2026-12-21. Public live-stream lead; actual endpoint identity, playback, regional availability and schedule coverage not verified.",
+      "provenance": "Public broadcaster website: https://www.hr-fernsehen.de/",
+      "discovery": "https://github.com/jnk22/kodinerds-iptv/blob/master/iptv/kodi/kodi_tv_regional.m3u"
+    },
+    {
+      "channel": "rbb Berlin HD",
+      "stream_url": "https://rbb-hls-berlin.akamaized.net/hls/live/2017824/rbb_berlin/master.m3u8",
+      "tvg_id": "rbbFernsehen.de",
+      "playlist_country_code": "DE",
+      "output_country_code": "DE",
+      "expected_language_codes": [
+        "deu"
+      ],
+      "vlc": "not_tested",
+      "samsung": "not_tested",
+      "exclude_from_playlist": false,
+      "notes": "Temporary owner-requested PC and TV test batch 2026-12-21. Public live-stream lead; actual endpoint identity, playback, regional availability and schedule coverage not verified.",
+      "provenance": "Public broadcaster website: https://www.rbb-online.de/fernsehen/",
+      "discovery": "https://github.com/jnk22/kodinerds-iptv/blob/master/iptv/kodi/kodi_tv_regional.m3u"
+    },
+    {
+      "channel": "Welt der Wunder",
+      "stream_url": "https://wdw.iptv-playoutcenter.de/wdw/wdw1/playlist.m3u8",
+      "tvg_id": "WeltderWunderTV.de",
+      "playlist_country_code": "DE",
+      "output_country_code": "DE",
+      "expected_language_codes": [
+        "deu"
+      ],
+      "vlc": "not_tested",
+      "samsung": "not_tested",
+      "exclude_from_playlist": false,
+      "notes": "Temporary owner-requested PC and TV test batch 2026-12-21. Public live-stream lead; actual endpoint identity, playback, regional availability and schedule coverage not verified.",
+      "provenance": "Public broadcaster website: https://www.weltderwunder.de/",
+      "discovery": "https://github.com/jnk22/kodinerds-iptv/blob/master/iptv/kodi/kodi_tv_main.m3u"
+    },
+    {
+      "channel": "ANIXE HD",
+      "stream_url": "https://ma.anixa.tv/clips/stream/anixehd/index.m3u8",
+      "tvg_id": "AnixeHDSerie.de",
+      "playlist_country_code": "DE",
+      "output_country_code": "DE",
+      "expected_language_codes": [
+        "deu"
+      ],
+      "vlc": "not_tested",
+      "samsung": "not_tested",
+      "exclude_from_playlist": false,
+      "notes": "Temporary owner-requested PC and TV test batch 2026-12-21. Public live-stream lead; actual endpoint identity, playback, regional availability and schedule coverage not verified.",
+      "provenance": "Public broadcaster website: https://www.anixehd.tv/",
+      "discovery": "https://github.com/jnk22/kodinerds-iptv/blob/master/iptv/kodi/kodi_tv_main.m3u"
+    },
+    {
+      "channel": "More than Sports TV",
+      "stream_url": "https://mts1.iptv-playoutcenter.de/mts/mts-web/playlist.m3u8",
+      "tvg_id": "MoreThanSportsTV.de",
+      "playlist_country_code": "DE",
+      "output_country_code": "DE",
+      "expected_language_codes": [
+        "deu"
+      ],
+      "vlc": "not_tested",
+      "samsung": "not_tested",
+      "exclude_from_playlist": false,
+      "notes": "Temporary owner-requested PC and TV test batch 2026-12-21. Public live-stream lead; actual endpoint identity, playback, regional availability and schedule coverage not verified.",
+      "provenance": "Public broadcaster website: https://morethansports.tv/",
+      "discovery": "https://github.com/jnk22/kodinerds-iptv/blob/master/iptv/kodi/kodi_tv_main.m3u"
+    },
+    {
+      "channel": "Bibel TV",
+      "stream_url": "https://bibeltv01.iptv-playoutcenter.de/bibeltv01/bibeltv01.stream_all/playlist.m3u8",
+      "tvg_id": "BibelTV.de",
+      "playlist_country_code": "DE",
+      "output_country_code": "DE",
+      "expected_language_codes": [
+        "deu"
+      ],
+      "vlc": "not_tested",
+      "samsung": "not_tested",
+      "exclude_from_playlist": false,
+      "notes": "Temporary owner-requested PC and TV test batch 2026-12-21. Public live-stream lead; actual endpoint identity, playback, regional availability and schedule coverage not verified.",
+      "provenance": "Public broadcaster website: https://www.bibeltv.de/",
+      "discovery": "https://github.com/jnk22/kodinerds-iptv/blob/master/iptv/kodi/kodi_tv_main.m3u"
+    },
+    {
+      "channel": "Dokusat",
+      "stream_url": "https://dokusat.iptv-playoutcenter.de/dokusat/dokusat1/playlist.m3u8",
+      "tvg_id": "Dokusat.de",
+      "playlist_country_code": "DE",
+      "output_country_code": "DE",
+      "expected_language_codes": [
+        "deu"
+      ],
+      "vlc": "not_tested",
+      "samsung": "not_tested",
+      "exclude_from_playlist": false,
+      "notes": "Temporary owner-requested PC and TV test batch 2026-12-21. Public live-stream lead; actual endpoint identity, playback, regional availability and schedule coverage not verified.",
+      "provenance": "Public broadcaster website: https://www.dokusat.de/",
+      "discovery": "https://www.dokusat.de/"
+    },
+    {
+      "channel": "Moinești TV",
+      "stream_url": "https://flus.moinestifm.ro/ro.moinesti/index.m3u8",
+      "tvg_id": "MoinestiTV.ro",
+      "playlist_country_code": "RO",
+      "output_country_code": "RO",
+      "expected_language_codes": [
+        "ron"
+      ],
+      "vlc": "not_tested",
+      "samsung": "not_tested",
+      "exclude_from_playlist": false,
+      "notes": "Temporary owner-requested PC and TV test batch 2026-12-21. Public live-stream lead; actual endpoint identity, playback, regional availability and schedule coverage not verified. Exact alternative URL only; previous device results remain unchanged.",
+      "provenance": "Public broadcaster website: https://moinestifm.ro/",
+      "discovery": "https://github.com/hmlendea/iptv-playlist/blob/master/ro.m3u"
+    },
+    {
+      "channel": "TV Sud",
+      "stream_url": "https://stream.leetweb.ro/WebRTCApp/streams/118334672595255049029831.m3u8",
+      "tvg_id": "TVSUD.ro@SD",
+      "playlist_country_code": "RO",
+      "output_country_code": "RO",
+      "expected_language_codes": [
+        "ron"
+      ],
+      "vlc": "not_tested",
+      "samsung": "not_tested",
+      "exclude_from_playlist": false,
+      "notes": "Temporary owner-requested PC and TV test batch 2026-12-21. Public live-stream lead; actual endpoint identity, playback, regional availability and schedule coverage not verified. Exact alternative URL only; previous device results remain unchanged.",
+      "provenance": "Public broadcaster website: https://www.tvsud.ro/tv-sud-live",
+      "discovery": "https://github.com/hmlendea/iptv-playlist/blob/master/ro.m3u"
+    },
+    {
+      "channel": "Speranța TV",
+      "stream_url": "https://cdn-ro-otp.b-cdn.net/hcorg_71rJgMo5bcg/s/jsl_2gNjpghXRLE/master.m3u8",
+      "tvg_id": "SperantaTV.ro@SD",
+      "playlist_country_code": "RO",
+      "output_country_code": "RO",
+      "expected_language_codes": [
+        "ron"
+      ],
+      "vlc": "not_tested",
+      "samsung": "not_tested",
+      "exclude_from_playlist": false,
+      "notes": "Temporary owner-requested PC and TV test batch 2026-12-21. Public live-stream lead; actual endpoint identity, playback, regional availability and schedule coverage not verified. Exact alternative URL only; previous device results remain unchanged.",
+      "provenance": "Public broadcaster website: https://www.sperantatv.ro/urmareste.live",
+      "discovery": "https://github.com/hmlendea/iptv-playlist/blob/master/ro.m3u"
+    },
+    {
+      "channel": "3sat",
+      "stream_url": "https://zdf-hls-18.akamaized.net/hls/live/2016501/dach/veryhigh/master.m3u8",
+      "tvg_id": "3sat.de@SD",
+      "playlist_country_code": "AT",
+      "output_country_code": "AT",
+      "expected_language_codes": [
+        "deu"
+      ],
+      "vlc": "not_tested",
+      "samsung": "not_tested",
+      "exclude_from_playlist": false,
+      "notes": "Temporary owner-requested PC and TV test batch 2026-12-21. Public live-stream lead; actual endpoint identity, playback, regional availability and schedule coverage not verified. Exact alternative URL only; previous device results remain unchanged.",
+      "provenance": "Public broadcaster website: https://www.3sat.de/",
+      "discovery": "https://github.com/jnk22/kodinerds-iptv/blob/master/iptv/kodi/kodi_tv_main.m3u"
     }
   ]
 }

@@ -135,6 +135,172 @@
         "direct joj cdn",
         "joj cdn"
       ]
+    },
+    "main_playlist_tv_trials": {
+      "approved_on": "2026-12-21",
+      "feeds": [
+        {
+          "channel": "Das Erste HD",
+          "stream_url": "https://daserste-live.ard-mcdn.de/daserste/live/hls/de/master.m3u8",
+          "tvg_id": "DasErste.de",
+          "playlist_country_code": "DE",
+          "label": "Das Erste HD"
+        },
+        {
+          "channel": "ZDF HD",
+          "stream_url": "https://zdf-hls-15.akamaized.net/hls/live/2016498/de/veryhigh/master.m3u8",
+          "tvg_id": "ZDF.de",
+          "playlist_country_code": "DE",
+          "label": "ZDF HD"
+        },
+        {
+          "channel": "ARD-alpha",
+          "stream_url": "https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8",
+          "tvg_id": "ARDalpha.de",
+          "playlist_country_code": "DE",
+          "label": "ARD-alpha"
+        },
+        {
+          "channel": "one HD",
+          "stream_url": "https://mcdn-one.ard.de/ardone/hls/master.m3u8",
+          "tvg_id": "One.de",
+          "playlist_country_code": "DE",
+          "label": "one HD"
+        },
+        {
+          "channel": "ZDFneo HD",
+          "stream_url": "https://zdf-hls-16.akamaized.net/hls/live/2016499/de/veryhigh/master.m3u8",
+          "tvg_id": "ZDFneo.de",
+          "playlist_country_code": "DE",
+          "label": "ZDFneo HD"
+        },
+        {
+          "channel": "ZDFinfo HD",
+          "stream_url": "https://zdf-hls-17.akamaized.net/hls/live/2016500/de/veryhigh/master.m3u8",
+          "tvg_id": "ZDFinfo.de",
+          "playlist_country_code": "DE",
+          "label": "ZDFinfo HD"
+        },
+        {
+          "channel": "phoenix",
+          "stream_url": "https://zdf-hls-19.akamaized.net/hls/live/2016502/de/veryhigh/master.m3u8",
+          "tvg_id": "phoenix.de",
+          "playlist_country_code": "DE",
+          "label": "phoenix"
+        },
+        {
+          "channel": "WDR HD",
+          "stream_url": "https://wdr-live.ard-mcdn.de/wdr/live/hls/de/master.m3u8",
+          "tvg_id": "WDRFernsehen.de",
+          "playlist_country_code": "DE",
+          "label": "WDR HD"
+        },
+        {
+          "channel": "SWR Baden-Württemberg HD",
+          "stream_url": "https://swrbwd-hls.akamaized.net/hls/live/2018672/swrbwd/master.m3u8",
+          "tvg_id": "SWRFernsehenBadenWurttemberg.de",
+          "playlist_country_code": "DE",
+          "label": "SWR Baden-Württemberg HD"
+        },
+        {
+          "channel": "NDR Niedersachsen HD",
+          "stream_url": "https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_nds/master.m3u8",
+          "tvg_id": "NDRFernsehen.de",
+          "playlist_country_code": "DE",
+          "label": "NDR Niedersachsen HD"
+        },
+        {
+          "channel": "BR Fernsehen Süd HD",
+          "stream_url": "https://mcdn.br.de/br/fs/bfs_sued/hls/de/master.m3u8",
+          "tvg_id": "BRFernsehen.de",
+          "playlist_country_code": "DE",
+          "label": "BR Fernsehen Süd HD"
+        },
+        {
+          "channel": "MDR Sachsen HD",
+          "stream_url": "https://mdrtvsnhls.akamaized.net/hls/live/2016928/mdrtvsn/master.m3u8",
+          "tvg_id": "MDRFernsehen.de",
+          "playlist_country_code": "DE",
+          "label": "MDR Sachsen HD"
+        },
+        {
+          "channel": "hr-fernsehen",
+          "stream_url": "https://hrhlsde.akamaized.net/hls/live/2024526/hrhlsde/master.m3u8",
+          "tvg_id": "hrfernsehen.de",
+          "playlist_country_code": "DE",
+          "label": "hr-fernsehen"
+        },
+        {
+          "channel": "rbb Berlin HD",
+          "stream_url": "https://rbb-hls-berlin.akamaized.net/hls/live/2017824/rbb_berlin/master.m3u8",
+          "tvg_id": "rbbFernsehen.de",
+          "playlist_country_code": "DE",
+          "label": "rbb Berlin HD"
+        },
+        {
+          "channel": "Welt der Wunder",
+          "stream_url": "https://wdw.iptv-playoutcenter.de/wdw/wdw1/playlist.m3u8",
+          "tvg_id": "WeltderWunderTV.de",
+          "playlist_country_code": "DE",
+          "label": "Welt der Wunder"
+        },
+        {
+          "channel": "ANIXE HD",
+          "stream_url": "https://ma.anixa.tv/clips/stream/anixehd/index.m3u8",
+          "tvg_id": "AnixeHDSerie.de",
+          "playlist_country_code": "DE",
+          "label": "ANIXE HD"
+        },
+        {
+          "channel": "More than Sports TV",
+          "stream_url": "https://mts1.iptv-playoutcenter.de/mts/mts-web/playlist.m3u8",
+          "tvg_id": "MoreThanSportsTV.de",
+          "playlist_country_code": "DE",
+          "label": "More than Sports TV"
+        },
+        {
+          "channel": "Bibel TV",
+          "stream_url": "https://bibeltv01.iptv-playoutcenter.de/bibeltv01/bibeltv01.stream_all/playlist.m3u8",
+          "tvg_id": "BibelTV.de",
+          "playlist_country_code": "DE",
+          "label": "Bibel TV"
+        },
+        {
+          "channel": "Dokusat",
+          "stream_url": "https://dokusat.iptv-playoutcenter.de/dokusat/dokusat1/playlist.m3u8",
+          "tvg_id": "Dokusat.de",
+          "playlist_country_code": "DE",
+          "label": "Dokusat"
+        },
+        {
+          "channel": "Moinești TV",
+          "stream_url": "https://flus.moinestifm.ro/ro.moinesti/index.m3u8",
+          "tvg_id": "MoinestiTV.ro",
+          "playlist_country_code": "RO",
+          "label": "Moinești TV"
+        },
+        {
+          "channel": "TV Sud",
+          "stream_url": "https://stream.leetweb.ro/WebRTCApp/streams/118334672595255049029831.m3u8",
+          "tvg_id": "TVSUD.ro@SD",
+          "playlist_country_code": "RO",
+          "label": "TV Sud — alternative"
+        },
+        {
+          "channel": "Speranța TV",
+          "stream_url": "https://cdn-ro-otp.b-cdn.net/hcorg_71rJgMo5bcg/s/jsl_2gNjpghXRLE/master.m3u8",
+          "tvg_id": "SperantaTV.ro@SD",
+          "playlist_country_code": "RO",
+          "label": "Speranța TV — alternative"
+        },
+        {
+          "channel": "3sat",
+          "stream_url": "https://zdf-hls-18.akamaized.net/hls/live/2016501/dach/veryhigh/master.m3u8",
+          "tvg_id": "3sat.de@SD",
+          "playlist_country_code": "AT",
+          "label": "3sat — alternative"
+        }
+      ]
     }
   },
   "previous_report_url": "https://tomkomaster.github.io/tomas-iptv/report.json",
