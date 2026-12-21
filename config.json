@@ -145,6 +145,48 @@
           "tvg_id": "MarkizaTNLive.sk@SD",
           "playlist_country_code": "SK",
           "label": "Markíza TN Live — alternative HbbTV"
+        },
+        {
+          "channel": "Duna World HD",
+          "stream_url": "http://edge01.cdn.omxx.net/live/hu/hu/unit/duna_world/index.m3u8",
+          "tvg_id": "DunaWorld.hu@HD",
+          "playlist_country_code": "HU",
+          "label": "Duna World HD — alternative"
+        },
+        {
+          "channel": "Putnok Városi TV",
+          "stream_url": "http://91.147.248.75:5080/LiveApp/streams/nvUds5LHykQyOVXZ1706907141950.m3u8",
+          "tvg_id": "PVTV.hu@SD",
+          "playlist_country_code": "HU",
+          "label": "Putnok Városi TV — alternative"
+        },
+        {
+          "channel": "TA3",
+          "stream_url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-ta3/live_fullhd?offsetSeconds=0",
+          "tvg_id": "TA3.sk@SD",
+          "playlist_country_code": "SK",
+          "label": "TA3 — alternative HbbTV"
+        },
+        {
+          "channel": "Prima Krimi",
+          "stream_url": "http://88.212.15.50/live/test_prima_krimi_cz/playlist.m3u8",
+          "tvg_id": "PrimaKrimi.cz@SD",
+          "playlist_country_code": "CZ",
+          "label": "Prima Krimi — alternative"
+        },
+        {
+          "channel": "Prima MAX",
+          "stream_url": "http://88.212.15.50/live/test_prima_max_cz/playlist.m3u8",
+          "tvg_id": "PrimaMax.cz@SD",
+          "playlist_country_code": "CZ",
+          "label": "Prima MAX — alternative"
+        },
+        {
+          "channel": "Óčko Star",
+          "stream_url": "https://ocko-live-dash.ssl.cdn.cra.cz/cra_live2/ocko_gold.stream.1.smil/playlist.m3u8",
+          "tvg_id": "OckoStar.cz",
+          "playlist_country_code": "CZ",
+          "label": "Óčko Star — alternative"
         }
       ]
     }

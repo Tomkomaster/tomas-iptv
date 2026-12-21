@@ -281,3 +281,9 @@ https://sktv.mxnticek.eu/new/stream.php?ch=PrimaKrimi
 # Old stream-15 URL is rejected; retain old audit results. New URL must pass automated and TV tests.
 #EXTINF:-1 tvg-id="SlagerPremium.cz@SD" tvg-name="Šlágr Premium" tvg-logo="https://slagrtv.cz/uploads/original/2026/04/372e6cfa3606.webp" tvg-country="CZ" tvg-language="Czech" group-title="Music",Šlágr Premium
 https://stream-17.mazana.tv/slagrpremium.m3u8s
+
+# Public stream research 2026-12-21; owner playback trial, not verified.
+# Source: https://database.freetuxtv.net/webStream/index?WebStreamSearchForm%5BLanguage%5D=cs&WebStreamSearchForm%5BStatus%5D=2&WebStreamSearchForm%5BType%5D=1
+# Broadcaster: https://ocko.tv/zive?channel=star
+#EXTINF:-1 tvg-id="OckoStar.cz" tvg-name="Óčko Star" group-title="Music",Óčko Star
+https://ocko-live-dash.ssl.cdn.cra.cz/cra_live2/ocko_gold.stream.1.smil/playlist.m3u8

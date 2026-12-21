@@ -682,6 +682,60 @@
       "kind": "existing upstream candidate",
       "source": "https://github.com/iptv-org/iptv/blob/master/streams/sk.m3u",
       "official": "https://tnlive.sk/"
+    },
+    {
+      "country": "HU",
+      "channel": "Duna World HD",
+      "id": "DunaWorld.hu@HD",
+      "url": "http://edge01.cdn.omxx.net/live/hu/hu/unit/duna_world/index.m3u8",
+      "kind": "existing upstream candidate",
+      "source": "https://github.com/iptv-org/iptv/blob/master/streams/hu.m3u",
+      "official": "https://mediaklikk.hu/dunaworld/"
+    },
+    {
+      "country": "HU",
+      "channel": "Putnok Városi TV",
+      "id": "PVTV.hu@SD",
+      "url": "http://91.147.248.75:5080/LiveApp/streams/nvUds5LHykQyOVXZ1706907141950.m3u8",
+      "kind": "replacement",
+      "source": "https://github.com/Free-TV/IPTV/blob/master/lists/hungary.md",
+      "official": "https://putnok.hu/hivatal/onkormanyzati-tarsasagok-2/"
+    },
+    {
+      "country": "SK",
+      "channel": "TA3",
+      "id": "TA3.sk@SD",
+      "url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-ta3/live_fullhd?offsetSeconds=0",
+      "kind": "existing upstream candidate",
+      "source": "https://github.com/iptv-org/iptv/blob/master/streams/sk.m3u",
+      "official": "https://www.ta3.com/"
+    },
+    {
+      "country": "CZ",
+      "channel": "Prima Krimi",
+      "id": "PrimaKrimi.cz@SD",
+      "url": "http://88.212.15.50/live/test_prima_krimi_cz/playlist.m3u8",
+      "kind": "existing upstream candidate",
+      "source": "https://github.com/iptv-org/iptv/blob/master/streams/cz.m3u",
+      "official": "https://podpora.iprima.cz/hc/cs/articles/115003767651-Co-na-prima-najdu"
+    },
+    {
+      "country": "CZ",
+      "channel": "Prima MAX",
+      "id": "PrimaMax.cz@SD",
+      "url": "http://88.212.15.50/live/test_prima_max_cz/playlist.m3u8",
+      "kind": "existing upstream candidate",
+      "source": "https://github.com/iptv-org/iptv/blob/master/streams/cz.m3u",
+      "official": "https://podpora.iprima.cz/hc/cs/articles/115003767651-Co-na-prima-najdu"
+    },
+    {
+      "country": "CZ",
+      "channel": "Óčko Star",
+      "id": "OckoStar.cz",
+      "url": "https://ocko-live-dash.ssl.cdn.cra.cz/cra_live2/ocko_gold.stream.1.smil/playlist.m3u8",
+      "kind": "replacement",
+      "source": "https://database.freetuxtv.net/webStream/index?WebStreamSearchForm%5BLanguage%5D=cs&WebStreamSearchForm%5BStatus%5D=2&WebStreamSearchForm%5BType%5D=1",
+      "official": "https://ocko.tv/zive?channel=star"
     }
   ]
 }
