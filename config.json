@@ -411,6 +411,111 @@
           "tvg_id": "WarnerTV.cz@SD",
           "playlist_country_code": "CZ",
           "label": "Warner TV (Czech Republic)"
+        },
+        {
+          "channel": "Animal Planet (Hungary)",
+          "stream_url": "http://88.212.7.14/live/animal_hun/index.m3u8",
+          "tvg_id": "AnimalPlanet.hu@SD",
+          "playlist_country_code": "HU",
+          "label": "Animal Planet (Hungary)"
+        },
+        {
+          "channel": "Arena4",
+          "stream_url": "http://88.212.7.14/live/arena4/index.m3u8",
+          "tvg_id": "Arena4.hu@SD",
+          "playlist_country_code": "HU",
+          "label": "Arena4"
+        },
+        {
+          "channel": "AXN Crime",
+          "stream_url": "http://88.212.7.14/live/viasat_film/index.m3u8",
+          "tvg_id": "AXNCrime.us@SD",
+          "playlist_country_code": "HU",
+          "label": "AXN Crime"
+        },
+        {
+          "channel": "AXN Spin",
+          "stream_url": "https://cronos.mangora1.cfd/spyn/usergencs85ja0j1rrnd.m3u8",
+          "tvg_id": "AXNSpin.hu@SD",
+          "playlist_country_code": "HU",
+          "label": "AXN Spin (576i) Feed 2"
+        },
+        {
+          "channel": "BBC Earth Hungary",
+          "stream_url": "http://88.212.7.14/live/bbce_hun/index.m3u8",
+          "tvg_id": "BBCEarth.uk@Hungary",
+          "playlist_country_code": "HU",
+          "label": "BBC Earth Hungary"
+        },
+        {
+          "channel": "Bicskei Városi Televízió",
+          "stream_url": "https://cloudfront44.lexanetwork.com:1344/relay02/broadcast003.sdp/playlist.m3u8",
+          "tvg_id": "",
+          "playlist_country_code": "HU",
+          "label": "Bicskei Városi Televízió"
+        },
+        {
+          "channel": "Bunyó TV",
+          "stream_url": "https://iptv02.eurocable.co.hu:15400/ECS-BUNYOTVFTA/index.fmp4.m3u8",
+          "tvg_id": "",
+          "playlist_country_code": "HU",
+          "label": "Bunyó TV Feed 2"
+        },
+        {
+          "channel": "Classics TV",
+          "stream_url": "https://s01.diazol.hu:9152/live.m3u8",
+          "tvg_id": "",
+          "playlist_country_code": "HU",
+          "label": "Classics TV Feed 2"
+        },
+        {
+          "channel": "Disco TV",
+          "stream_url": "https://iptv02.eurocable.co.hu:15400/ECS-DISCOTVHD/index.fmp4.m3u8",
+          "tvg_id": "",
+          "playlist_country_code": "HU",
+          "label": "Disco TV Feed 3"
+        },
+        {
+          "channel": "Discovery Channel (Hungary)",
+          "stream_url": "http://88.212.7.14/live/discovery_hungary/index.m3u8",
+          "tvg_id": "DiscoveryChannel.hu@SD",
+          "playlist_country_code": "HU",
+          "label": "Discovery Channel (Hungary)"
+        },
+        {
+          "channel": "DragonHall+ TV [Web TV] (720x404)",
+          "stream_url": "https://tv.dragonhall.hu:443/live/dragonhall.m3u8",
+          "tvg_id": "",
+          "playlist_country_code": "HU",
+          "label": "DragonHall+ TV [Web TV] (720x404)"
+        },
+        {
+          "channel": "EBS",
+          "stream_url": "https://streams.prd.commavservices.eu/live/ebs/index.m3u8",
+          "tvg_id": "EbS.be@SD",
+          "playlist_country_code": "HU",
+          "label": "EBS"
+        },
+        {
+          "channel": "EBS Plus",
+          "stream_url": "https://streams.prd.commavservices.eu/live/ebsplus/index.m3u8",
+          "tvg_id": "EbSPlus.be@SD",
+          "playlist_country_code": "HU",
+          "label": "EBS Plus"
+        },
+        {
+          "channel": "Eurosport 1 Hungary",
+          "stream_url": "http://88.212.7.14/live/esp1_hun/index.m3u8",
+          "tvg_id": "Eurosport1.fr@Hungary",
+          "playlist_country_code": "HU",
+          "label": "Eurosport 1 Hungary"
+        },
+        {
+          "channel": "Eurosport 2 Hungary",
+          "stream_url": "http://88.212.7.14/live/esp2_hun/index.m3u8",
+          "tvg_id": "Eurosport2.fr@Hungary",
+          "playlist_country_code": "HU",
+          "label": "Eurosport 2 Hungary"
         }
       ]
     }
