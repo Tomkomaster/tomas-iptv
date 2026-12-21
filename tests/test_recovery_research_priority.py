@@ -18,8 +18,11 @@ class RecoveryResearchPriorityTests(unittest.TestCase):
     def test_missing_mainstream_channels_have_exact_recovery_priority(self):
         cases = [
             ("SK", "Markíza", "Markiza.sk", "P1"),
-            ("SK", "Dajto", "MarkizaDajto.sk", "P2"),
-            ("SK", "Doma", "MarkizaDoma.sk", "P2"),
+            ("SK", "Dajto", "MarkizaDajto.sk", "P1"),
+            ("SK", "Doma", "MarkizaDoma.sk", "P1"),
+            ("SK", "TV JOJ", "TVJOJ.sk", "P1"),
+            ("SK", "JOJ Plus", "JOJPlus.sk", "P1"),
+            ("SK", "JOJ Krimi", "JOJWAU.sk", "P1"),
             ("SK", "JOJ Svet", "JOJSvet.sk", "P2"),
             ("SK", "Arena Sport 1", "ArenaSport1.sk@SD", "P2"),
             ("SK", "Arena Sport 2", "ArenaSport2.sk@SD", "P2"),

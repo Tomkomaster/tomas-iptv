@@ -389,12 +389,6 @@
     },
     {
       "country": "SK",
-      "channel": "Markíza",
-      "priority": "P1",
-      "reason": "Owner-priority Slovak commercial channel recovery (2026-12-21): seek a current authorized, TV-compatible source ahead of regional expansion."
-    },
-    {
-      "country": "SK",
       "tvg_id": "TVJOJ.sk",
       "priority": "P1",
       "reason": "Owner-priority Slovak commercial channel recovery (2026-12-21): seek a current authorized, TV-compatible source ahead of regional expansion."
