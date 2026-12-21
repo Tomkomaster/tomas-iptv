@@ -194,6 +194,69 @@
           "tvg_id": "ZugloTV.hu@SD",
           "playlist_country_code": "HU",
           "label": "Zugló TV — alternative"
+        },
+        {
+          "channel": "Eurosport 1 Czechia",
+          "stream_url": "http://88.212.7.14/live/test_esp1_hevc_tizen/playlist.m3u8",
+          "tvg_id": "Eurosport1.fr@Czechia",
+          "playlist_country_code": "SK",
+          "label": "Eurosport 1 Czechia"
+        },
+        {
+          "channel": "Eurosport 2 Czechia",
+          "stream_url": "http://88.212.7.14/live/test_esp2_hevc_tizen/playlist.m3u8",
+          "tvg_id": "Eurosport2.fr@Czechia",
+          "playlist_country_code": "SK",
+          "label": "Eurosport 2 Czechia"
+        },
+        {
+          "channel": "Love Nature 4K Czechia",
+          "stream_url": "http://88.212.15.50/live/test_love_nature_uhd_atktv/playlist.m3u8",
+          "tvg_id": "LoveNature.ca@4KCzechia",
+          "playlist_country_code": "SK",
+          "label": "Love Nature 4K Czechia"
+        },
+        {
+          "channel": "Love Nature Czechia",
+          "stream_url": "http://88.212.15.50/live/test_lovenature/playlist.m3u8",
+          "tvg_id": "LoveNature.ca@Czechia",
+          "playlist_country_code": "SK",
+          "label": "Love Nature Czechia"
+        },
+        {
+          "channel": "Markiza +1",
+          "stream_url": "http://88.212.7.14/live/test_mpjedna_hevc/playlist.m3u8",
+          "tvg_id": "MarkizaPlus1.sk@SD",
+          "playlist_country_code": "SK",
+          "label": "Markiza +1"
+        },
+        {
+          "channel": "National Geographic (Czech Republic)",
+          "stream_url": "http://88.212.15.50/live/test_ngc/playlist.m3u8",
+          "tvg_id": "NationalGeographic.cz@SD",
+          "playlist_country_code": "SK",
+          "label": "National Geographic (Czech Republic)"
+        },
+        {
+          "channel": "National Geographic Wild (Czech Republic)",
+          "stream_url": "http://88.212.15.50/live/test_ngw/playlist.m3u8",
+          "tvg_id": "NationalGeographicWild.cz@SD",
+          "playlist_country_code": "SK",
+          "label": "National Geographic Wild (Czech Republic)"
+        },
+        {
+          "channel": "NZTV",
+          "stream_url": "https://dash2.antik.sk/live/test_nove_zamky/playlist.m3u8",
+          "tvg_id": "NZTV.sk@SD",
+          "playlist_country_code": "SK",
+          "label": "NZTV"
+        },
+        {
+          "channel": "TV Paprika (Czech Republic)",
+          "stream_url": "http://88.212.15.50/live/test_parpika_tv_sd_hevc/playlist.m3u8",
+          "tvg_id": "TVPaprika.cz@SD",
+          "playlist_country_code": "SK",
+          "label": "TV Paprika (Czech Republic)"
         }
       ]
     }
