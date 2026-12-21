@@ -516,6 +516,76 @@
           "tvg_id": "Eurosport2.fr@Hungary",
           "playlist_country_code": "HU",
           "label": "Eurosport 2 Hungary"
+        },
+        {
+          "channel": "FILMBOX+ Comedy Magyar",
+          "stream_url": "http://88.212.15.50/live/test_filmbox_family_hun_atk_1200/playlist.m3u8",
+          "tvg_id": "FILMBOXPlusComedy.pl@Magyar",
+          "playlist_country_code": "HU",
+          "label": "FILMBOX+ Comedy Magyar (576p)"
+        },
+        {
+          "channel": "FILMBOX+ Love & Crime Magyar",
+          "stream_url": "http://88.212.7.14/live/test_filmbox_plus_hun_atk_1200/playlist.m3u8",
+          "tvg_id": "FILMBOXPlusLoveCrime.pl@Magyar",
+          "playlist_country_code": "HU",
+          "label": "FILMBOX+ Love & Crime Magyar"
+        },
+        {
+          "channel": "FILMBOX+ One Magyar",
+          "stream_url": "http://88.212.7.14/live/filmbox_hungary/index.m3u8",
+          "tvg_id": "FILMBOXPlusOne.pl@Magyar",
+          "playlist_country_code": "HU",
+          "label": "FILMBOX+ One Magyar"
+        },
+        {
+          "channel": "Food Network (Hungary)",
+          "stream_url": "http://88.212.7.14/live/fn_hungary/index.m3u8",
+          "tvg_id": "FoodNetwork.hu@SD",
+          "playlist_country_code": "HU",
+          "label": "Food Network (Hungary)"
+        },
+        {
+          "channel": "HGTV (Hungary)",
+          "stream_url": "http://88.212.7.14/live/hgtv_hun/index.m3u8",
+          "tvg_id": "HGTV.hu@SD",
+          "playlist_country_code": "HU",
+          "label": "HGTV (Hungary)"
+        },
+        {
+          "channel": "Investigation Discovery (Hungary)",
+          "stream_url": "http://88.212.7.14/live/id_hun/index.m3u8",
+          "tvg_id": "InvestigationDiscovery.hu@SD",
+          "playlist_country_code": "HU",
+          "label": "Investigation Discovery (Hungary)"
+        },
+        {
+          "channel": "JimJam",
+          "stream_url": "http://88.212.7.14/live/jim_jam_hun/index.m3u8",
+          "tvg_id": "JimJam.hu@SD",
+          "playlist_country_code": "HU",
+          "label": "JimJam"
+        },
+        {
+          "channel": "Kapos TV",
+          "stream_url": "https://cloudfront63.lexanetwork.com:1344/relay01/livestream004.sdp/playlist.m3u8",
+          "tvg_id": "KaposTV.hu@SD",
+          "playlist_country_code": "HU",
+          "label": "Kapos TV"
+        },
+        {
+          "channel": "Komáromi Televízió",
+          "stream_url": "https://cloudfront44.lexanetwork.com:1344/relay01/HDE017.sdp/playlist.m3u8",
+          "tvg_id": "KomaromiTelevizio.hu@SD",
+          "playlist_country_code": "HU",
+          "label": "Komáromi Televízió"
+        },
+        {
+          "channel": "MusicPlus TV",
+          "stream_url": "http://88.212.7.14/live/music_plus/index.m3u8",
+          "tvg_id": "MusicPlusTV.hu@SD",
+          "playlist_country_code": "HU",
+          "label": "MusicPlus TV"
         }
       ]
     }
