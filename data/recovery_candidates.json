@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "researched_on": "2026-12-20",
+  "researched_on": "2026-12-21",
   "candidates": [
     {
       "country": "HU",
@@ -673,6 +673,15 @@
       "kind": "existing upstream candidate",
       "source": "https://github.com/iptv-org/iptv/blob/master/streams/ro.m3u",
       "official": ""
+    },
+    {
+      "country": "SK",
+      "channel": "Markíza TN Live",
+      "id": "MarkizaTNLive.sk@SD",
+      "url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-adhoc12/live_fullhd?offsetSeconds=0",
+      "kind": "existing upstream candidate",
+      "source": "https://github.com/iptv-org/iptv/blob/master/streams/sk.m3u",
+      "official": "https://tnlive.sk/"
     }
   ]
 }

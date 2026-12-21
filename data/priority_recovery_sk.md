@@ -31,3 +31,9 @@ Earlier PC results are historical, not new playback confirmations. Official web 
 ## Next candidate gate
 
 Confirm provider authorization and stable, plain HLS/MPEG-TS availability; compare exact URL against audit history; inspect codec/container if accessible; queue only new or explicitly approved retests in TV Testing. If the owner has a compatible subscription or authorized local TV tuner, investigate documented integration instead of copying protected provider URLs. No new URLs were promoted in this review.
+
+## Follow-up — 2026-12-21
+
+- Current iptv-org Slovakia raw playlist lists a distinct `MarkizaTNLive.sk@SD` HbbTV CDN URL absent from the manual audit and recovery-candidate history. Queued **only** for PC and TV tests, not approved for stable publication. The URL is sourced from the configured upstream rather than duplicated in extras. Official broadcaster site: https://tnlive.sk/ ; discovery: https://github.com/iptv-org/iptv/blob/master/streams/sk.m3u . Confirm actual programme and country identity, not merely a playable slate. Prior relay failure remains unchanged.
+- JOJ Group and the terrestrial operator confirm free-to-air JOJ, Plus, WAU and JOJ 24 distribution ended on 2026-01-01. JOJ play remains the free official online route; antenna reception of these commercial services is not a free substitute. https://www.jojgroup.sk/joj-group-ukonci-vysielanie-v-ramci-volneho-sirenia-nadalej-zostava-pristupna-vsetkym-divakom/ ; https://plustelka.sk/aktuality-detail/58
+- The current Slovakia upstream Arena Sport 1/2 endpoints were already tested unsuccessfully on TV; no retest queued. No verified current direct primary Markíza, TV JOJ, JOJ Plus, JOJ Krimi, Doma or Dajto replacement identified.

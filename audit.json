@@ -25568,6 +25568,22 @@
       "vlc_note": "Owner reported remaining feeds did not work or kept loading; individual error type was not specified.",
       "decision": "rejected",
       "reason": "Owner reported this exact feed did not work or only kept loading in the PC/TV batch; device-specific error not specified."
+    },
+    {
+      "channel": "Markíza TN Live",
+      "stream_url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-adhoc12/live_fullhd?offsetSeconds=0",
+      "tvg_id": "MarkizaTNLive.sk@SD",
+      "playlist_country_code": "SK",
+      "output_country_code": "SK",
+      "expected_language_codes": [
+        "slk"
+      ],
+      "vlc": "not_tested",
+      "samsung": "not_tested",
+      "exclude_from_playlist": false,
+      "notes": "Temporary owner-approved PC/TV recovery trial. Newly listed in iptv-org Slovakia raw playlist; broadcaster confirms TN Live is free online. CDN endpoint identity, geographic availability, portable playback and authorization of this specific delivery route not independently verified. Test during live schedule; distinguish actual Slovak TN Live from Czech TN Live or standby slate. Prior exact relay audit unchanged.",
+      "provenance": "Public IPTV-org upstream HbbTV CDN lead; official free broadcaster viewing route https://tnlive.sk/",
+      "discovery": "https://github.com/iptv-org/iptv/blob/master/streams/sk.m3u"
     }
   ]
 }

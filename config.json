@@ -135,6 +135,18 @@
         "direct joj cdn",
         "joj cdn"
       ]
+    },
+    "main_playlist_tv_trials": {
+      "approved_on": "2026-12-21",
+      "feeds": [
+        {
+          "channel": "Markíza TN Live",
+          "stream_url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-adhoc12/live_fullhd?offsetSeconds=0",
+          "tvg_id": "MarkizaTNLive.sk@SD",
+          "playlist_country_code": "SK",
+          "label": "Markíza TN Live — alternative HbbTV"
+        }
+      ]
     }
   },
   "previous_report_url": "https://tomkomaster.github.io/tomas-iptv/report.json",
