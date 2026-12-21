@@ -25680,6 +25680,22 @@
       "notes": "Temporary owner-requested PC/TV recovery trial 2026-12-21. Free official music livestream; older public CRA HLS lead using Gold/Star naming, content identity and freshness unverified; preserve primary verified streams. Exact playback, endpoint identity, geographic availability and permissions not independently verified. Previous exact device audits remain unchanged.",
       "provenance": "Public source lead; official station information: https://ocko.tv/zive?channel=star",
       "discovery": "https://database.freetuxtv.net/webStream/index?WebStreamSearchForm%5BLanguage%5D=cs&WebStreamSearchForm%5BStatus%5D=2&WebStreamSearchForm%5BType%5D=1"
+    },
+    {
+      "channel": "Zuglo TV",
+      "stream_url": "https://cloudfront41.lexanetwork.com:1344/relay01/HDE022.sdp/playlist.m3u8",
+      "tvg_id": "ZugloTV.hu@SD",
+      "playlist_country_code": "HU",
+      "output_country_code": "HU",
+      "expected_language_codes": [
+        "hun"
+      ],
+      "vlc": "not_tested",
+      "samsung": "not_tested",
+      "exclude_from_playlist": false,
+      "notes": "Temporary owner-requested PC/TV expansion trial 2026-12-21. Public channel directory exposes this HLS address in its live player; it differs from the previously failed exact feed. Playback, identity and geographic availability not independently verified. Prior per-device results remain unchanged.",
+      "provenance": "Public player lead; official station information: https://www.zuglotv.hu",
+      "discovery": "https://onlinetelevizio.hu/elo/zuglo-tv/"
     }
   ]
 }

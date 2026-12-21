@@ -187,6 +187,13 @@
           "tvg_id": "OckoStar.cz",
           "playlist_country_code": "CZ",
           "label": "Óčko Star — alternative"
+        },
+        {
+          "channel": "Zuglo TV",
+          "stream_url": "https://cloudfront41.lexanetwork.com:1344/relay01/HDE022.sdp/playlist.m3u8",
+          "tvg_id": "ZugloTV.hu@SD",
+          "playlist_country_code": "HU",
+          "label": "Zugló TV — alternative"
         }
       ]
     }

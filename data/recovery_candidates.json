@@ -736,6 +736,15 @@
       "kind": "replacement",
       "source": "https://database.freetuxtv.net/webStream/index?WebStreamSearchForm%5BLanguage%5D=cs&WebStreamSearchForm%5BStatus%5D=2&WebStreamSearchForm%5BType%5D=1",
       "official": "https://ocko.tv/zive?channel=star"
+    },
+    {
+      "country": "HU",
+      "channel": "Zuglo TV",
+      "id": "ZugloTV.hu@SD",
+      "url": "https://cloudfront41.lexanetwork.com:1344/relay01/HDE022.sdp/playlist.m3u8",
+      "kind": "replacement",
+      "source": "https://onlinetelevizio.hu/elo/zuglo-tv/",
+      "official": "https://www.zuglotv.hu"
     }
   ]
 }
