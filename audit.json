@@ -25103,12 +25103,17 @@
       "expected_language_codes": [
         "deu"
       ],
-      "vlc": "not_tested",
-      "samsung": "not_tested",
-      "exclude_from_playlist": false,
-      "notes": "Temporary owner-requested PC and TV test batch 2026-12-21. Public live-stream lead; actual endpoint identity, playback, regional availability and schedule coverage not verified.",
+      "vlc": "generic_error",
+      "samsung": "generic_error",
+      "exclude_from_playlist": true,
+      "notes": "Historical pre-test evidence: Temporary owner-requested PC and TV test batch 2026-12-21. Public live-stream lead; actual endpoint identity, playback, regional availability and schedule coverage not verified. Owner reported this feed either did not work or only kept loading on 2026-12-21. Reject this exact URL only; preserve other feed results.",
       "provenance": "Public broadcaster website: https://www.daserste.de/",
-      "discovery": "https://github.com/jnk22/kodinerds-iptv/blob/master/iptv/kodi/kodi_tv_main.m3u"
+      "discovery": "https://github.com/jnk22/kodinerds-iptv/blob/master/iptv/kodi/kodi_tv_main.m3u",
+      "tested_on": "2026-12-21",
+      "samsung_note": "Owner reported remaining feeds did not work or kept loading; individual error type was not specified.",
+      "vlc_note": "Owner reported remaining feeds did not work or kept loading; individual error type was not specified.",
+      "decision": "rejected",
+      "reason": "Owner reported this exact feed did not work or only kept loading in the PC/TV batch; device-specific error not specified."
     },
     {
       "channel": "ZDF HD",
@@ -25119,12 +25124,17 @@
       "expected_language_codes": [
         "deu"
       ],
-      "vlc": "not_tested",
-      "samsung": "not_tested",
-      "exclude_from_playlist": false,
-      "notes": "Temporary owner-requested PC and TV test batch 2026-12-21. Public live-stream lead; actual endpoint identity, playback, regional availability and schedule coverage not verified.",
+      "vlc": "generic_error",
+      "samsung": "generic_error",
+      "exclude_from_playlist": true,
+      "notes": "Historical pre-test evidence: Temporary owner-requested PC and TV test batch 2026-12-21. Public live-stream lead; actual endpoint identity, playback, regional availability and schedule coverage not verified. Owner reported this feed either did not work or only kept loading on 2026-12-21. Reject this exact URL only; preserve other feed results.",
       "provenance": "Public broadcaster website: https://www.zdf.de/",
-      "discovery": "https://github.com/jnk22/kodinerds-iptv/blob/master/iptv/kodi/kodi_tv_main.m3u"
+      "discovery": "https://github.com/jnk22/kodinerds-iptv/blob/master/iptv/kodi/kodi_tv_main.m3u",
+      "tested_on": "2026-12-21",
+      "samsung_note": "Owner reported remaining feeds did not work or kept loading; individual error type was not specified.",
+      "vlc_note": "Owner reported remaining feeds did not work or kept loading; individual error type was not specified.",
+      "decision": "rejected",
+      "reason": "Owner reported this exact feed did not work or only kept loading in the PC/TV batch; device-specific error not specified."
     },
     {
       "channel": "ARD-alpha",
@@ -25135,12 +25145,17 @@
       "expected_language_codes": [
         "deu"
       ],
-      "vlc": "not_tested",
-      "samsung": "not_tested",
-      "exclude_from_playlist": false,
-      "notes": "Temporary owner-requested PC and TV test batch 2026-12-21. Public live-stream lead; actual endpoint identity, playback, regional availability and schedule coverage not verified.",
+      "vlc": "generic_error",
+      "samsung": "generic_error",
+      "exclude_from_playlist": true,
+      "notes": "Historical pre-test evidence: Temporary owner-requested PC and TV test batch 2026-12-21. Public live-stream lead; actual endpoint identity, playback, regional availability and schedule coverage not verified. Owner reported this feed either did not work or only kept loading on 2026-12-21. Reject this exact URL only; preserve other feed results.",
       "provenance": "Public broadcaster website: https://www.br.de/fernsehen/ard-alpha/",
-      "discovery": "https://github.com/jnk22/kodinerds-iptv/blob/master/iptv/kodi/kodi_tv_main.m3u"
+      "discovery": "https://github.com/jnk22/kodinerds-iptv/blob/master/iptv/kodi/kodi_tv_main.m3u",
+      "tested_on": "2026-12-21",
+      "samsung_note": "Owner reported remaining feeds did not work or kept loading; individual error type was not specified.",
+      "vlc_note": "Owner reported remaining feeds did not work or kept loading; individual error type was not specified.",
+      "decision": "rejected",
+      "reason": "Owner reported this exact feed did not work or only kept loading in the PC/TV batch; device-specific error not specified."
     },
     {
       "channel": "one HD",
@@ -25151,12 +25166,17 @@
       "expected_language_codes": [
         "deu"
       ],
-      "vlc": "not_tested",
-      "samsung": "not_tested",
-      "exclude_from_playlist": false,
-      "notes": "Temporary owner-requested PC and TV test batch 2026-12-21. Public live-stream lead; actual endpoint identity, playback, regional availability and schedule coverage not verified.",
+      "vlc": "generic_error",
+      "samsung": "generic_error",
+      "exclude_from_playlist": true,
+      "notes": "Historical pre-test evidence: Temporary owner-requested PC and TV test batch 2026-12-21. Public live-stream lead; actual endpoint identity, playback, regional availability and schedule coverage not verified. Owner reported this feed either did not work or only kept loading on 2026-12-21. Reject this exact URL only; preserve other feed results.",
       "provenance": "Public broadcaster website: https://www.ardmediathek.de/one/",
-      "discovery": "https://github.com/jnk22/kodinerds-iptv/blob/master/iptv/kodi/kodi_tv_main.m3u"
+      "discovery": "https://github.com/jnk22/kodinerds-iptv/blob/master/iptv/kodi/kodi_tv_main.m3u",
+      "tested_on": "2026-12-21",
+      "samsung_note": "Owner reported remaining feeds did not work or kept loading; individual error type was not specified.",
+      "vlc_note": "Owner reported remaining feeds did not work or kept loading; individual error type was not specified.",
+      "decision": "rejected",
+      "reason": "Owner reported this exact feed did not work or only kept loading in the PC/TV batch; device-specific error not specified."
     },
     {
       "channel": "ZDFneo HD",
@@ -25167,12 +25187,17 @@
       "expected_language_codes": [
         "deu"
       ],
-      "vlc": "not_tested",
-      "samsung": "not_tested",
-      "exclude_from_playlist": false,
-      "notes": "Temporary owner-requested PC and TV test batch 2026-12-21. Public live-stream lead; actual endpoint identity, playback, regional availability and schedule coverage not verified.",
+      "vlc": "generic_error",
+      "samsung": "generic_error",
+      "exclude_from_playlist": true,
+      "notes": "Historical pre-test evidence: Temporary owner-requested PC and TV test batch 2026-12-21. Public live-stream lead; actual endpoint identity, playback, regional availability and schedule coverage not verified. Owner reported this feed either did not work or only kept loading on 2026-12-21. Reject this exact URL only; preserve other feed results.",
       "provenance": "Public broadcaster website: https://www.zdf.de/sender/zdfneo",
-      "discovery": "https://github.com/jnk22/kodinerds-iptv/blob/master/iptv/kodi/kodi_tv_main.m3u"
+      "discovery": "https://github.com/jnk22/kodinerds-iptv/blob/master/iptv/kodi/kodi_tv_main.m3u",
+      "tested_on": "2026-12-21",
+      "samsung_note": "Owner reported remaining feeds did not work or kept loading; individual error type was not specified.",
+      "vlc_note": "Owner reported remaining feeds did not work or kept loading; individual error type was not specified.",
+      "decision": "rejected",
+      "reason": "Owner reported this exact feed did not work or only kept loading in the PC/TV batch; device-specific error not specified."
     },
     {
       "channel": "ZDFinfo HD",
@@ -25183,12 +25208,17 @@
       "expected_language_codes": [
         "deu"
       ],
-      "vlc": "not_tested",
-      "samsung": "not_tested",
-      "exclude_from_playlist": false,
-      "notes": "Temporary owner-requested PC and TV test batch 2026-12-21. Public live-stream lead; actual endpoint identity, playback, regional availability and schedule coverage not verified.",
+      "vlc": "generic_error",
+      "samsung": "generic_error",
+      "exclude_from_playlist": true,
+      "notes": "Historical pre-test evidence: Temporary owner-requested PC and TV test batch 2026-12-21. Public live-stream lead; actual endpoint identity, playback, regional availability and schedule coverage not verified. Owner reported this feed either did not work or only kept loading on 2026-12-21. Reject this exact URL only; preserve other feed results.",
       "provenance": "Public broadcaster website: https://www.zdfinfo.de/",
-      "discovery": "https://github.com/jnk22/kodinerds-iptv/blob/master/iptv/kodi/kodi_tv_main.m3u"
+      "discovery": "https://github.com/jnk22/kodinerds-iptv/blob/master/iptv/kodi/kodi_tv_main.m3u",
+      "tested_on": "2026-12-21",
+      "samsung_note": "Owner reported remaining feeds did not work or kept loading; individual error type was not specified.",
+      "vlc_note": "Owner reported remaining feeds did not work or kept loading; individual error type was not specified.",
+      "decision": "rejected",
+      "reason": "Owner reported this exact feed did not work or only kept loading in the PC/TV batch; device-specific error not specified."
     },
     {
       "channel": "phoenix",
@@ -25199,12 +25229,17 @@
       "expected_language_codes": [
         "deu"
       ],
-      "vlc": "not_tested",
-      "samsung": "not_tested",
-      "exclude_from_playlist": false,
-      "notes": "Temporary owner-requested PC and TV test batch 2026-12-21. Public live-stream lead; actual endpoint identity, playback, regional availability and schedule coverage not verified.",
+      "vlc": "generic_error",
+      "samsung": "generic_error",
+      "exclude_from_playlist": true,
+      "notes": "Historical pre-test evidence: Temporary owner-requested PC and TV test batch 2026-12-21. Public live-stream lead; actual endpoint identity, playback, regional availability and schedule coverage not verified. Owner reported this feed either did not work or only kept loading on 2026-12-21. Reject this exact URL only; preserve other feed results.",
       "provenance": "Public broadcaster website: https://www.phoenix.de/",
-      "discovery": "https://github.com/jnk22/kodinerds-iptv/blob/master/iptv/kodi/kodi_tv_main.m3u"
+      "discovery": "https://github.com/jnk22/kodinerds-iptv/blob/master/iptv/kodi/kodi_tv_main.m3u",
+      "tested_on": "2026-12-21",
+      "samsung_note": "Owner reported remaining feeds did not work or kept loading; individual error type was not specified.",
+      "vlc_note": "Owner reported remaining feeds did not work or kept loading; individual error type was not specified.",
+      "decision": "rejected",
+      "reason": "Owner reported this exact feed did not work or only kept loading in the PC/TV batch; device-specific error not specified."
     },
     {
       "channel": "WDR HD",
@@ -25215,12 +25250,17 @@
       "expected_language_codes": [
         "deu"
       ],
-      "vlc": "not_tested",
-      "samsung": "not_tested",
-      "exclude_from_playlist": false,
-      "notes": "Temporary owner-requested PC and TV test batch 2026-12-21. Public live-stream lead; actual endpoint identity, playback, regional availability and schedule coverage not verified.",
+      "vlc": "generic_error",
+      "samsung": "generic_error",
+      "exclude_from_playlist": true,
+      "notes": "Historical pre-test evidence: Temporary owner-requested PC and TV test batch 2026-12-21. Public live-stream lead; actual endpoint identity, playback, regional availability and schedule coverage not verified. Owner reported this feed either did not work or only kept loading on 2026-12-21. Reject this exact URL only; preserve other feed results.",
       "provenance": "Public broadcaster website: https://www1.wdr.de/fernsehen/",
-      "discovery": "https://github.com/jnk22/kodinerds-iptv/blob/master/iptv/kodi/kodi_tv_regional.m3u"
+      "discovery": "https://github.com/jnk22/kodinerds-iptv/blob/master/iptv/kodi/kodi_tv_regional.m3u",
+      "tested_on": "2026-12-21",
+      "samsung_note": "Owner reported remaining feeds did not work or kept loading; individual error type was not specified.",
+      "vlc_note": "Owner reported remaining feeds did not work or kept loading; individual error type was not specified.",
+      "decision": "rejected",
+      "reason": "Owner reported this exact feed did not work or only kept loading in the PC/TV batch; device-specific error not specified."
     },
     {
       "channel": "SWR Baden-Württemberg HD",
@@ -25231,12 +25271,17 @@
       "expected_language_codes": [
         "deu"
       ],
-      "vlc": "not_tested",
-      "samsung": "not_tested",
-      "exclude_from_playlist": false,
-      "notes": "Temporary owner-requested PC and TV test batch 2026-12-21. Public live-stream lead; actual endpoint identity, playback, regional availability and schedule coverage not verified.",
+      "vlc": "generic_error",
+      "samsung": "generic_error",
+      "exclude_from_playlist": true,
+      "notes": "Historical pre-test evidence: Temporary owner-requested PC and TV test batch 2026-12-21. Public live-stream lead; actual endpoint identity, playback, regional availability and schedule coverage not verified. Owner reported this feed either did not work or only kept loading on 2026-12-21. Reject this exact URL only; preserve other feed results.",
       "provenance": "Public broadcaster website: https://www.swrfernsehen.de/",
-      "discovery": "https://github.com/jnk22/kodinerds-iptv/blob/master/iptv/kodi/kodi_tv_regional.m3u"
+      "discovery": "https://github.com/jnk22/kodinerds-iptv/blob/master/iptv/kodi/kodi_tv_regional.m3u",
+      "tested_on": "2026-12-21",
+      "samsung_note": "Owner reported remaining feeds did not work or kept loading; individual error type was not specified.",
+      "vlc_note": "Owner reported remaining feeds did not work or kept loading; individual error type was not specified.",
+      "decision": "rejected",
+      "reason": "Owner reported this exact feed did not work or only kept loading in the PC/TV batch; device-specific error not specified."
     },
     {
       "channel": "NDR Niedersachsen HD",
@@ -25247,12 +25292,17 @@
       "expected_language_codes": [
         "deu"
       ],
-      "vlc": "not_tested",
-      "samsung": "not_tested",
-      "exclude_from_playlist": false,
-      "notes": "Temporary owner-requested PC and TV test batch 2026-12-21. Public live-stream lead; actual endpoint identity, playback, regional availability and schedule coverage not verified.",
+      "vlc": "generic_error",
+      "samsung": "generic_error",
+      "exclude_from_playlist": true,
+      "notes": "Historical pre-test evidence: Temporary owner-requested PC and TV test batch 2026-12-21. Public live-stream lead; actual endpoint identity, playback, regional availability and schedule coverage not verified. Owner reported this feed either did not work or only kept loading on 2026-12-21. Reject this exact URL only; preserve other feed results.",
       "provenance": "Public broadcaster website: https://www.ndr.de/fernsehen/",
-      "discovery": "https://github.com/jnk22/kodinerds-iptv/blob/master/iptv/kodi/kodi_tv_regional.m3u"
+      "discovery": "https://github.com/jnk22/kodinerds-iptv/blob/master/iptv/kodi/kodi_tv_regional.m3u",
+      "tested_on": "2026-12-21",
+      "samsung_note": "Owner reported remaining feeds did not work or kept loading; individual error type was not specified.",
+      "vlc_note": "Owner reported remaining feeds did not work or kept loading; individual error type was not specified.",
+      "decision": "rejected",
+      "reason": "Owner reported this exact feed did not work or only kept loading in the PC/TV batch; device-specific error not specified."
     },
     {
       "channel": "BR Fernsehen Süd HD",
@@ -25263,12 +25313,17 @@
       "expected_language_codes": [
         "deu"
       ],
-      "vlc": "not_tested",
-      "samsung": "not_tested",
-      "exclude_from_playlist": false,
-      "notes": "Temporary owner-requested PC and TV test batch 2026-12-21. Public live-stream lead; actual endpoint identity, playback, regional availability and schedule coverage not verified.",
+      "vlc": "generic_error",
+      "samsung": "generic_error",
+      "exclude_from_playlist": true,
+      "notes": "Historical pre-test evidence: Temporary owner-requested PC and TV test batch 2026-12-21. Public live-stream lead; actual endpoint identity, playback, regional availability and schedule coverage not verified. Owner reported this feed either did not work or only kept loading on 2026-12-21. Reject this exact URL only; preserve other feed results.",
       "provenance": "Public broadcaster website: https://www.br.de/br-fernsehen/index.html",
-      "discovery": "https://github.com/jnk22/kodinerds-iptv/blob/master/iptv/kodi/kodi_tv_regional.m3u"
+      "discovery": "https://github.com/jnk22/kodinerds-iptv/blob/master/iptv/kodi/kodi_tv_regional.m3u",
+      "tested_on": "2026-12-21",
+      "samsung_note": "Owner reported remaining feeds did not work or kept loading; individual error type was not specified.",
+      "vlc_note": "Owner reported remaining feeds did not work or kept loading; individual error type was not specified.",
+      "decision": "rejected",
+      "reason": "Owner reported this exact feed did not work or only kept loading in the PC/TV batch; device-specific error not specified."
     },
     {
       "channel": "MDR Sachsen HD",
@@ -25279,12 +25334,17 @@
       "expected_language_codes": [
         "deu"
       ],
-      "vlc": "not_tested",
-      "samsung": "not_tested",
-      "exclude_from_playlist": false,
-      "notes": "Temporary owner-requested PC and TV test batch 2026-12-21. Public live-stream lead; actual endpoint identity, playback, regional availability and schedule coverage not verified.",
+      "vlc": "generic_error",
+      "samsung": "generic_error",
+      "exclude_from_playlist": true,
+      "notes": "Historical pre-test evidence: Temporary owner-requested PC and TV test batch 2026-12-21. Public live-stream lead; actual endpoint identity, playback, regional availability and schedule coverage not verified. Owner reported this feed either did not work or only kept loading on 2026-12-21. Reject this exact URL only; preserve other feed results.",
       "provenance": "Public broadcaster website: https://www.mdr.de/tv/",
-      "discovery": "https://github.com/jnk22/kodinerds-iptv/blob/master/iptv/kodi/kodi_tv_regional.m3u"
+      "discovery": "https://github.com/jnk22/kodinerds-iptv/blob/master/iptv/kodi/kodi_tv_regional.m3u",
+      "tested_on": "2026-12-21",
+      "samsung_note": "Owner reported remaining feeds did not work or kept loading; individual error type was not specified.",
+      "vlc_note": "Owner reported remaining feeds did not work or kept loading; individual error type was not specified.",
+      "decision": "rejected",
+      "reason": "Owner reported this exact feed did not work or only kept loading in the PC/TV batch; device-specific error not specified."
     },
     {
       "channel": "hr-fernsehen",
@@ -25295,12 +25355,17 @@
       "expected_language_codes": [
         "deu"
       ],
-      "vlc": "not_tested",
-      "samsung": "not_tested",
-      "exclude_from_playlist": false,
-      "notes": "Temporary owner-requested PC and TV test batch 2026-12-21. Public live-stream lead; actual endpoint identity, playback, regional availability and schedule coverage not verified.",
+      "vlc": "generic_error",
+      "samsung": "generic_error",
+      "exclude_from_playlist": true,
+      "notes": "Historical pre-test evidence: Temporary owner-requested PC and TV test batch 2026-12-21. Public live-stream lead; actual endpoint identity, playback, regional availability and schedule coverage not verified. Owner reported this feed either did not work or only kept loading on 2026-12-21. Reject this exact URL only; preserve other feed results.",
       "provenance": "Public broadcaster website: https://www.hr-fernsehen.de/",
-      "discovery": "https://github.com/jnk22/kodinerds-iptv/blob/master/iptv/kodi/kodi_tv_regional.m3u"
+      "discovery": "https://github.com/jnk22/kodinerds-iptv/blob/master/iptv/kodi/kodi_tv_regional.m3u",
+      "tested_on": "2026-12-21",
+      "samsung_note": "Owner reported remaining feeds did not work or kept loading; individual error type was not specified.",
+      "vlc_note": "Owner reported remaining feeds did not work or kept loading; individual error type was not specified.",
+      "decision": "rejected",
+      "reason": "Owner reported this exact feed did not work or only kept loading in the PC/TV batch; device-specific error not specified."
     },
     {
       "channel": "rbb Berlin HD",
@@ -25311,12 +25376,17 @@
       "expected_language_codes": [
         "deu"
       ],
-      "vlc": "not_tested",
-      "samsung": "not_tested",
-      "exclude_from_playlist": false,
-      "notes": "Temporary owner-requested PC and TV test batch 2026-12-21. Public live-stream lead; actual endpoint identity, playback, regional availability and schedule coverage not verified.",
+      "vlc": "generic_error",
+      "samsung": "generic_error",
+      "exclude_from_playlist": true,
+      "notes": "Historical pre-test evidence: Temporary owner-requested PC and TV test batch 2026-12-21. Public live-stream lead; actual endpoint identity, playback, regional availability and schedule coverage not verified. Owner reported this feed either did not work or only kept loading on 2026-12-21. Reject this exact URL only; preserve other feed results.",
       "provenance": "Public broadcaster website: https://www.rbb-online.de/fernsehen/",
-      "discovery": "https://github.com/jnk22/kodinerds-iptv/blob/master/iptv/kodi/kodi_tv_regional.m3u"
+      "discovery": "https://github.com/jnk22/kodinerds-iptv/blob/master/iptv/kodi/kodi_tv_regional.m3u",
+      "tested_on": "2026-12-21",
+      "samsung_note": "Owner reported remaining feeds did not work or kept loading; individual error type was not specified.",
+      "vlc_note": "Owner reported remaining feeds did not work or kept loading; individual error type was not specified.",
+      "decision": "rejected",
+      "reason": "Owner reported this exact feed did not work or only kept loading in the PC/TV batch; device-specific error not specified."
     },
     {
       "channel": "Welt der Wunder",
@@ -25327,12 +25397,15 @@
       "expected_language_codes": [
         "deu"
       ],
-      "vlc": "not_tested",
-      "samsung": "not_tested",
+      "vlc": "works",
+      "samsung": "works",
       "exclude_from_playlist": false,
-      "notes": "Temporary owner-requested PC and TV test batch 2026-12-21. Public live-stream lead; actual endpoint identity, playback, regional availability and schedule coverage not verified.",
+      "notes": "Historical pre-test evidence: Temporary owner-requested PC and TV test batch 2026-12-21. Public live-stream lead; actual endpoint identity, playback, regional availability and schedule coverage not verified. Owner confirmed working on both PC and TV on 2026-12-21. Playback only; no separate spoken-language, identity, EPG or long-term availability verification.",
       "provenance": "Public broadcaster website: https://www.weltderwunder.de/",
-      "discovery": "https://github.com/jnk22/kodinerds-iptv/blob/master/iptv/kodi/kodi_tv_main.m3u"
+      "discovery": "https://github.com/jnk22/kodinerds-iptv/blob/master/iptv/kodi/kodi_tv_main.m3u",
+      "tested_on": "2026-12-21",
+      "vlc_note": "Owner reported working playback on PC on 2026-12-21.",
+      "samsung_note": "Owner reported working playback on TV on 2026-12-21."
     },
     {
       "channel": "ANIXE HD",
@@ -25343,12 +25416,17 @@
       "expected_language_codes": [
         "deu"
       ],
-      "vlc": "not_tested",
-      "samsung": "not_tested",
-      "exclude_from_playlist": false,
-      "notes": "Temporary owner-requested PC and TV test batch 2026-12-21. Public live-stream lead; actual endpoint identity, playback, regional availability and schedule coverage not verified.",
+      "vlc": "generic_error",
+      "samsung": "generic_error",
+      "exclude_from_playlist": true,
+      "notes": "Historical pre-test evidence: Temporary owner-requested PC and TV test batch 2026-12-21. Public live-stream lead; actual endpoint identity, playback, regional availability and schedule coverage not verified. Owner reported this feed either did not work or only kept loading on 2026-12-21. Reject this exact URL only; preserve other feed results.",
       "provenance": "Public broadcaster website: https://www.anixehd.tv/",
-      "discovery": "https://github.com/jnk22/kodinerds-iptv/blob/master/iptv/kodi/kodi_tv_main.m3u"
+      "discovery": "https://github.com/jnk22/kodinerds-iptv/blob/master/iptv/kodi/kodi_tv_main.m3u",
+      "tested_on": "2026-12-21",
+      "samsung_note": "Owner reported remaining feeds did not work or kept loading; individual error type was not specified.",
+      "vlc_note": "Owner reported remaining feeds did not work or kept loading; individual error type was not specified.",
+      "decision": "rejected",
+      "reason": "Owner reported this exact feed did not work or only kept loading in the PC/TV batch; device-specific error not specified."
     },
     {
       "channel": "More than Sports TV",
@@ -25359,12 +25437,15 @@
       "expected_language_codes": [
         "deu"
       ],
-      "vlc": "not_tested",
-      "samsung": "not_tested",
+      "vlc": "works",
+      "samsung": "works",
       "exclude_from_playlist": false,
-      "notes": "Temporary owner-requested PC and TV test batch 2026-12-21. Public live-stream lead; actual endpoint identity, playback, regional availability and schedule coverage not verified.",
+      "notes": "Historical pre-test evidence: Temporary owner-requested PC and TV test batch 2026-12-21. Public live-stream lead; actual endpoint identity, playback, regional availability and schedule coverage not verified. Owner confirmed working on both PC and TV on 2026-12-21. Playback only; no separate spoken-language, identity, EPG or long-term availability verification.",
       "provenance": "Public broadcaster website: https://morethansports.tv/",
-      "discovery": "https://github.com/jnk22/kodinerds-iptv/blob/master/iptv/kodi/kodi_tv_main.m3u"
+      "discovery": "https://github.com/jnk22/kodinerds-iptv/blob/master/iptv/kodi/kodi_tv_main.m3u",
+      "tested_on": "2026-12-21",
+      "vlc_note": "Owner reported working playback on PC on 2026-12-21.",
+      "samsung_note": "Owner reported working playback on TV on 2026-12-21."
     },
     {
       "channel": "Bibel TV",
@@ -25375,12 +25456,17 @@
       "expected_language_codes": [
         "deu"
       ],
-      "vlc": "not_tested",
-      "samsung": "not_tested",
-      "exclude_from_playlist": false,
-      "notes": "Temporary owner-requested PC and TV test batch 2026-12-21. Public live-stream lead; actual endpoint identity, playback, regional availability and schedule coverage not verified.",
+      "vlc": "works_with_warning",
+      "samsung": "works_with_warning",
+      "exclude_from_playlist": true,
+      "notes": "Historical pre-test evidence: Temporary owner-requested PC and TV test batch 2026-12-21. Public live-stream lead; actual endpoint identity, playback, regional availability and schedule coverage not verified. Owner reported a geographic restriction on both devices. Exclude this exact URL; no programme playback verified.",
       "provenance": "Public broadcaster website: https://www.bibeltv.de/",
-      "discovery": "https://github.com/jnk22/kodinerds-iptv/blob/master/iptv/kodi/kodi_tv_main.m3u"
+      "discovery": "https://github.com/jnk22/kodinerds-iptv/blob/master/iptv/kodi/kodi_tv_main.m3u",
+      "tested_on": "2026-12-21",
+      "samsung_note": "Owner reported the feed opens but displays an unavailable-in-your-country message.",
+      "vlc_note": "Owner reported the feed opens but displays an unavailable-in-your-country message.",
+      "decision": "rejected",
+      "reason": "Geographically restricted programme: feed opens on both devices but displays an unavailable-in-your-country notice."
     },
     {
       "channel": "Dokusat",
@@ -25391,12 +25477,15 @@
       "expected_language_codes": [
         "deu"
       ],
-      "vlc": "not_tested",
-      "samsung": "not_tested",
+      "vlc": "works",
+      "samsung": "works",
       "exclude_from_playlist": false,
-      "notes": "Temporary owner-requested PC and TV test batch 2026-12-21. Public live-stream lead; actual endpoint identity, playback, regional availability and schedule coverage not verified.",
+      "notes": "Historical pre-test evidence: Temporary owner-requested PC and TV test batch 2026-12-21. Public live-stream lead; actual endpoint identity, playback, regional availability and schedule coverage not verified. Owner confirmed working on both PC and TV on 2026-12-21. Playback only; no separate spoken-language, identity, EPG or long-term availability verification.",
       "provenance": "Public broadcaster website: https://www.dokusat.de/",
-      "discovery": "https://www.dokusat.de/"
+      "discovery": "https://www.dokusat.de/",
+      "tested_on": "2026-12-21",
+      "vlc_note": "Owner reported working playback on PC on 2026-12-21.",
+      "samsung_note": "Owner reported working playback on TV on 2026-12-21."
     },
     {
       "channel": "Moinești TV",
@@ -25407,12 +25496,17 @@
       "expected_language_codes": [
         "ron"
       ],
-      "vlc": "not_tested",
-      "samsung": "not_tested",
-      "exclude_from_playlist": false,
-      "notes": "Temporary owner-requested PC and TV test batch 2026-12-21. Public live-stream lead; actual endpoint identity, playback, regional availability and schedule coverage not verified. Exact alternative URL only; previous device results remain unchanged.",
+      "vlc": "generic_error",
+      "samsung": "generic_error",
+      "exclude_from_playlist": true,
+      "notes": "Historical pre-test evidence: Temporary owner-requested PC and TV test batch 2026-12-21. Public live-stream lead; actual endpoint identity, playback, regional availability and schedule coverage not verified. Exact alternative URL only; previous device results remain unchanged. Owner reported this feed either did not work or only kept loading on 2026-12-21. Reject this exact URL only; preserve other feed results.",
       "provenance": "Public broadcaster website: https://moinestifm.ro/",
-      "discovery": "https://github.com/hmlendea/iptv-playlist/blob/master/ro.m3u"
+      "discovery": "https://github.com/hmlendea/iptv-playlist/blob/master/ro.m3u",
+      "tested_on": "2026-12-21",
+      "samsung_note": "Owner reported remaining feeds did not work or kept loading; individual error type was not specified.",
+      "vlc_note": "Owner reported remaining feeds did not work or kept loading; individual error type was not specified.",
+      "decision": "rejected",
+      "reason": "Owner reported this exact feed did not work or only kept loading in the PC/TV batch; device-specific error not specified."
     },
     {
       "channel": "TV Sud",
@@ -25423,12 +25517,17 @@
       "expected_language_codes": [
         "ron"
       ],
-      "vlc": "not_tested",
-      "samsung": "not_tested",
-      "exclude_from_playlist": false,
-      "notes": "Temporary owner-requested PC and TV test batch 2026-12-21. Public live-stream lead; actual endpoint identity, playback, regional availability and schedule coverage not verified. Exact alternative URL only; previous device results remain unchanged.",
+      "vlc": "generic_error",
+      "samsung": "generic_error",
+      "exclude_from_playlist": true,
+      "notes": "Historical pre-test evidence: Temporary owner-requested PC and TV test batch 2026-12-21. Public live-stream lead; actual endpoint identity, playback, regional availability and schedule coverage not verified. Exact alternative URL only; previous device results remain unchanged. Owner reported this feed either did not work or only kept loading on 2026-12-21. Reject this exact URL only; preserve other feed results.",
       "provenance": "Public broadcaster website: https://www.tvsud.ro/tv-sud-live",
-      "discovery": "https://github.com/hmlendea/iptv-playlist/blob/master/ro.m3u"
+      "discovery": "https://github.com/hmlendea/iptv-playlist/blob/master/ro.m3u",
+      "tested_on": "2026-12-21",
+      "samsung_note": "Owner reported remaining feeds did not work or kept loading; individual error type was not specified.",
+      "vlc_note": "Owner reported remaining feeds did not work or kept loading; individual error type was not specified.",
+      "decision": "rejected",
+      "reason": "Owner reported this exact feed did not work or only kept loading in the PC/TV batch; device-specific error not specified."
     },
     {
       "channel": "Speranța TV",
@@ -25439,12 +25538,15 @@
       "expected_language_codes": [
         "ron"
       ],
-      "vlc": "not_tested",
-      "samsung": "not_tested",
+      "vlc": "works",
+      "samsung": "works",
       "exclude_from_playlist": false,
-      "notes": "Temporary owner-requested PC and TV test batch 2026-12-21. Public live-stream lead; actual endpoint identity, playback, regional availability and schedule coverage not verified. Exact alternative URL only; previous device results remain unchanged.",
+      "notes": "Historical pre-test evidence: Temporary owner-requested PC and TV test batch 2026-12-21. Public live-stream lead; actual endpoint identity, playback, regional availability and schedule coverage not verified. Exact alternative URL only; previous device results remain unchanged. Owner confirmed working on both PC and TV on 2026-12-21. Playback only; no separate spoken-language, identity, EPG or long-term availability verification.",
       "provenance": "Public broadcaster website: https://www.sperantatv.ro/urmareste.live",
-      "discovery": "https://github.com/hmlendea/iptv-playlist/blob/master/ro.m3u"
+      "discovery": "https://github.com/hmlendea/iptv-playlist/blob/master/ro.m3u",
+      "tested_on": "2026-12-21",
+      "vlc_note": "Owner reported working playback on PC on 2026-12-21.",
+      "samsung_note": "Owner reported working playback on TV on 2026-12-21."
     },
     {
       "channel": "3sat",
@@ -25455,12 +25557,17 @@
       "expected_language_codes": [
         "deu"
       ],
-      "vlc": "not_tested",
-      "samsung": "not_tested",
-      "exclude_from_playlist": false,
-      "notes": "Temporary owner-requested PC and TV test batch 2026-12-21. Public live-stream lead; actual endpoint identity, playback, regional availability and schedule coverage not verified. Exact alternative URL only; previous device results remain unchanged.",
+      "vlc": "generic_error",
+      "samsung": "generic_error",
+      "exclude_from_playlist": true,
+      "notes": "Historical pre-test evidence: Temporary owner-requested PC and TV test batch 2026-12-21. Public live-stream lead; actual endpoint identity, playback, regional availability and schedule coverage not verified. Exact alternative URL only; previous device results remain unchanged. Owner reported this feed either did not work or only kept loading on 2026-12-21. Reject this exact URL only; preserve other feed results.",
       "provenance": "Public broadcaster website: https://www.3sat.de/",
-      "discovery": "https://github.com/jnk22/kodinerds-iptv/blob/master/iptv/kodi/kodi_tv_main.m3u"
+      "discovery": "https://github.com/jnk22/kodinerds-iptv/blob/master/iptv/kodi/kodi_tv_main.m3u",
+      "tested_on": "2026-12-21",
+      "samsung_note": "Owner reported remaining feeds did not work or kept loading; individual error type was not specified.",
+      "vlc_note": "Owner reported remaining feeds did not work or kept loading; individual error type was not specified.",
+      "decision": "rejected",
+      "reason": "Owner reported this exact feed did not work or only kept loading in the PC/TV batch; device-specific error not specified."
     }
   ]
 }
