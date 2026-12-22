@@ -692,3 +692,7 @@ https://sktv.mxnticek.eu/new/stream.php?ch=STVR%20%3A24
 # Uploaded snapshot checker 2026-12-18 06:05:49 UTC: alive; outcomes ok, ok, ok. No local playback verification.
 #EXTINF:-1 tvg-id="Sport.sk@SD" tvg-name="STVR Šport" tvg-country="SK" tvg-language="Slovak" group-title="Sports",STVR Šport
 https://sktv.mxnticek.eu/new/stream.php?ch=%C5%A0port
+
+# Owner-supplied Markíza alternative, PC working; Samsung TV test pending (2026-12-22).
+#EXTINF:-1 tvg-id="Markiza.sk" tvg-name="Markíza" tvg-country="SK" tvg-language="Slovak" group-title="General",Markíza
+https://cdnsk003.panaccess.com/local/Markiza/index.m3u8

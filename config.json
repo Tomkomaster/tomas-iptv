@@ -137,8 +137,16 @@
       ]
     },
     "main_playlist_tv_trials": {
-      "approved_on": "2026-12-21",
-      "feeds": []
+      "approved_on": "2026-12-22",
+      "feeds": [
+        {
+          "channel": "Markíza",
+          "stream_url": "https://cdnsk003.panaccess.com/local/Markiza/index.m3u8",
+          "tvg_id": "Markiza.sk",
+          "playlist_country_code": "SK",
+          "label": "Markíza — Panaccess alternative"
+        }
+      ]
     }
   },
   "previous_report_url": "https://tomkomaster.github.io/tomas-iptv/report.json",

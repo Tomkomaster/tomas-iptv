@@ -26892,6 +26892,24 @@
       "notes": "Owner PC/VLC test 2026-12-21: playback working (screenshot and explicit result for this exact test-playlist entry). Samsung TV and spoken-language identity not newly tested. Owner Samsung TV test 2026-12-22: working. Owner also confirmed PC playback. Exact published TV Testing feed; alternate feeds and spoken-language identity unchanged.",
       "reason": "Owner confirmed this exact feed working on PC/VLC and Samsung TV.",
       "samsung_note": "Owner Samsung TV test 2026-12-22: working."
+    },
+    {
+      "channel": "Markíza",
+      "stream_url": "https://cdnsk003.panaccess.com/local/Markiza/index.m3u8",
+      "tvg_id": "Markiza.sk",
+      "playlist_country_code": "SK",
+      "output_country_code": "SK",
+      "expected_language_codes": [
+        "slk"
+      ],
+      "vlc": "works",
+      "exclude_from_playlist": false,
+      "vlc_note": "Owner PC test 2026-12-22: working.",
+      "tested_on": "2026-12-22",
+      "reason": "Owner confirmed PC playback; Samsung TV trial pending.",
+      "notes": "Exact URL supplied and PC playback confirmed by owner 2026-12-22. TV playback, spoken-language identity, endpoint authorization and geographic availability not independently verified. Existing Markíza feed audit unchanged.",
+      "provenance": "Owner-supplied HLS feed",
+      "discovery": "Owner-provided URL 2026-12-22"
     }
   ]
 }
