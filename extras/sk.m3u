@@ -706,7 +706,7 @@ https://cdnsk003.panaccess.com/local/Dajto/index.m3u8
 https://cdnsk003.panaccess.com/local/Filmbox/index.m3u8
 
 # Owner-approved Panaccess trial 2026-12-22; historical report: https://streamtest.in/logs/https-cdnsk003-panaccess-com-local-animal_planet-playlist-m3u8
-#EXTINF:-1 tvg-name="Animal Planet" group-title="Documentary",Animal Planet
+#EXTINF:-1 tvg-id="AnimalPlanet.cz@SD" tvg-name="Animal Planet (Czech Republic)" group-title="Documentary",Animal Planet (Czech Republic)
 https://cdnsk003.panaccess.com/local/Animal_planet/playlist.m3u8
 
 # Owner-approved Panaccess trial 2026-12-22; historical report: https://streamtest.in/logs/https-cdnsk003-panaccess-com-local-tlc-index-m3u8-aa35938b-64bc-49a2-b957-bf36f8335cec

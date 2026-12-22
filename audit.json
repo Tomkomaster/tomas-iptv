@@ -26904,12 +26904,14 @@
       ],
       "vlc": "works",
       "exclude_from_playlist": false,
-      "vlc_note": "Owner PC test 2026-12-22: working.",
+      "vlc_note": "Owner reported working in PC/TV test batch 2026-12-22.",
       "tested_on": "2026-12-22",
-      "reason": "Owner confirmed PC playback; Samsung TV trial pending.",
-      "notes": "Exact URL supplied and PC playback confirmed by owner 2026-12-22. TV playback, spoken-language identity, endpoint authorization and geographic availability not independently verified. Existing Markíza feed audit unchanged.",
+      "reason": "Owner reported this exact test feed working.",
+      "notes": "Exact URL supplied and PC playback confirmed by owner 2026-12-22. TV playback, spoken-language identity, endpoint authorization and geographic availability not independently verified. Existing Markíza feed audit unchanged. Owner result 2026-12-22: working. Interpreted as both devices in the agreed PC/TV test batch; no specific error provided. Existing separate feeds unchanged.",
       "provenance": "Owner-supplied HLS feed",
-      "discovery": "Owner-provided URL 2026-12-22"
+      "discovery": "Owner-provided URL 2026-12-22",
+      "samsung": "works",
+      "samsung_note": "Owner reported working in PC/TV test batch 2026-12-22."
     },
     {
       "channel": "Dajto",
@@ -26920,11 +26922,16 @@
       "expected_language_codes": [
         "slk"
       ],
-      "exclude_from_playlist": false,
-      "reason": "Owner-approved PC and TV trial; both device results pending.",
-      "notes": "Historical public HLS probe reported 1080p AVC and AAC; current playback, content identity, spoken-language variant, regional availability and authorization of this delivery route are unverified. Existing alternate-feed audits unchanged.",
+      "exclude_from_playlist": true,
+      "reason": "Owner reported this exact test feed not working; excluded from stable selection.",
+      "notes": "Historical public HLS probe reported 1080p AVC and AAC; current playback, content identity, spoken-language variant, regional availability and authorization of this delivery route are unverified. Existing alternate-feed audits unchanged. Owner result 2026-12-22: not working. Interpreted as both devices in the agreed PC/TV test batch; no specific error provided. Existing separate feeds unchanged.",
       "provenance": "Public historical StreamTest report; owner-approved test candidate",
-      "discovery": "https://streamtest.in/logs/https-cdnsk003-panaccess-com-local-dajto-index-m3u8"
+      "discovery": "https://streamtest.in/logs/https-cdnsk003-panaccess-com-local-dajto-index-m3u8",
+      "vlc": "generic_error",
+      "samsung": "generic_error",
+      "vlc_note": "Owner reported not working in PC/TV test batch 2026-12-22; exact error not specified.",
+      "samsung_note": "Owner reported not working in PC/TV test batch 2026-12-22; exact error not specified.",
+      "tested_on": "2026-12-22"
     },
     {
       "channel": "FilmBox",
@@ -26935,11 +26942,16 @@
       "expected_language_codes": [
         "slk"
       ],
-      "exclude_from_playlist": false,
-      "reason": "Owner-approved PC and TV trial; both device results pending.",
-      "notes": "Historical public HLS probe reported 1080p AVC and AAC; current playback, content identity, spoken-language variant, regional availability and authorization of this delivery route are unverified. Provisional SK test routing only; no EPG ID assigned until language and channel identity are confirmed. Existing alternate-feed audits unchanged.",
+      "exclude_from_playlist": true,
+      "reason": "Owner reported this exact test feed not working; excluded from stable selection.",
+      "notes": "Historical public HLS probe reported 1080p AVC and AAC; current playback, content identity, spoken-language variant, regional availability and authorization of this delivery route are unverified. Provisional SK test routing only; no EPG ID assigned until language and channel identity are confirmed. Existing alternate-feed audits unchanged. Owner result 2026-12-22: not working. Interpreted as both devices in the agreed PC/TV test batch; no specific error provided. Existing separate feeds unchanged.",
       "provenance": "Public historical StreamTest report; owner-approved test candidate",
-      "discovery": "https://streamtest.in/logs/https-cdnsk003-panaccess-com-local-filmbox-index-m3u8"
+      "discovery": "https://streamtest.in/logs/https-cdnsk003-panaccess-com-local-filmbox-index-m3u8",
+      "vlc": "generic_error",
+      "samsung": "generic_error",
+      "vlc_note": "Owner reported not working in PC/TV test batch 2026-12-22; exact error not specified.",
+      "samsung_note": "Owner reported not working in PC/TV test batch 2026-12-22; exact error not specified.",
+      "tested_on": "2026-12-22"
     },
     {
       "channel": "CT2",
@@ -26950,26 +26962,39 @@
       "expected_language_codes": [
         "ces"
       ],
-      "exclude_from_playlist": false,
-      "reason": "Owner-approved PC and TV trial; both device results pending.",
-      "notes": "Historical public HLS probe reported 1080p AVC and AAC; current playback, content identity, spoken-language variant, regional availability and authorization of this delivery route are unverified. Existing alternate-feed audits unchanged.",
+      "exclude_from_playlist": true,
+      "reason": "Owner reported this exact test feed not working; excluded from stable selection.",
+      "notes": "Historical public HLS probe reported 1080p AVC and AAC; current playback, content identity, spoken-language variant, regional availability and authorization of this delivery route are unverified. Existing alternate-feed audits unchanged. Owner result 2026-12-22: not working. Interpreted as both devices in the agreed PC/TV test batch; no specific error provided. Existing separate feeds unchanged.",
       "provenance": "Public historical StreamTest report; owner-approved test candidate",
-      "discovery": "https://streamtest.in/logs/https-cdnsk003-panaccess-com-local-ct2-index-m3u8"
+      "discovery": "https://streamtest.in/logs/https-cdnsk003-panaccess-com-local-ct2-index-m3u8",
+      "vlc": "generic_error",
+      "samsung": "generic_error",
+      "vlc_note": "Owner reported not working in PC/TV test batch 2026-12-22; exact error not specified.",
+      "samsung_note": "Owner reported not working in PC/TV test batch 2026-12-22; exact error not specified.",
+      "tested_on": "2026-12-22"
     },
     {
-      "channel": "Animal Planet",
+      "channel": "Animal Planet (Czech Republic)",
       "stream_url": "https://cdnsk003.panaccess.com/local/Animal_planet/playlist.m3u8",
-      "tvg_id": "",
+      "tvg_id": "AnimalPlanet.cz@SD",
       "playlist_country_code": "SK",
-      "output_country_code": "SK",
+      "output_country_code": "CZ",
       "expected_language_codes": [
         "slk"
       ],
       "exclude_from_playlist": false,
-      "reason": "Owner-approved PC and TV trial; both device results pending.",
-      "notes": "Historical public HLS probe reported 1080p AVC and AAC; current playback, content identity, spoken-language variant, regional availability and authorization of this delivery route are unverified. Provisional SK test routing only; no EPG ID assigned until language and channel identity are confirmed. Existing alternate-feed audits unchanged.",
+      "reason": "Owner reported working playback and Czech spoken language; route to CZ while retaining original SK source scope.",
+      "notes": "Historical public HLS probe reported 1080p AVC and AAC; current playback, content identity, spoken-language variant, regional availability and authorization of this delivery route are unverified. Provisional SK test routing only; no EPG ID assigned until language and channel identity are confirmed. Existing alternate-feed audits unchanged. Owner result 2026-12-22: working. Interpreted as both devices in the agreed PC/TV test batch; no specific error provided. Existing separate feeds unchanged. Owner confirmed Czech audio; assigned existing Czech Animal Planet EPG identity, variant inferred from spoken language.",
       "provenance": "Public historical StreamTest report; owner-approved test candidate",
-      "discovery": "https://streamtest.in/logs/https-cdnsk003-panaccess-com-local-animal_planet-playlist-m3u8"
+      "discovery": "https://streamtest.in/logs/https-cdnsk003-panaccess-com-local-animal_planet-playlist-m3u8",
+      "vlc": "works",
+      "samsung": "works",
+      "vlc_note": "Owner reported working in PC/TV test batch 2026-12-22.",
+      "samsung_note": "Owner reported working in PC/TV test batch 2026-12-22.",
+      "tested_on": "2026-12-22",
+      "observed_language_codes": [
+        "ces"
+      ]
     },
     {
       "channel": "TLC",
@@ -26980,11 +27005,16 @@
       "expected_language_codes": [
         "slk"
       ],
-      "exclude_from_playlist": false,
-      "reason": "Owner-approved PC and TV trial; both device results pending.",
-      "notes": "Historical public HLS probe reported 1080p AVC and AAC; current playback, content identity, spoken-language variant, regional availability and authorization of this delivery route are unverified. Provisional SK test routing only; no EPG ID assigned until language and channel identity are confirmed. Existing alternate-feed audits unchanged.",
+      "exclude_from_playlist": true,
+      "reason": "Owner reported this exact test feed not working; excluded from stable selection.",
+      "notes": "Historical public HLS probe reported 1080p AVC and AAC; current playback, content identity, spoken-language variant, regional availability and authorization of this delivery route are unverified. Provisional SK test routing only; no EPG ID assigned until language and channel identity are confirmed. Existing alternate-feed audits unchanged. Owner result 2026-12-22: not working. Interpreted as both devices in the agreed PC/TV test batch; no specific error provided. Existing separate feeds unchanged.",
       "provenance": "Public historical StreamTest report; owner-approved test candidate",
-      "discovery": "https://streamtest.in/logs/https-cdnsk003-panaccess-com-local-tlc-index-m3u8-aa35938b-64bc-49a2-b957-bf36f8335cec"
+      "discovery": "https://streamtest.in/logs/https-cdnsk003-panaccess-com-local-tlc-index-m3u8-aa35938b-64bc-49a2-b957-bf36f8335cec",
+      "vlc": "generic_error",
+      "samsung": "generic_error",
+      "vlc_note": "Owner reported not working in PC/TV test batch 2026-12-22; exact error not specified.",
+      "samsung_note": "Owner reported not working in PC/TV test batch 2026-12-22; exact error not specified.",
+      "tested_on": "2026-12-22"
     }
   ]
 }

@@ -138,50 +138,7 @@
     },
     "main_playlist_tv_trials": {
       "approved_on": "2026-12-22",
-      "feeds": [
-        {
-          "channel": "Markíza",
-          "stream_url": "https://cdnsk003.panaccess.com/local/Markiza/index.m3u8",
-          "tvg_id": "Markiza.sk",
-          "playlist_country_code": "SK",
-          "label": "Markíza — Panaccess alternative"
-        },
-        {
-          "channel": "Dajto",
-          "stream_url": "https://cdnsk003.panaccess.com/local/Dajto/index.m3u8",
-          "tvg_id": "MarkizaDajto.sk",
-          "playlist_country_code": "SK",
-          "label": "Dajto — Panaccess alternative"
-        },
-        {
-          "channel": "FilmBox",
-          "stream_url": "https://cdnsk003.panaccess.com/local/Filmbox/index.m3u8",
-          "tvg_id": "",
-          "playlist_country_code": "SK",
-          "label": "FilmBox — Panaccess alternative"
-        },
-        {
-          "channel": "CT2",
-          "stream_url": "https://cdnsk003.panaccess.com/local/CT2/index.m3u8",
-          "tvg_id": "CT2.cz@SD",
-          "playlist_country_code": "CZ",
-          "label": "CT2 — Panaccess alternative"
-        },
-        {
-          "channel": "Animal Planet",
-          "stream_url": "https://cdnsk003.panaccess.com/local/Animal_planet/playlist.m3u8",
-          "tvg_id": "",
-          "playlist_country_code": "SK",
-          "label": "Animal Planet — Panaccess alternative"
-        },
-        {
-          "channel": "TLC",
-          "stream_url": "https://cdnsk003.panaccess.com/local/TLC/index.m3u8",
-          "tvg_id": "",
-          "playlist_country_code": "SK",
-          "label": "TLC — Panaccess alternative"
-        }
-      ]
+      "feeds": []
     }
   },
   "previous_report_url": "https://tomkomaster.github.io/tomas-iptv/report.json",
