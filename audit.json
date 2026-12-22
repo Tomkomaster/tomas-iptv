@@ -26910,6 +26910,81 @@
       "notes": "Exact URL supplied and PC playback confirmed by owner 2026-12-22. TV playback, spoken-language identity, endpoint authorization and geographic availability not independently verified. Existing Markíza feed audit unchanged.",
       "provenance": "Owner-supplied HLS feed",
       "discovery": "Owner-provided URL 2026-12-22"
+    },
+    {
+      "channel": "Dajto",
+      "stream_url": "https://cdnsk003.panaccess.com/local/Dajto/index.m3u8",
+      "tvg_id": "MarkizaDajto.sk",
+      "playlist_country_code": "SK",
+      "output_country_code": "SK",
+      "expected_language_codes": [
+        "slk"
+      ],
+      "exclude_from_playlist": false,
+      "reason": "Owner-approved PC and TV trial; both device results pending.",
+      "notes": "Historical public HLS probe reported 1080p AVC and AAC; current playback, content identity, spoken-language variant, regional availability and authorization of this delivery route are unverified. Existing alternate-feed audits unchanged.",
+      "provenance": "Public historical StreamTest report; owner-approved test candidate",
+      "discovery": "https://streamtest.in/logs/https-cdnsk003-panaccess-com-local-dajto-index-m3u8"
+    },
+    {
+      "channel": "FilmBox",
+      "stream_url": "https://cdnsk003.panaccess.com/local/Filmbox/index.m3u8",
+      "tvg_id": "",
+      "playlist_country_code": "SK",
+      "output_country_code": "SK",
+      "expected_language_codes": [
+        "slk"
+      ],
+      "exclude_from_playlist": false,
+      "reason": "Owner-approved PC and TV trial; both device results pending.",
+      "notes": "Historical public HLS probe reported 1080p AVC and AAC; current playback, content identity, spoken-language variant, regional availability and authorization of this delivery route are unverified. Provisional SK test routing only; no EPG ID assigned until language and channel identity are confirmed. Existing alternate-feed audits unchanged.",
+      "provenance": "Public historical StreamTest report; owner-approved test candidate",
+      "discovery": "https://streamtest.in/logs/https-cdnsk003-panaccess-com-local-filmbox-index-m3u8"
+    },
+    {
+      "channel": "CT2",
+      "stream_url": "https://cdnsk003.panaccess.com/local/CT2/index.m3u8",
+      "tvg_id": "CT2.cz@SD",
+      "playlist_country_code": "CZ",
+      "output_country_code": "CZ",
+      "expected_language_codes": [
+        "ces"
+      ],
+      "exclude_from_playlist": false,
+      "reason": "Owner-approved PC and TV trial; both device results pending.",
+      "notes": "Historical public HLS probe reported 1080p AVC and AAC; current playback, content identity, spoken-language variant, regional availability and authorization of this delivery route are unverified. Existing alternate-feed audits unchanged.",
+      "provenance": "Public historical StreamTest report; owner-approved test candidate",
+      "discovery": "https://streamtest.in/logs/https-cdnsk003-panaccess-com-local-ct2-index-m3u8"
+    },
+    {
+      "channel": "Animal Planet",
+      "stream_url": "https://cdnsk003.panaccess.com/local/Animal_planet/playlist.m3u8",
+      "tvg_id": "",
+      "playlist_country_code": "SK",
+      "output_country_code": "SK",
+      "expected_language_codes": [
+        "slk"
+      ],
+      "exclude_from_playlist": false,
+      "reason": "Owner-approved PC and TV trial; both device results pending.",
+      "notes": "Historical public HLS probe reported 1080p AVC and AAC; current playback, content identity, spoken-language variant, regional availability and authorization of this delivery route are unverified. Provisional SK test routing only; no EPG ID assigned until language and channel identity are confirmed. Existing alternate-feed audits unchanged.",
+      "provenance": "Public historical StreamTest report; owner-approved test candidate",
+      "discovery": "https://streamtest.in/logs/https-cdnsk003-panaccess-com-local-animal_planet-playlist-m3u8"
+    },
+    {
+      "channel": "TLC",
+      "stream_url": "https://cdnsk003.panaccess.com/local/TLC/index.m3u8",
+      "tvg_id": "",
+      "playlist_country_code": "SK",
+      "output_country_code": "SK",
+      "expected_language_codes": [
+        "slk"
+      ],
+      "exclude_from_playlist": false,
+      "reason": "Owner-approved PC and TV trial; both device results pending.",
+      "notes": "Historical public HLS probe reported 1080p AVC and AAC; current playback, content identity, spoken-language variant, regional availability and authorization of this delivery route are unverified. Provisional SK test routing only; no EPG ID assigned until language and channel identity are confirmed. Existing alternate-feed audits unchanged.",
+      "provenance": "Public historical StreamTest report; owner-approved test candidate",
+      "discovery": "https://streamtest.in/logs/https-cdnsk003-panaccess-com-local-tlc-index-m3u8-aa35938b-64bc-49a2-b957-bf36f8335cec"
     }
   ]
 }

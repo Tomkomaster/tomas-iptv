@@ -287,3 +287,7 @@ https://stream-17.mazana.tv/slagrpremium.m3u8s
 # Broadcaster: https://ocko.tv/zive?channel=star
 #EXTINF:-1 tvg-id="OckoStar.cz" tvg-name="Óčko Star" group-title="Music",Óčko Star
 https://ocko-live-dash.ssl.cdn.cra.cz/cra_live2/ocko_gold.stream.1.smil/playlist.m3u8
+
+# Owner-approved Panaccess trial 2026-12-22; historical report: https://streamtest.in/logs/https-cdnsk003-panaccess-com-local-ct2-index-m3u8
+#EXTINF:-1 tvg-id="CT2.cz@SD" tvg-name="CT2" group-title="General",CT2
+https://cdnsk003.panaccess.com/local/CT2/index.m3u8

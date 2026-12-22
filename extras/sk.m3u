@@ -696,3 +696,19 @@ https://sktv.mxnticek.eu/new/stream.php?ch=%C5%A0port
 # Owner-supplied Markíza alternative, PC working; Samsung TV test pending (2026-12-22).
 #EXTINF:-1 tvg-id="Markiza.sk" tvg-name="Markíza" tvg-country="SK" tvg-language="Slovak" group-title="General",Markíza
 https://cdnsk003.panaccess.com/local/Markiza/index.m3u8
+
+# Owner-approved Panaccess trial 2026-12-22; historical report: https://streamtest.in/logs/https-cdnsk003-panaccess-com-local-dajto-index-m3u8
+#EXTINF:-1 tvg-id="MarkizaDajto.sk" tvg-name="Dajto" group-title="General",Dajto
+https://cdnsk003.panaccess.com/local/Dajto/index.m3u8
+
+# Owner-approved Panaccess trial 2026-12-22; historical report: https://streamtest.in/logs/https-cdnsk003-panaccess-com-local-filmbox-index-m3u8
+#EXTINF:-1 tvg-name="FilmBox" group-title="Movies",FilmBox
+https://cdnsk003.panaccess.com/local/Filmbox/index.m3u8
+
+# Owner-approved Panaccess trial 2026-12-22; historical report: https://streamtest.in/logs/https-cdnsk003-panaccess-com-local-animal_planet-playlist-m3u8
+#EXTINF:-1 tvg-name="Animal Planet" group-title="Documentary",Animal Planet
+https://cdnsk003.panaccess.com/local/Animal_planet/playlist.m3u8
+
+# Owner-approved Panaccess trial 2026-12-22; historical report: https://streamtest.in/logs/https-cdnsk003-panaccess-com-local-tlc-index-m3u8-aa35938b-64bc-49a2-b957-bf36f8335cec
+#EXTINF:-1 tvg-name="TLC" group-title="Lifestyle",TLC
+https://cdnsk003.panaccess.com/local/TLC/index.m3u8
