@@ -1,11 +1,11 @@
 #EXTM3U
-#EXTINF:-1 group-title="Home Gateway - Hungary",Szombathelyi Televízió
+#EXTINF:-1 group-title="Hungary | General",[HU TV] Szombathelyi Televízió
 http://192.168.100.231:8790/stream/yt-szombathelyi-televizio.ts
-#EXTINF:-1 group-title="Home Gateway - Hungary",Bátor Televízió
+#EXTINF:-1 group-title="Hungary | General",[HU TV] Bátor Televízió
 http://192.168.100.231:8790/stream/yt-bator-televizio.ts
-#EXTINF:-1 group-title="Home Gateway - Hungary",TV2040 Budaörs
+#EXTINF:-1 group-title="Hungary | General",[HU TV] TV2040 Budaörs
 http://192.168.100.231:8790/stream/yt-tv2040-budaors.ts
-#EXTINF:-1 group-title="Home Gateway - Hungary",Újbuda TV
+#EXTINF:-1 group-title="Hungary | General",[HU TV] Újbuda TV
 http://192.168.100.231:8790/stream/yt-ujbuda-tv.ts
-#EXTINF:-1 group-title="Home Gateway - Czechia",TVS
+#EXTINF:-1 group-title="Czechia | Regional",[CZ TV] TVS
 http://192.168.100.231:8790/stream/yt-tvs.ts
