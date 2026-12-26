@@ -419,6 +419,9 @@ jobs:
       - name: Record collection activity
         run: python3 -m tools.collection_activity
 
+      - name: Generate household playlist with tested local gateway channels
+        run: python3 -m tools.household_playlist
+
       - name: Retain validated release snapshot
         uses: actions/upload-artifact@v4
         with:
