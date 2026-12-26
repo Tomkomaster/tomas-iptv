@@ -9,3 +9,7 @@ http://192.168.100.231:8790/stream/yt-szombathelyi-televizio.ts
 http://192.168.100.231:8790/stream/yt-bator-televizio.ts
 #EXTINF:-1 group-title="Gateway Test",TV2040 Budaors
 http://192.168.100.231:8790/stream/yt-tv2040-budaors.ts
+#EXTINF:-1 group-title="Gateway Test",Ujbuda TV
+http://192.168.100.231:8790/stream/yt-ujbuda-tv.ts
+#EXTINF:-1 group-title="Gateway Test",TVS
+http://192.168.100.231:8790/stream/yt-tvs.ts
