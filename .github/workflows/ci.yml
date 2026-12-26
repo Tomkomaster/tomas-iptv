@@ -21,6 +21,7 @@ jobs:
 
       - name: Validate dashboard JavaScript and overview metrics
         run: |
+          node --check static/dashboard-data.js
           node --check static/dashboard.js
           node --check static/dashboard-overview.js
           node --check static/channel-browser.js
@@ -28,7 +29,7 @@ jobs:
           node --check static/collection-history.js
           node --check static/collection-activity.js
           node --check static/provider-health.js
-          node --test tests/test_dashboard_overview.cjs tests/test_channel_browser.cjs tests/test_personal_collections.cjs tests/test_collection_history.cjs tests/test_collection_activity.cjs tests/test_provider_health.cjs
+          node --test tests/test_dashboard_overview.cjs tests/test_channel_browser.cjs tests/test_personal_collections.cjs tests/test_collection_history.cjs tests/test_collection_activity.cjs tests/test_provider_health.cjs tests/test_dashboard_data.cjs
 
       - name: Validate repository health policy
         shell: bash
@@ -159,3 +160,17 @@ jobs:
           --public-dir public
           --priority-policy data/research_priority.json
           --wanted-channels data/wanted_channels.json
+
+      - name: Browser QA of generated dashboard (desktop and mobile)
+        run: |
+          set -euo pipefail
+          npm install --prefix "$RUNNER_TEMP/dashboard-qa" --no-save playwright@1.65.2
+          "$RUNNER_TEMP/dashboard-qa/node_modules/.bin/playwright" install --with-deps chromium
+          python3 -m http.server 8765 --bind 127.0.0.1 --directory public >/tmp/dashboard-qa.log 2>&1 &
+          server_pid=$!
+          trap 'kill "$server_pid" 2>/dev/null || true' EXIT
+          for i in {1..20}; do
+            if curl --fail --silent http://127.0.0.1:8765/index.html >/dev/null; then break; fi
+            sleep 1
+          done
+          NODE_PATH="$RUNNER_TEMP/dashboard-qa/node_modules" node tests/dashboard_browser_smoke.cjs

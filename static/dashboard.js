@@ -189,7 +189,7 @@ function renderEpgQualityTable() {
   applyEpgQualityFilters();
 }
 
-fetch('epg-quality.json', { cache: 'no-store' })
+window.IPTVReports.fetch('epg-quality.json', { cache: 'no-store' })
   .then(response => { if (!response.ok) throw new Error(`HTTP ${response.status}`); return response.json(); })
   .then(data => {
     epgQualityData = data;
@@ -348,7 +348,7 @@ function applyLogoQualityFilters() {
   }
 }
 
-fetch('logo-quality.json', { cache: 'no-store' })
+window.IPTVReports.fetch('logo-quality.json', { cache: 'no-store' })
   .then(response => { if (!response.ok) throw new Error(`HTTP ${response.status}`); return response.json(); })
   .then(data => {
     logoQualityData = data;
@@ -360,7 +360,7 @@ fetch('logo-quality.json', { cache: 'no-store' })
     if (logoCountrySummary) logoCountrySummary.innerHTML = '<div class="card"><div class="value">—</div><div class="label">Country logo coverage unavailable</div></div>';
     if (logoQualityTableBody) logoQualityTableBody.innerHTML = `<tr><td colspan="6">logo-quality.json could not be loaded: ${esc(error.message)}</td></tr>`;
   });
-fetch('priority-coverage.json', { cache: 'no-store' })
+window.IPTVReports.fetch('priority-coverage.json', { cache: 'no-store' })
   .then(response => { if (!response.ok) throw new Error(`HTTP ${response.status}`); return response.json(); })
   .then(data => {
     priorityCoverageData = data;
@@ -481,7 +481,7 @@ function renderAttention(data) {
   applyAttentionFilters();
 }
 
-fetch('attention.json', { cache: 'no-store' })
+window.IPTVReports.fetch('attention.json', { cache: 'no-store' })
   .then(response => { if (!response.ok) throw new Error(`HTTP ${response.status}`); return response.json(); })
   .then(renderAttention)
   .catch(error => {
@@ -598,7 +598,7 @@ function renderSourceConcentration() {
   }
 }
 
-fetch('source-concentration.json', { cache: 'no-store' })
+window.IPTVReports.fetch('source-concentration.json', { cache: 'no-store' })
   .then(response => { if (!response.ok) throw new Error(`HTTP ${response.status}`); return response.json(); })
   .then(data => { sourceConcentrationData = data; renderSourceConcentration(); })
   .catch(error => {
@@ -703,7 +703,7 @@ function renderHealth(data) {
   applyHealthFilters();
 }
 
-fetch('health.json', { cache: 'no-store' })
+window.IPTVReports.fetch('health.json', { cache: 'no-store' })
   .then(response => { if (!response.ok) throw new Error(`HTTP ${response.status}`); return response.json(); })
   .then(renderHealth)
   .catch(error => {
@@ -819,8 +819,8 @@ function renderCandidates() {
 }
 
 Promise.all([
-  fetch('research.csv', { cache: 'no-store' }).then(r => { if (!r.ok) throw new Error(`research.csv HTTP ${r.status}`); return r.text(); }),
-  fetch('missing.csv', { cache: 'no-store' }).then(r => { if (!r.ok) throw new Error(`missing.csv HTTP ${r.status}`); return r.text(); }),
+  window.IPTVReports.fetch('research.csv', { cache: 'no-store' }).then(r => { if (!r.ok) throw new Error(`research.csv HTTP ${r.status}`); return r.text(); }),
+  window.IPTVReports.fetch('missing.csv', { cache: 'no-store' }).then(r => { if (!r.ok) throw new Error(`missing.csv HTTP ${r.status}`); return r.text(); }),
 ]).then(([researchText, missingText]) => {
   const research = parseCsv(researchText);
   const missing = parseCsv(missingText);
@@ -949,9 +949,9 @@ function renderNextWorkPanel() {
   if (!nextWorkSummary || !nextWorkList) return;
 
   Promise.all([
-    fetch('attention.json', { cache: 'no-store' }).then(r => { if (!r.ok) throw new Error(`attention.json HTTP ${r.status}`); return r.json(); }),
-    fetch('health.json', { cache: 'no-store' }).then(r => { if (!r.ok) throw new Error(`health.json HTTP ${r.status}`); return r.json(); }),
-    fetch('missing.csv', { cache: 'no-store' }).then(r => { if (!r.ok) throw new Error(`missing.csv HTTP ${r.status}`); return r.text(); }),
+    window.IPTVReports.fetch('attention.json', { cache: 'no-store' }).then(r => { if (!r.ok) throw new Error(`attention.json HTTP ${r.status}`); return r.json(); }),
+    window.IPTVReports.fetch('health.json', { cache: 'no-store' }).then(r => { if (!r.ok) throw new Error(`health.json HTTP ${r.status}`); return r.json(); }),
+    window.IPTVReports.fetch('missing.csv', { cache: 'no-store' }).then(r => { if (!r.ok) throw new Error(`missing.csv HTTP ${r.status}`); return r.text(); }),
   ]).then(([attention, health, missingText]) => {
     const missing = parseCsv(missingText);
     const attentionItems = Array.isArray(attention.items) ? attention.items : [];
